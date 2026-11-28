@@ -97,6 +97,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmd7122nrnygo#1",
+        "https://www.bbc.co.uk/news/articles/cm5y10yydln3o#2",
         "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo#1",
         "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po#0",
         "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o#0",
@@ -294,11 +296,10 @@
         "https://www.bbc.co.uk/news/articles/cw782ml8ndgyo#0",
         "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo#0",
         "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo#0",
-        "https://www.bbc.co.uk/news/articles/c9gklryvj24do#0",
-        "https://www.bbc.co.uk/news/articles/crx209kwk4kzo#1",
-        "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo#1"
+        "https://www.bbc.co.uk/news/articles/c9gklryvj24do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83132",
         "https://news.web.nhk/newsweb/na/nd-20261128de83071",
         "https://news.web.nhk/newsweb/na/nd-20261128de83087",
         "https://news.web.nhk/newsweb/na/nd-20261128de83070",
@@ -497,8 +498,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81597",
         "https://news.web.nhk/newsweb/na/nd-20261126de81596",
         "https://news.web.nhk/newsweb/na/nd-20261126de81651",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81641",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81587"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81641"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/",
