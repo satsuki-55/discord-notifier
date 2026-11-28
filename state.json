@@ -97,6 +97,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqm25dee40zxo#1",
         "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o#0",
         "https://www.bbc.co.uk/news/articles/cmd7122nrnygo#1",
         "https://www.bbc.co.uk/news/articles/cm5y10yydln3o#2",
@@ -295,10 +296,10 @@
         "https://www.bbc.co.uk/news/articles/cwe89jyz4012o#2",
         "https://www.bbc.co.uk/news/articles/cw782ml8ndgyo#1",
         "https://www.bbc.co.uk/news/articles/cw782ml8ndgyo#0",
-        "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo#0",
-        "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo#0"
+        "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261128de83060",
         "https://news.web.nhk/newsweb/na/nd-20261129de83132",
         "https://news.web.nhk/newsweb/na/nd-20261128de83071",
         "https://news.web.nhk/newsweb/na/nd-20261128de83087",
@@ -497,8 +498,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81678",
         "https://news.web.nhk/newsweb/na/nd-20261126de81597",
         "https://news.web.nhk/newsweb/na/nd-20261126de81596",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81651",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81641"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81651"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-codex-reduces-network-traffic/",
