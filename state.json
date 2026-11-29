@@ -300,6 +300,7 @@
         "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83404",
         "https://news.web.nhk/newsweb/na/nd-20261129de83348",
         "https://news.web.nhk/newsweb/na/nd-20261130de83390",
         "https://news.web.nhk/newsweb/na/nd-20261129de83364",
@@ -498,8 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de82088",
         "https://news.web.nhk/newsweb/na/nd-20261124de80510",
         "https://news.web.nhk/newsweb/na/nd-20261126de82090",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82087",
-        "https://news.web.nhk/newsweb/na/nd-20261120de79120"
+        "https://news.web.nhk/newsweb/na/nd-20261126de82087"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-iphone-17-pro-max-amazon-black-friday/",
