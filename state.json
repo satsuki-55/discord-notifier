@@ -300,6 +300,8 @@
         "https://www.bbc.co.uk/news/videos/cq36gjw04pgjo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261126de81766",
+        "https://news.web.nhk/newsweb/na/nd-20261129de83218",
         "https://news.web.nhk/newsweb/na/nd-20261129de83339",
         "https://news.web.nhk/newsweb/na/nd-20261129de83322",
         "https://news.web.nhk/newsweb/na/nd-20261129de83221",
@@ -497,9 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81759",
         "https://news.web.nhk/newsweb/na/nd-20261126de82062",
         "https://news.web.nhk/newsweb/na/nd-20261126de81968",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82059",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82010",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81766"
+        "https://news.web.nhk/newsweb/na/nd-20261126de82059"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-technics-eah-a1000-review-bass/",
