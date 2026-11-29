@@ -300,6 +300,7 @@
         "https://www.bbc.co.uk/news/articles/cq62p64e13rno#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83222",
         "https://news.web.nhk/newsweb/na/nd-20261129de83247",
         "https://news.web.nhk/newsweb/na/nd-20261129de83238",
         "https://news.web.nhk/newsweb/na/nd-20261129de83235",
@@ -498,8 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81902",
         "https://news.web.nhk/newsweb/na/nd-20261120de78848",
         "https://news.web.nhk/newsweb/na/nd-20261126de81881",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81815",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81839"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81815"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/toyotomi_k3r-gm_stove/",
