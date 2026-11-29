@@ -299,6 +299,7 @@
         "https://www.bbc.co.uk/news/articles/c2l9vvj097lo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83161",
         "https://news.web.nhk/newsweb/na/nd-20261129de83122",
         "https://news.web.nhk/newsweb/na/nd-20261129de83127",
         "https://news.web.nhk/newsweb/na/nd-20261129de83123",
@@ -497,8 +498,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81731",
         "https://news.web.nhk/newsweb/na/nd-20261126de81713",
         "https://news.web.nhk/newsweb/na/nd-20261126de81692",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81684",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81678"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81684"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/amazon-g-shock-gma-s160-2611/",
