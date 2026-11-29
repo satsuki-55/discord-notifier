@@ -98,6 +98,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#1",
         "https://www.bbc.co.uk/news/articles/cw0k6n23453jo#1",
         "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no#1",
         "https://www.bbc.co.uk/news/articles/cmd7122nrnygo#0",
@@ -296,10 +297,10 @@
         "https://www.bbc.co.uk/news/articles/c6808dv4e817o#1",
         "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo#0",
         "https://www.bbc.co.uk/news/articles/ck62p4pzg4qyo#1",
-        "https://www.bbc.co.uk/news/articles/cq62p64e13rno#1",
-        "https://www.bbc.co.uk/news/articles/ck987119nl10o#1"
+        "https://www.bbc.co.uk/news/articles/cq62p64e13rno#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83227",
         "https://news.web.nhk/newsweb/na/nd-20261129de83219",
         "https://news.web.nhk/newsweb/na/nd-20261016de60175",
         "https://news.web.nhk/newsweb/na/nd-20261129de83151",
@@ -498,10 +499,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81839",
         "https://news.web.nhk/newsweb/na/nd-20261126de81810",
         "https://news.web.nhk/newsweb/na/nd-20261126de81818",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81809",
-        "https://news.web.nhk/newsweb/na/nd-20261120de78800"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81809"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/toyotomi_k3r-gm_stove/",
         "https://www.gizmodo.jp/article/2611-rolbahn-mini-holiday-notebook/",
         "https://www.gizmodo.jp/article/2611-nape-pro-se-usage/",
         "https://www.gizmodo.jp/article/russia-allegedly-sent-a-spy-to-california-to-stalk-palantir-employees/",
@@ -700,8 +701,7 @@
         "https://www.gizmodo.jp/article/zoom-neurig/",
         "https://www.gizmodo.jp/article/2611-g-shock-hotei-collab-gm5600/",
         "https://www.gizmodo.jp/article/wildbird_birdwatching-boots/",
-        "https://www.gizmodo.jp/article/ai-takeover-risk-openai-board-christiano/",
-        "https://www.gizmodo.jp/article/iphone-20-pro-titanium/"
+        "https://www.gizmodo.jp/article/ai-takeover-risk-openai-board-christiano/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
