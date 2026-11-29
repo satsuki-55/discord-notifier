@@ -300,6 +300,7 @@
         "https://www.bbc.co.uk/news/articles/c9vg23m2zzkko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83421",
         "https://news.web.nhk/newsweb/na/nd-20261130de83413",
         "https://news.web.nhk/newsweb/na/nd-20261126de82085",
         "https://news.web.nhk/newsweb/na/nd-20261124de80510",
@@ -498,8 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81876",
         "https://news.web.nhk/newsweb/na/nd-20261126de82101",
         "https://news.web.nhk/newsweb/na/nd-20261126de82115",
-        "https://news.web.nhk/newsweb/na/nd-20261124de80556",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82106"
+        "https://news.web.nhk/newsweb/na/nd-20261124de80556"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/amazon-yamazaki-monitorrack-tower-2611/",
