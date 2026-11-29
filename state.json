@@ -98,6 +98,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6x29nl15n9po#0",
         "https://www.bbc.co.uk/news/articles/cw33gr3ln1r1o#1",
         "https://www.bbc.co.uk/news/articles/c6174pld80rko#1",
         "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o#1",
@@ -296,10 +297,10 @@
         "https://www.bbc.co.uk/news/articles/cmvg23ql63ypo#1",
         "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o#1",
         "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o#0",
-        "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o#1",
-        "https://www.bbc.co.uk/news/articles/ck792lq4xrero#1"
+        "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261124de80556",
         "https://news.web.nhk/newsweb/na/nd-20261130de83425",
         "https://news.web.nhk/newsweb/na/nd-20261130de83421",
         "https://news.web.nhk/newsweb/na/nd-20261130de83413",
@@ -498,8 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de82125",
         "https://news.web.nhk/newsweb/na/nd-20261126de82112",
         "https://news.web.nhk/newsweb/na/nd-20261126de81876",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82101",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82115"
+        "https://news.web.nhk/newsweb/na/nd-20261126de82101"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-apple-smart-glasses-siri-ai/",
