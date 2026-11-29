@@ -98,6 +98,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#1",
         "https://www.bbc.co.uk/news/articles/cxvg29m9393do#0",
         "https://www.bbc.co.uk/news/articles/cxvg29m9393do#1",
         "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo#0",
@@ -296,8 +297,7 @@
         "https://www.bbc.co.uk/news/articles/cvj6lyz61rpko#1",
         "https://www.bbc.co.uk/news/articles/c6pw42ldpgn1o#0",
         "https://www.bbc.co.uk/news/articles/c38x05jrjnx7o#1",
-        "https://www.bbc.co.uk/news/articles/c38x05jrjnx7o#0",
-        "https://www.bbc.co.uk/news/videos/cmdx10e25r2qo#1"
+        "https://www.bbc.co.uk/news/articles/c38x05jrjnx7o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261129de83244",
@@ -502,6 +502,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81881"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-suzuki-spacia-base-multi-board/",
         "https://www.gizmodo.jp/article/matador-betalock-bike-lock/",
         "https://www.gizmodo.jp/article/valkey-orb-update/",
         "https://www.gizmodo.jp/article/the-best-lego-gifts-of-2026/",
@@ -700,8 +701,7 @@
         "https://www.gizmodo.jp/article/ai-phage-design-ecoli/",
         "https://www.gizmodo.jp/article/2611-depack-defrosting-machine/",
         "https://www.gizmodo.jp/article/2611-ukraine-winter-distributed-power/",
-        "https://www.gizmodo.jp/article/2611-kensington-expert-mouse-pro-tb900-eq-trackball/",
-        "https://www.gizmodo.jp/article/zoom-neurig/"
+        "https://www.gizmodo.jp/article/2611-kensington-expert-mouse-pro-tb900-eq-trackball/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
