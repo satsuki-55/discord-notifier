@@ -300,6 +300,7 @@
         "https://www.bbc.co.uk/news/articles/c9vg23m2zzkko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261126de82085",
         "https://news.web.nhk/newsweb/na/nd-20261124de80510",
         "https://news.web.nhk/newsweb/na/nd-20261129de83210",
         "https://news.web.nhk/newsweb/na/nd-20261129de83366",
@@ -498,10 +499,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de82115",
         "https://news.web.nhk/newsweb/na/nd-20261124de80556",
         "https://news.web.nhk/newsweb/na/nd-20261126de82106",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82095",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82098"
+        "https://news.web.nhk/newsweb/na/nd-20261126de82095"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-iphone-17-pro-max-amazon-black-friday-sale/",
         "https://www.gizmodo.jp/article/2611-iphone-17-pro-max-amazon-black-friday/",
         "https://www.gizmodo.jp/article/2611-unique-g-shock-models/",
         "https://www.gizmodo.jp/article/2611-wolbachia-mosquitoes-dengue-prevention/",
@@ -700,8 +701,7 @@
         "https://www.gizmodo.jp/article/2611-alphatheta-djm-a7-dj-mixer/",
         "https://www.gizmodo.jp/article/2611-mitsubishi-liqutenna-water-antenna/",
         "https://www.gizmodo.jp/article/2611-smart-speaker-data-usage-bug/",
-        "https://www.gizmodo.jp/article/2611-nvidia-jensen-huang-returns-as-ceo/",
-        "https://www.gizmodo.jp/article/2611-nasa-black-hole-simulation/"
+        "https://www.gizmodo.jp/article/2611-nvidia-jensen-huang-returns-as-ceo/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
