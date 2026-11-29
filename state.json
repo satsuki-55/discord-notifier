@@ -98,6 +98,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/c6vg2rjz7050o#1",
         "https://www.bbc.co.uk/news/articles/cqlym41jnezgo#1",
         "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo#1",
         "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#0",
@@ -296,10 +297,11 @@
         "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o#0",
         "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo#0",
         "https://www.bbc.co.uk/news/articles/ck053epz2ppmo#1",
-        "https://www.bbc.co.uk/news/articles/cr1ewjpgd2llo#1",
-        "https://www.bbc.co.uk/news/articles/cvj6lyz61rpko#1"
+        "https://www.bbc.co.uk/news/articles/cr1ewjpgd2llo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83301",
+        "https://news.web.nhk/newsweb/na/nd-20261129de83298",
         "https://news.web.nhk/newsweb/na/nd-20261126de81952",
         "https://news.web.nhk/newsweb/na/nd-20261129de83312",
         "https://news.web.nhk/newsweb/na/nd-20261129de83320",
@@ -497,9 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de82038",
         "https://news.web.nhk/newsweb/na/nd-20261126de81988",
         "https://news.web.nhk/newsweb/na/nd-20261126de81627",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81970",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81984",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81947"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81970"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-galaxy-z-fold8-ultra-sale/",
