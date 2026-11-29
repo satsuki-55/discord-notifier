@@ -98,6 +98,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqlym41jnezgo#1",
         "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo#1",
         "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#0",
         "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#1",
@@ -296,10 +297,10 @@
         "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo#0",
         "https://www.bbc.co.uk/news/articles/ck053epz2ppmo#1",
         "https://www.bbc.co.uk/news/articles/cr1ewjpgd2llo#1",
-        "https://www.bbc.co.uk/news/articles/cvj6lyz61rpko#1",
-        "https://www.bbc.co.uk/news/articles/c6pw42ldpgn1o#0"
+        "https://www.bbc.co.uk/news/articles/cvj6lyz61rpko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83320",
         "https://news.web.nhk/newsweb/na/nd-20261129de83253",
         "https://news.web.nhk/newsweb/na/nd-20261129de83288",
         "https://news.web.nhk/newsweb/na/nd-20261129de83295",
@@ -498,8 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81984",
         "https://news.web.nhk/newsweb/na/nd-20261126de81947",
         "https://news.web.nhk/newsweb/na/nd-20261126de81908",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81952",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81920"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81952"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-suzuki-spacia-base-multi-board/",
