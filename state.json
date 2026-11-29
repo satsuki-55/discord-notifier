@@ -300,6 +300,7 @@
         "https://www.bbc.co.uk/sport/boxing/articles/cwj3klxj10edo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83345",
         "https://news.web.nhk/newsweb/na/nd-20261129de83350",
         "https://news.web.nhk/newsweb/na/nd-20261126de81766",
         "https://news.web.nhk/newsweb/na/nd-20261129de83218",
@@ -498,10 +499,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de82072",
         "https://news.web.nhk/newsweb/na/nd-20261126de82054",
         "https://news.web.nhk/newsweb/na/nd-20261126de81759",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82062",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81968"
+        "https://news.web.nhk/newsweb/na/nd-20261126de82062"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-wolbachia-mosquitoes-dengue-prevention/",
         "https://www.gizmodo.jp/article/2611-technics-eah-a1000-review-bass/",
         "https://www.gizmodo.jp/article/godzilla-megamullion-geological-heritage/",
         "https://www.gizmodo.jp/article/datacenter-heat-tomato-greenhouse-colorado/",
@@ -700,8 +701,7 @@
         "https://www.gizmodo.jp/article/2611-nvidia-jensen-huang-returns-as-ceo/",
         "https://www.gizmodo.jp/article/2611-nasa-black-hole-simulation/",
         "https://www.gizmodo.jp/article/2611-razer-haptics-gaming-chair/",
-        "https://www.gizmodo.jp/article/global_elderly_scams_ftc_report/",
-        "https://www.gizmodo.jp/article/2611-belkin-iphone-duo-screen-protector-review/"
+        "https://www.gizmodo.jp/article/global_elderly_scams_ftc_report/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
