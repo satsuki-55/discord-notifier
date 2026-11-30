@@ -301,6 +301,7 @@
         "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83916",
         "https://news.web.nhk/newsweb/na/nd-20261130de83887",
         "https://news.web.nhk/newsweb/na/nd-20261130de83917",
         "https://news.web.nhk/newsweb/na/nd-20261130de83895",
@@ -499,10 +500,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82640",
         "https://news.web.nhk/newsweb/na/nd-20261127de82683",
         "https://news.web.nhk/newsweb/na/nd-20261127de82680",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82597",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82594"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82597"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/google_mirror-dimension_ai-agents/",
         "https://www.gizmodo.jp/article/2611-google-account-suspension-false-positive-restored/",
         "https://www.gizmodo.jp/article/amazon-drone-crash-shampoo/",
         "https://www.gizmodo.jp/article/anker-nano-ii-65w-charger-sale/",
@@ -701,8 +702,7 @@
         "https://www.gizmodo.jp/article/ff5ec653-e430-451d-bf12-946b4d35c6b0/",
         "https://www.gizmodo.jp/article/2611-indie-game-award-ai-usage-controversy/",
         "https://www.gizmodo.jp/article/2611-riemann-hypothesis-lean-claude-proof/",
-        "https://www.gizmodo.jp/article/gpu-jesus-has-risen-and-the-tech-bros-are-rejoicing/",
-        "https://www.gizmodo.jp/article/2611-roomba-black-friday-sale-100k-off/"
+        "https://www.gizmodo.jp/article/gpu-jesus-has-risen-and-the-tech-bros-are-rejoicing/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
