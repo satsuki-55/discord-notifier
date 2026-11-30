@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83994",
         "https://news.web.nhk/newsweb/na/nd-20261130de83976",
         "https://news.web.nhk/newsweb/na/nd-20261130de84004",
         "https://news.web.nhk/newsweb/na/nd-20261130de84002",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82241",
         "https://news.web.nhk/newsweb/na/nd-20261127de82753",
         "https://news.web.nhk/newsweb/na/nd-20261127de82748",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82743",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82735"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82743"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-google-maps-eta-faster/",
