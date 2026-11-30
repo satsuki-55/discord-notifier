@@ -301,6 +301,7 @@
         "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83450",
         "https://news.web.nhk/newsweb/na/nd-20261130de83571",
         "https://news.web.nhk/newsweb/na/nd-20261130de83562",
         "https://news.web.nhk/newsweb/na/nd-20261130de83555",
@@ -499,8 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81804",
         "https://news.web.nhk/newsweb/na/nd-20261127de82181",
         "https://news.web.nhk/newsweb/na/nd-20261127de82191",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82180",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82128"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82180"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-alphatheta-hdj-f5-soniclink-dj-headphones/",
