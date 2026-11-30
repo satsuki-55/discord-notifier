@@ -99,6 +99,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck1wr39prelgo#1",
         "https://www.bbc.co.uk/news/articles/ck1wr39prelgo#0",
         "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o#1",
         "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo#1",
@@ -297,10 +298,10 @@
         "https://www.bbc.co.uk/news/articles/c8wy5vnpggnpo#1",
         "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o#0",
         "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po#1",
-        "https://www.bbc.co.uk/news/articles/crx209ekq5xdo#1",
-        "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o#1"
+        "https://www.bbc.co.uk/news/articles/crx209ekq5xdo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83908",
         "https://news.web.nhk/newsweb/na/nd-20261028de67176",
         "https://news.web.nhk/newsweb/na/nd-20261130de83896",
         "https://news.web.nhk/newsweb/na/nd-20261130de83448",
@@ -499,8 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82486",
         "https://news.web.nhk/newsweb/na/nd-20261127de82378",
         "https://news.web.nhk/newsweb/na/nd-20261127de82452",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82442",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82226"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82442"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-ugreen-amazon-black-friday-sale/",
