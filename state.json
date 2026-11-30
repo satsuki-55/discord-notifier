@@ -99,6 +99,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c5vg2n83rxjgo#0",
+        "https://www.bbc.co.uk/news/articles/cqlymzvgvzyro#1",
+        "https://www.bbc.co.uk/news/articles/cq39g7dxl293o#1",
         "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#0",
         "https://www.bbc.co.uk/news/articles/ck1wr39prelgo#1",
         "https://www.bbc.co.uk/news/articles/ck1wr39prelgo#0",
@@ -295,12 +298,10 @@
         "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo#1",
         "https://www.bbc.co.uk/news/articles/cqx2e315rz00o#1",
         "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo#0",
-        "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo#1",
-        "https://www.bbc.co.uk/news/articles/c8wy5vnpggnpo#1",
-        "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o#0",
-        "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po#1"
+        "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83915",
         "https://news.web.nhk/newsweb/na/nd-20261130de83911",
         "https://news.web.nhk/newsweb/na/nd-20261130de83908",
         "https://news.web.nhk/newsweb/na/nd-20261028de67176",
@@ -499,8 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82484",
         "https://news.web.nhk/newsweb/na/nd-20261127de82528",
         "https://news.web.nhk/newsweb/na/nd-20261127de82486",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82378",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82452"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82378"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/the-north-face_vectiv-nuptse-gore-tex_review/",
