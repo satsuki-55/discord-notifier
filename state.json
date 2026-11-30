@@ -100,6 +100,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o#0",
+        "https://www.bbc.co.uk/news/articles/cm20q9v7q094o#1",
         "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o#1",
         "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o#0",
         "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro#1",
@@ -297,11 +299,10 @@
         "https://www.bbc.co.uk/news/articles/cvwy08g70ldko#0",
         "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko#2",
         "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo#2",
-        "https://www.bbc.co.uk/news/articles/ck792l9q07xro#2",
-        "https://www.bbc.co.uk/news/articles/cq3dgp88p744o#2",
-        "https://www.bbc.co.uk/news/articles/cr9309nyg2vno#2"
+        "https://www.bbc.co.uk/news/articles/ck792l9q07xro#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84013",
         "https://news.web.nhk/newsweb/na/nd-20261130de83997",
         "https://news.web.nhk/newsweb/na/nd-20261201de84032",
         "https://news.web.nhk/newsweb/na/nd-20261201de84010",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82769",
         "https://news.web.nhk/newsweb/na/nd-20261127de82770",
         "https://news.web.nhk/newsweb/na/nd-20261127de82765",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82772",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82763"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82772"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-google-maps-eta-faster/",
