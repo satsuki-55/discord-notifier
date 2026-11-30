@@ -100,6 +100,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/ckvg20y511p4o#0",
+        "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo#0",
+        "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o#1",
         "https://www.bbc.co.uk/news/articles/cxzd9rvg8g68o#1",
         "https://www.bbc.co.uk/weather/articles/cqlyklljpxgvo#1",
         "https://www.bbc.co.uk/news/articles/cxzd9rvg8g68o#0",
@@ -296,10 +299,7 @@
         "https://www.bbc.co.uk/news/articles/c65y1k8qx7q4o#1",
         "https://www.bbc.co.uk/news/articles/cq074p95z4llo#1",
         "https://www.bbc.co.uk/news/articles/cq074p95z4llo#0",
-        "https://www.bbc.co.uk/news/articles/c5vg2990y1pno#1",
-        "https://www.bbc.co.uk/news/videos/cqm251rv0vyyo#1",
-        "https://www.bbc.co.uk/news/articles/cw9874p114dro#0",
-        "https://www.bbc.co.uk/news/videos/ckvg20y511p4o#0"
+        "https://www.bbc.co.uk/news/articles/c5vg2990y1pno#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261130de83969",
@@ -504,6 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82640"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-bose-ultra-open-earbuds-amazon-sale/",
         "https://www.gizmodo.jp/article/2611-aist-euglena-battery-binder/",
         "https://www.gizmodo.jp/article/20-years-of-gizmodojp-taku-takahashi/",
         "https://www.gizmodo.jp/article/switchbot-curtain-3-black-friday/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/2611-peltier-food-factory-hood/",
         "https://www.gizmodo.jp/article/2611-xtool-c1-color-cutter-sticker-printer/",
         "https://www.gizmodo.jp/article/2611-x-timeline-undo-update-feature/",
-        "https://www.gizmodo.jp/article/2611-us-data-center-construction-ban/",
-        "https://www.gizmodo.jp/article/2611-claude-black-market-china-russia/"
+        "https://www.gizmodo.jp/article/2611-us-data-center-construction-ban/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
