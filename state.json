@@ -301,6 +301,7 @@
         "https://www.bbc.co.uk/news/articles/c58j4pw9xjrlo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83580",
         "https://news.web.nhk/newsweb/na/nd-20261130de83577",
         "https://news.web.nhk/newsweb/na/nd-20261130de83609",
         "https://news.web.nhk/newsweb/na/nd-20261130de83558",
@@ -499,8 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82198",
         "https://news.web.nhk/newsweb/na/nd-20261127de82199",
         "https://news.web.nhk/newsweb/na/nd-20261127de82164",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82197",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82144"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82197"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-elecom-next-li-plus-battery/",
