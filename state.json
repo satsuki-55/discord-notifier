@@ -99,6 +99,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o#0",
+        "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o#0",
+        "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o#1",
         "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo#0",
         "https://www.bbc.co.uk/news/articles/c6174w90yr4eo#0",
         "https://www.bbc.co.uk/news/articles/c65yme31k7m2o#1",
@@ -295,12 +298,11 @@
         "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do#1",
         "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do#0",
         "https://www.bbc.co.uk/news/articles/c65y1k8qx7q4o#0",
-        "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo#0",
-        "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo#1",
-        "https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o#0",
-        "https://www.bbc.co.uk/sport/boxing/articles/c539gd2x2ye1o#1"
+        "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83695",
+        "https://news.web.nhk/newsweb/na/nd-20261130de83693",
         "https://news.web.nhk/newsweb/na/nd-20261130de83678",
         "https://news.web.nhk/newsweb/na/nd-20261130de83641",
         "https://news.web.nhk/newsweb/na/nd-20261130de83616",
@@ -498,9 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82318",
         "https://news.web.nhk/newsweb/na/nd-20261127de82248",
         "https://news.web.nhk/newsweb/na/nd-20261127de82211",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82236",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82227",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82195"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82236"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-fujifilm-x-half-deal/",
