@@ -100,6 +100,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo#1",
         "https://www.bbc.co.uk/news/articles/cvze760e47ddo#0",
         "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo#1",
         "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo#0",
@@ -298,10 +299,10 @@
         "https://www.bbc.co.uk/news/articles/c98r7ydp7v0ko#0",
         "https://www.bbc.co.uk/news/articles/c6074pyreg2eo#1",
         "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o#1",
-        "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o#1",
-        "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go#0"
+        "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83924",
         "https://news.web.nhk/newsweb/na/nd-20261201de84060",
         "https://news.web.nhk/newsweb/na/nd-20261201de84055",
         "https://news.web.nhk/newsweb/na/nd-20261201de84039",
@@ -500,10 +501,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82826",
         "https://news.web.nhk/newsweb/na/nd-20261127de82756",
         "https://news.web.nhk/newsweb/na/nd-20261127de82786",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82788",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82805"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82788"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-cross-media-tsundoku-holder-review/",
         "https://www.gizmodo.jp/article/2612-dualsense-sale-under-10000-yen/",
         "https://www.gizmodo.jp/article/2611-google-maps-eta-faster/",
         "https://www.gizmodo.jp/article/285166-2611-amazon-anker-hdmiswitch/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/2611-nvidia-jensen-huang-return-national-security/",
         "https://www.gizmodo.jp/article/macbook-trackpad-speaker-hack/",
         "https://www.gizmodo.jp/article/meta-greenhouse-gas-emissions-target-review/",
-        "https://www.gizmodo.jp/article/neuralink-veterinary-technician-job/",
-        "https://www.gizmodo.jp/article/2611-ancient-amazon-city-discovered-by-lidar/"
+        "https://www.gizmodo.jp/article/neuralink-veterinary-technician-job/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
