@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84037",
         "https://news.web.nhk/newsweb/na/nd-20261201de84017",
         "https://news.web.nhk/newsweb/na/nd-20261201de84007",
         "https://news.web.nhk/newsweb/na/nd-20261201de84012",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82783",
         "https://news.web.nhk/newsweb/na/nd-20261127de82776",
         "https://news.web.nhk/newsweb/na/nd-20261127de82782",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82785",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82780"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82785"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-google-maps-eta-faster/",
