@@ -99,6 +99,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o#0",
         "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o#0",
         "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko#1",
         "https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o#0",
@@ -297,10 +298,11 @@
         "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo#1",
         "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o#0",
         "https://www.bbc.co.uk/news/articles/ck053e1d3ly1o#1",
-        "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do#1",
-        "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do#0"
+        "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83777",
+        "https://news.web.nhk/newsweb/na/nd-20261130de83704",
         "https://news.web.nhk/newsweb/na/nd-20261130de83781",
         "https://news.web.nhk/newsweb/na/nd-20261130de83713",
         "https://news.web.nhk/newsweb/na/nd-20261130de83766",
@@ -498,9 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82383",
         "https://news.web.nhk/newsweb/na/nd-20261127de82343",
         "https://news.web.nhk/newsweb/na/nd-20261127de82328",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82369",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82351",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82364"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82369"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-fujifilm-x-half-deal/",
