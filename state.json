@@ -301,6 +301,8 @@
         "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83735",
+        "https://news.web.nhk/newsweb/na/nd-20261130de83857",
         "https://news.web.nhk/newsweb/na/nd-20261130de83852",
         "https://news.web.nhk/newsweb/na/nd-20261130de83799",
         "https://news.web.nhk/newsweb/na/nd-20261127de82369",
@@ -498,9 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82226",
         "https://news.web.nhk/newsweb/na/nd-20261028de67172",
         "https://news.web.nhk/newsweb/na/nd-20261127de82221",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82417",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82399",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82393"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82417"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-ugreen-amazon-black-friday-sale/",
