@@ -98,6 +98,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/ckz74pv3q38no#0",
+        "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0",
         "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o#0",
         "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo#0",
         "https://www.bbc.co.uk/news/articles/ck62pw71237wo#1",
@@ -295,9 +297,7 @@
         "https://www.bbc.co.uk/news/articles/c58j4pw9xjrlo#0",
         "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo#1",
         "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o#0",
-        "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po#0",
-        "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o#0",
-        "https://www.bbc.co.uk/news/articles/ck053e1d3ly1o#0"
+        "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261130de83431",
@@ -502,6 +502,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de82129"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-toyotomi-rainbow-stove-review/",
         "https://www.gizmodo.jp/article/2611-ugreen-smartphone-accessories-5-selection/",
         "https://www.gizmodo.jp/article/nape-pro-serato-dj-pro-controller/",
         "https://www.gizmodo.jp/article/2611-nape-pro-se-setup-keymap/",
@@ -700,8 +701,7 @@
         "https://www.gizmodo.jp/article/2611-meta-ai-muse-charm-price/",
         "https://www.gizmodo.jp/article/datacenter-waste-heat-shrimp-farming/",
         "https://www.gizmodo.jp/article/2611-human-population-bottleneck/",
-        "https://www.gizmodo.jp/article/2611-anker-eufy-window-camera-e10/",
-        "https://www.gizmodo.jp/article/2611-rohanarun_alpoge_rh_replay/"
+        "https://www.gizmodo.jp/article/2611-anker-eufy-window-camera-e10/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
