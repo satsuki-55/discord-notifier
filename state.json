@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84082",
         "https://news.web.nhk/newsweb/na/nd-20261201de84089",
         "https://news.web.nhk/newsweb/na/nd-20261201de84009",
         "https://news.web.nhk/newsweb/na/nd-20261201de84078",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82824",
         "https://news.web.nhk/newsweb/na/nd-20261128de82816",
         "https://news.web.nhk/newsweb/na/nd-20261128de82819",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82821",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82826"
+        "https://news.web.nhk/newsweb/na/nd-20261128de82821"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-product-red-airpods-max-2/",
