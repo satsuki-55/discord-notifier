@@ -301,6 +301,7 @@
         "https://www.bbc.co.uk/news/articles/cm0jx92d07n5o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83641",
         "https://news.web.nhk/newsweb/na/nd-20261130de83616",
         "https://news.web.nhk/newsweb/na/nd-20261130de83645",
         "https://news.web.nhk/newsweb/na/nd-20261130de83580",
@@ -499,8 +500,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82236",
         "https://news.web.nhk/newsweb/na/nd-20261127de82227",
         "https://news.web.nhk/newsweb/na/nd-20261127de82195",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82198",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82199"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82198"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-super-el-nino-peak/",
