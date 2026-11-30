@@ -300,6 +300,7 @@
         "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83490",
         "https://news.web.nhk/newsweb/na/nd-20261130de83540",
         "https://news.web.nhk/newsweb/na/nd-20261130de83495",
         "https://news.web.nhk/newsweb/na/nd-20261130de83512",
@@ -498,8 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82160",
         "https://news.web.nhk/newsweb/na/nd-20261127de82163",
         "https://news.web.nhk/newsweb/na/nd-20261127de82139",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82183",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82148"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82183"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-kindle-2026-review/",
