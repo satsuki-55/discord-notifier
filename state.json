@@ -98,6 +98,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck62pw71237wo#0",
         "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o#0",
         "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo#0",
         "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko#0",
@@ -296,10 +297,10 @@
         "https://www.bbc.co.uk/news/articles/c65y10j841jpo#0",
         "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo#0",
         "https://www.bbc.co.uk/news/articles/c65yme31k7m2o#0",
-        "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo#1",
-        "https://www.bbc.co.uk/sport/football/articles/cwp809d7yp4go#1"
+        "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83432",
         "https://news.web.nhk/newsweb/na/nd-20261130de83424",
         "https://news.web.nhk/newsweb/na/nd-20261124de80556",
         "https://news.web.nhk/newsweb/na/nd-20261130de83425",
@@ -498,8 +499,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de82129",
         "https://news.web.nhk/newsweb/na/nd-20261126de82126",
         "https://news.web.nhk/newsweb/na/nd-20261126de82125",
-        "https://news.web.nhk/newsweb/na/nd-20261126de82112",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81876"
+        "https://news.web.nhk/newsweb/na/nd-20261126de82112"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-nape-pro-se-setup-keymap/",
