@@ -99,6 +99,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o#0",
+        "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o#1",
         "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#0",
         "https://www.bbc.co.uk/news/articles/c5vg2n83rxjgo#0",
         "https://www.bbc.co.uk/news/articles/cqlymzvgvzyro#1",
@@ -296,9 +298,7 @@
         "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o#1",
         "https://www.bbc.co.uk/news/articles/ckp80d8vz1ego#0",
         "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o#1",
-        "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo#1",
-        "https://www.bbc.co.uk/news/articles/cqx2e315rz00o#1",
-        "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo#0"
+        "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261130de83921",
@@ -503,6 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82680"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-ao3-mirror-site-shutdown-17yo/",
         "https://www.gizmodo.jp/article/google_mirror-dimension_ai-agents/",
         "https://www.gizmodo.jp/article/2611-google-account-suspension-false-positive-restored/",
         "https://www.gizmodo.jp/article/amazon-drone-crash-shampoo/",
@@ -701,8 +702,7 @@
         "https://www.gizmodo.jp/article/2611-claude-black-market-china-russia/",
         "https://www.gizmodo.jp/article/ff5ec653-e430-451d-bf12-946b4d35c6b0/",
         "https://www.gizmodo.jp/article/2611-indie-game-award-ai-usage-controversy/",
-        "https://www.gizmodo.jp/article/2611-riemann-hypothesis-lean-claude-proof/",
-        "https://www.gizmodo.jp/article/gpu-jesus-has-risen-and-the-tech-bros-are-rejoicing/"
+        "https://www.gizmodo.jp/article/2611-riemann-hypothesis-lean-claude-proof/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
