@@ -301,6 +301,7 @@
         "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83562",
         "https://news.web.nhk/newsweb/na/nd-20261130de83555",
         "https://news.web.nhk/newsweb/na/nd-20261130de83444",
         "https://news.web.nhk/newsweb/na/nd-20261130de83490",
@@ -499,10 +500,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261127de82191",
         "https://news.web.nhk/newsweb/na/nd-20261127de82180",
         "https://news.web.nhk/newsweb/na/nd-20261126de82128",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82160",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82163"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82160"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-alphatheta-hdj-f5-soniclink-dj-headphones/",
         "https://www.gizmodo.jp/article/nape-pro-se-heavy-ball-custom-re/",
         "https://www.gizmodo.jp/article/2611-cio-flex-cable-7cm/",
         "https://www.gizmodo.jp/article/2611-kindle-2026-review/",
@@ -701,8 +702,7 @@
         "https://www.gizmodo.jp/article/2611-underwater-trash-can-microplastics/",
         "https://www.gizmodo.jp/article/2611-motorola-razr-flex-specs-leak/",
         "https://www.gizmodo.jp/article/2611-reuters-journalists-ai-strike-vote/",
-        "https://www.gizmodo.jp/article/2611-waymo-robotaxi-safety-suspension/",
-        "https://www.gizmodo.jp/article/2611-meta-ai-muse-charm-price/"
+        "https://www.gizmodo.jp/article/2611-waymo-robotaxi-safety-suspension/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
