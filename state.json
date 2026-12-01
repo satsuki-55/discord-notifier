@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84121",
         "https://news.web.nhk/newsweb/na/nd-20261201de84117",
         "https://news.web.nhk/newsweb/na/nd-20261201de84118",
         "https://news.web.nhk/newsweb/na/nd-20261201de84104",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82848",
         "https://news.web.nhk/newsweb/na/nd-20261128de82844",
         "https://news.web.nhk/newsweb/na/nd-20261128de82839",
-        "https://news.web.nhk/newsweb/na/nd-20261127de82632",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82831"
+        "https://news.web.nhk/newsweb/na/nd-20261127de82632"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/mio-click-fidget-toy/",
