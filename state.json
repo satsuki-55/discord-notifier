@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84358",
         "https://news.web.nhk/newsweb/na/nd-20261201de84371",
         "https://news.web.nhk/newsweb/na/nd-20261201de84400",
         "https://news.web.nhk/newsweb/na/nd-20261111de73909",
@@ -500,10 +501,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83127",
         "https://news.web.nhk/newsweb/na/nd-20261129de83123",
         "https://news.web.nhk/newsweb/na/nd-20261128de83060",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83132",
-        "https://news.web.nhk/newsweb/na/nd-20261128de83071"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83132"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-huawei-watch-air-apple-watch-future/",
         "https://www.gizmodo.jp/article/saloon-desk_sofa_work_gaming/",
         "https://www.gizmodo.jp/article/2612-tourbox-elite-plus-black-friday/",
         "https://www.gizmodo.jp/article/2612-anker-soundcore-liberty-5-pro-max/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/commercial-space-travel-virgin-galactic-apeiron/",
         "https://www.gizmodo.jp/article/motorola-signature_launch/",
         "https://www.gizmodo.jp/article/2611-anker-2-in-1-usb-c-cable/",
-        "https://www.gizmodo.jp/article/2611-lego-yoshi-adults-welcome/",
-        "https://www.gizmodo.jp/article/2611-iphone-18-and-iphone-air-2-dummy-models-leaked/"
+        "https://www.gizmodo.jp/article/2611-lego-yoshi-adults-welcome/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
