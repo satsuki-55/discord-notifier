@@ -302,6 +302,8 @@
         "https://www.bbc.co.uk/news/articles/cqlym41jnezgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261128de82980",
+        "https://news.web.nhk/newsweb/na/nd-20261201de84333",
         "https://news.web.nhk/newsweb/na/nd-20261201de84308",
         "https://news.web.nhk/newsweb/na/nd-20261201de84311",
         "https://news.web.nhk/newsweb/na/nd-20261201de84148",
@@ -499,11 +501,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261028de67174",
         "https://news.web.nhk/newsweb/na/nd-20261128de83021",
         "https://news.web.nhk/newsweb/na/nd-20261128de82993",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82992",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81547",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82980"
+        "https://news.web.nhk/newsweb/na/nd-20261128de82992"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-amazon-now-black-friday/",
         "https://www.gizmodo.jp/article/amazon_smart-glasses_surveillance/",
         "https://www.gizmodo.jp/article/2612-openai-sues-apple-trade-secrets/",
         "https://www.gizmodo.jp/article/2612-kaedear-dial-chain-lock-review/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/2611-iphone-18-and-iphone-air-2-dummy-models-leaked/",
         "https://www.gizmodo.jp/article/2611-elecom-bluetooth-fingerprint-reader/",
         "https://www.gizmodo.jp/article/2611-jensen-huang-nvidia-ceo-return-market-cap/",
-        "https://www.gizmodo.jp/article/2611-nitori-suisui-mat/",
-        "https://www.gizmodo.jp/article/nasa-asteroid-dart-hera-live/"
+        "https://www.gizmodo.jp/article/2611-nitori-suisui-mat/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
