@@ -100,6 +100,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo#1",
         "https://www.bbc.co.uk/news/articles/cvze760e47ddo#1",
         "https://www.bbc.co.uk/news/articles/cm8x012rged9o#0",
         "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko#1",
@@ -298,8 +299,7 @@
         "https://www.bbc.co.uk/news/articles/cqlym41jnezgo#0",
         "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo#0",
         "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo#0",
-        "https://www.bbc.co.uk/news/articles/crp3evzxy71lo#1",
-        "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o#2"
+        "https://www.bbc.co.uk/news/articles/crp3evzxy71lo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261201de84266",
@@ -504,6 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82963"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/amazon_smart-glasses_surveillance/",
         "https://www.gizmodo.jp/article/2612-openai-sues-apple-trade-secrets/",
         "https://www.gizmodo.jp/article/2612-kaedear-dial-chain-lock-review/",
         "https://www.gizmodo.jp/article/2611-apple-watch-series-10-to-ultra-4-review/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/2611-elecom-bluetooth-fingerprint-reader/",
         "https://www.gizmodo.jp/article/2611-jensen-huang-nvidia-ceo-return-market-cap/",
         "https://www.gizmodo.jp/article/2611-nitori-suisui-mat/",
-        "https://www.gizmodo.jp/article/nasa-asteroid-dart-hera-live/",
-        "https://www.gizmodo.jp/article/e49253df-fc89-4d17-b88b-af7d3bc129fa/"
+        "https://www.gizmodo.jp/article/nasa-asteroid-dart-hera-live/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
