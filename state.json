@@ -102,6 +102,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqlykdg89g4jo#1",
         "https://www.bbc.co.uk/news/articles/cmn907005893o#1",
         "https://www.bbc.co.uk/news/articles/cmn907005893o#0",
         "https://www.bbc.co.uk/news/articles/cwm2j720yjeko#1",
@@ -300,10 +301,10 @@
         "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo#1",
         "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#3",
         "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo#3",
-        "https://www.bbc.co.uk/news/articles/cmgreqerdz75o#0",
-        "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo#1"
+        "https://www.bbc.co.uk/news/articles/cmgreqerdz75o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84653",
         "https://news.web.nhk/newsweb/na/nd-20261201de84322",
         "https://news.web.nhk/newsweb/na/nd-20261201de84671",
         "https://news.web.nhk/newsweb/na/nd-20261201de84669",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83197",
         "https://news.web.nhk/newsweb/na/nd-20261129de83301",
         "https://news.web.nhk/newsweb/na/nd-20261129de83298",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81952",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83312"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81952"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-swafan-ultra-120-game-fan/",
