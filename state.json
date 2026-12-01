@@ -304,6 +304,8 @@
         "https://www.bbc.co.uk/news/articles/cw0737zzn50mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84636",
+        "https://news.web.nhk/newsweb/na/nd-20261201de84629",
         "https://news.web.nhk/newsweb/na/nd-20261201de84622",
         "https://news.web.nhk/newsweb/na/nd-20261201de84619",
         "https://news.web.nhk/newsweb/na/nd-20261201de84623",
@@ -501,9 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83247",
         "https://news.web.nhk/newsweb/na/nd-20261129de83238",
         "https://news.web.nhk/newsweb/na/nd-20261129de83235",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83227",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83219",
-        "https://news.web.nhk/newsweb/na/nd-20261016de60175"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83227"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/",
