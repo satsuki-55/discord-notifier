@@ -102,6 +102,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmn907005893o#0",
+        "https://www.bbc.co.uk/news/articles/cwm2j720yjeko#1",
         "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno#0",
         "https://www.bbc.co.uk/news/articles/cmd617633dp5o#0",
         "https://www.bbc.co.uk/news/articles/cjlydkypl13wo#1",
@@ -299,11 +301,10 @@
         "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo#3",
         "https://www.bbc.co.uk/news/articles/cmgreqerdz75o#0",
         "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo#1",
-        "https://www.bbc.co.uk/news/videos/c6vg2rjz7050o#3",
-        "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o#0",
-        "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo#0"
+        "https://www.bbc.co.uk/news/videos/c6vg2rjz7050o#3"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84322",
         "https://news.web.nhk/newsweb/na/nd-20261201de84671",
         "https://news.web.nhk/newsweb/na/nd-20261201de84669",
         "https://news.web.nhk/newsweb/na/nd-20261201de84628",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83301",
         "https://news.web.nhk/newsweb/na/nd-20261129de83298",
         "https://news.web.nhk/newsweb/na/nd-20261126de81952",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83312",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83320"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83312"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/",
