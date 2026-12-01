@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/cxzd9rvg8g68o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84759",
         "https://news.web.nhk/newsweb/na/nd-20261201de84704",
         "https://news.web.nhk/newsweb/na/nd-20261202de84771",
         "https://news.web.nhk/newsweb/na/nd-20261202de84760",
@@ -502,10 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83431",
         "https://news.web.nhk/newsweb/na/nd-20261130de83446",
         "https://news.web.nhk/newsweb/na/nd-20261130de83442",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83432",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83424"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83432"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-claude-next-model-delay-safety/",
         "https://www.gizmodo.jp/article/2612-ai-life-evolution-generation/",
         "https://www.gizmodo.jp/article/303820-amazon-anker-power-bank-2612/",
         "https://www.gizmodo.jp/article/samsung-humanoid-robot-hr-ces-2027/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/2611-gt-air-3-smart-ar-helmet/",
         "https://www.gizmodo.jp/article/eitwatch/",
         "https://www.gizmodo.jp/article/miyabull-phone-ai-fraud-detection-bbss/",
-        "https://www.gizmodo.jp/article/2611-g-shock-hidden-gm-2110hdn-8ajr/",
-        "https://www.gizmodo.jp/article/garmin_forerunner-570_review/"
+        "https://www.gizmodo.jp/article/2611-g-shock-hidden-gm-2110hdn-8ajr/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
