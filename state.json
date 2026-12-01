@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84707",
         "https://news.web.nhk/newsweb/na/nd-20261201de84702",
         "https://news.web.nhk/newsweb/na/nd-20261201de84688",
         "https://news.web.nhk/newsweb/na/nd-20261201de84123",
@@ -502,10 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83218",
         "https://news.web.nhk/newsweb/na/nd-20261129de83339",
         "https://news.web.nhk/newsweb/na/nd-20261129de83322",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83221",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83197"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83221"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/jumping-jacks-gadget-73/",
         "https://www.gizmodo.jp/article/2612-amazon-yamazaki-hokori/",
         "https://www.gizmodo.jp/article/2612-bondi-blue-spigen-case/",
         "https://www.gizmodo.jp/article/2612-favorite-drinks/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/2611-shure-mv360-mic/",
         "https://www.gizmodo.jp/article/renault-5_ev/",
         "https://www.gizmodo.jp/article/2611-coffee-and-bowel-movement-study/",
-        "https://www.gizmodo.jp/article/2611-superwood-stronger-than-steel/",
-        "https://www.gizmodo.jp/article/gta6-miami-reality-check/"
+        "https://www.gizmodo.jp/article/2611-superwood-stronger-than-steel/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
