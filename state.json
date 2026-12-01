@@ -102,6 +102,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o#0",
+        "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo#1",
         "https://www.bbc.co.uk/news/videos/cx62pljm88y2o#3",
         "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o#3",
         "https://www.bbc.co.uk/news/videos/cmde1697xx0lo#0",
@@ -299,11 +301,11 @@
         "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#0",
         "https://www.bbc.co.uk/news/articles/c5vg2n83rxjgo#0",
         "https://www.bbc.co.uk/news/articles/cqlymzvgvzyro#1",
-        "https://www.bbc.co.uk/news/articles/cq39g7dxl293o#1",
-        "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#0",
-        "https://www.bbc.co.uk/news/articles/ck1wr39prelgo#1"
+        "https://www.bbc.co.uk/news/articles/cq39g7dxl293o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84743",
+        "https://news.web.nhk/newsweb/na/nd-20261202de84737",
         "https://news.web.nhk/newsweb/na/nd-20261202de84751",
         "https://news.web.nhk/newsweb/na/nd-20261201de84722",
         "https://news.web.nhk/newsweb/na/nd-20261201de84712",
@@ -501,9 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83399",
         "https://news.web.nhk/newsweb/na/nd-20261130de83400",
         "https://news.web.nhk/newsweb/na/nd-20261130de83397",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83395",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83334",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83345"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83395"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/antarcticas-oldest-largest-iceberg-is-turning-an-ominous-blue-color-emy/",
