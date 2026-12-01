@@ -302,6 +302,8 @@
         "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84265",
+        "https://news.web.nhk/newsweb/na/nd-20261201de84260",
         "https://news.web.nhk/newsweb/na/nd-20261201de84197",
         "https://news.web.nhk/newsweb/na/nd-20261201de84108",
         "https://news.web.nhk/newsweb/na/nd-20261201de84251",
@@ -499,9 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82966",
         "https://news.web.nhk/newsweb/na/nd-20261128de82963",
         "https://news.web.nhk/newsweb/na/nd-20261128de82954",
-        "https://news.web.nhk/newsweb/na/nd-20261125de81505",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82943",
-        "https://news.web.nhk/newsweb/na/nd-20261122de79954"
+        "https://news.web.nhk/newsweb/na/nd-20261125de81505"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-openai-sues-apple-trade-secrets/",
