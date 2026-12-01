@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84118",
         "https://news.web.nhk/newsweb/na/nd-20261201de84104",
         "https://news.web.nhk/newsweb/na/nd-20261201de84096",
         "https://news.web.nhk/newsweb/na/nd-20261201de84085",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82839",
         "https://news.web.nhk/newsweb/na/nd-20261127de82632",
         "https://news.web.nhk/newsweb/na/nd-20261128de82831",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82828",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82827"
+        "https://news.web.nhk/newsweb/na/nd-20261128de82828"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nvidia-blackwell-found-in-china-datacenter/",
