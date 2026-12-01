@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84515",
         "https://news.web.nhk/newsweb/na/nd-20261201de84482",
         "https://news.web.nhk/newsweb/na/nd-20261201de84477",
         "https://news.web.nhk/newsweb/na/nd-20261201de84448",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83179",
         "https://news.web.nhk/newsweb/na/nd-20261129de83175",
         "https://news.web.nhk/newsweb/na/nd-20261129de83177",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83161",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83122"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83161"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-cotton-sweat-1700-yen/",
