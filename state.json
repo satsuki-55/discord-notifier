@@ -100,6 +100,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw9876v28l8no#1",
         "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo#1",
         "https://www.bbc.co.uk/news/articles/cvze760e47ddo#1",
         "https://www.bbc.co.uk/news/articles/cm8x012rged9o#0",
@@ -298,10 +299,10 @@
         "https://www.bbc.co.uk/news/articles/cmd7122nrnygo#0",
         "https://www.bbc.co.uk/news/articles/cqlym41jnezgo#0",
         "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo#0",
-        "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo#0",
-        "https://www.bbc.co.uk/news/articles/crp3evzxy71lo#1"
+        "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84148",
         "https://news.web.nhk/newsweb/na/nd-20261201de84266",
         "https://news.web.nhk/newsweb/na/nd-20261201de84283",
         "https://news.web.nhk/newsweb/na/nd-20261201de84265",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261126de81547",
         "https://news.web.nhk/newsweb/na/nd-20261128de82980",
         "https://news.web.nhk/newsweb/na/nd-20261128de82899",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82966",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82963"
+        "https://news.web.nhk/newsweb/na/nd-20261128de82966"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/amazon_smart-glasses_surveillance/",
