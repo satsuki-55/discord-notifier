@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84714",
         "https://news.web.nhk/newsweb/na/nd-20261201de84710",
         "https://news.web.nhk/newsweb/na/nd-20261201de84709",
         "https://news.web.nhk/newsweb/na/nd-20261201de84707",
@@ -502,10 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83345",
         "https://news.web.nhk/newsweb/na/nd-20261129de83350",
         "https://news.web.nhk/newsweb/na/nd-20261126de81766",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83218",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83339"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83218"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/antarcticas-oldest-largest-iceberg-is-turning-an-ominous-blue-color-emy/",
         "https://www.gizmodo.jp/article/jumping-jacks-gadget-73/",
         "https://www.gizmodo.jp/article/2612-amazon-yamazaki-hokori/",
         "https://www.gizmodo.jp/article/2612-bondi-blue-spigen-case/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/garmin_forerunner-570_review/",
         "https://www.gizmodo.jp/article/2611-shure-mv360-mic/",
         "https://www.gizmodo.jp/article/renault-5_ev/",
-        "https://www.gizmodo.jp/article/2611-coffee-and-bowel-movement-study/",
-        "https://www.gizmodo.jp/article/2611-superwood-stronger-than-steel/"
+        "https://www.gizmodo.jp/article/2611-coffee-and-bowel-movement-study/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
