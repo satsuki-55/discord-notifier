@@ -303,6 +303,7 @@
         "https://www.bbc.co.uk/news/articles/cw0737zzn50mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84582",
         "https://news.web.nhk/newsweb/na/nd-20261201de84590",
         "https://news.web.nhk/newsweb/na/nd-20261201de84509",
         "https://news.web.nhk/newsweb/na/nd-20261201de84562",
@@ -501,8 +502,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83151",
         "https://news.web.nhk/newsweb/na/nd-20261129de83199",
         "https://news.web.nhk/newsweb/na/nd-20261129de83196",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83165",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83183"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83165"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/cio-smartcoby-dual-apple-watch-charger/",
