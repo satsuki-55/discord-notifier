@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84179",
         "https://news.web.nhk/newsweb/na/nd-20261201de84134",
         "https://news.web.nhk/newsweb/na/nd-20261201de84188",
         "https://news.web.nhk/newsweb/na/nd-20261201de84121",
@@ -500,10 +501,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82897",
         "https://news.web.nhk/newsweb/na/nd-20261128de82874",
         "https://news.web.nhk/newsweb/na/nd-20261128de82863",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82848",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82844"
+        "https://news.web.nhk/newsweb/na/nd-20261128de82848"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-combo-ski-snow-gear/",
         "https://www.gizmodo.jp/article/mio-click-fidget-toy/",
         "https://www.gizmodo.jp/article/2612-nvidia-blackwell-found-in-china-datacenter/",
         "https://www.gizmodo.jp/article/2611-echo-dot-max-sale/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/2611-mit-flying-robot-sunflower-pollination/",
         "https://www.gizmodo.jp/article/2611-youtuber-airplane-sound-location-tracking/",
         "https://www.gizmodo.jp/article/2611-iphone-18-pro-max-black-friday-phishing-scam/",
-        "https://www.gizmodo.jp/article/2611-mexico-road-construction-pyramid-discovery/",
-        "https://www.gizmodo.jp/article/2611-gemini-black-friday-sale-early-access/"
+        "https://www.gizmodo.jp/article/2611-mexico-road-construction-pyramid-discovery/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
