@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/videos/cm205vl77x57o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84621",
         "https://news.web.nhk/newsweb/na/nd-20261201de84633",
         "https://news.web.nhk/newsweb/na/nd-20261201de84630",
         "https://news.web.nhk/newsweb/na/nd-20261201de84625",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83288",
         "https://news.web.nhk/newsweb/na/nd-20261129de83295",
         "https://news.web.nhk/newsweb/na/nd-20261129de83244",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83222",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83247"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83222"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-montbell-inner-down-review/",
