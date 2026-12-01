@@ -303,6 +303,8 @@
         "https://www.bbc.co.uk/news/articles/cmqj5envp778o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84562",
+        "https://news.web.nhk/newsweb/na/nd-20261201de84321",
         "https://news.web.nhk/newsweb/na/nd-20261201de84545",
         "https://news.web.nhk/newsweb/na/nd-20261201de84167",
         "https://news.web.nhk/newsweb/na/nd-20261201de84460",
@@ -500,9 +502,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83165",
         "https://news.web.nhk/newsweb/na/nd-20261129de83183",
         "https://news.web.nhk/newsweb/na/nd-20261129de83194",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83181",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83185",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83179"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83181"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/favorite-dressing-amazon/",
