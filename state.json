@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84203",
         "https://news.web.nhk/newsweb/na/nd-20261201de84175",
         "https://news.web.nhk/newsweb/na/nd-20261201de84211",
         "https://news.web.nhk/newsweb/na/nd-20261201de84119",
@@ -500,10 +501,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261122de79954",
         "https://news.web.nhk/newsweb/na/nd-20261128de82910",
         "https://news.web.nhk/newsweb/na/nd-20261128de82908",
-        "https://news.web.nhk/newsweb/na/nd-20261122de79936",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82903"
+        "https://news.web.nhk/newsweb/na/nd-20261122de79936"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-kaedear-dial-chain-lock-review/",
         "https://www.gizmodo.jp/article/2611-apple-watch-series-10-to-ultra-4-review/",
         "https://www.gizmodo.jp/article/twelve-south-powerclip-review/",
         "https://www.gizmodo.jp/article/2611-combo-ski-snow-gear/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/2611-nitori-suisui-mat/",
         "https://www.gizmodo.jp/article/nasa-asteroid-dart-hera-live/",
         "https://www.gizmodo.jp/article/e49253df-fc89-4d17-b88b-af7d3bc129fa/",
-        "https://www.gizmodo.jp/article/2611-mit-flying-robot-sunflower-pollination/",
-        "https://www.gizmodo.jp/article/2611-youtuber-airplane-sound-location-tracking/"
+        "https://www.gizmodo.jp/article/2611-mit-flying-robot-sunflower-pollination/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
