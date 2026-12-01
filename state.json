@@ -100,6 +100,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cv5y1pzre737o#0",
         "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o#1",
         "https://www.bbc.co.uk/news/videos/cxj05enzn707o#1",
         "https://www.bbc.co.uk/news/articles/cw9876v28l8no#0",
@@ -298,10 +299,10 @@
         "https://www.bbc.co.uk/news/articles/cm0jx92d07n5o#1",
         "https://www.bbc.co.uk/news/articles/c920x6071g10o#1",
         "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#1",
-        "https://www.bbc.co.uk/news/articles/cw0k6n23453jo#1",
-        "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no#1"
+        "https://www.bbc.co.uk/news/articles/cw0k6n23453jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84303",
         "https://news.web.nhk/newsweb/na/nd-20261201de84313",
         "https://news.web.nhk/newsweb/na/nd-20261201de84349",
         "https://news.web.nhk/newsweb/na/nd-20261201de84348",
@@ -500,10 +501,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de83088",
         "https://news.web.nhk/newsweb/na/nd-20261129de83117",
         "https://news.web.nhk/newsweb/na/nd-20261129de83116",
-        "https://news.web.nhk/newsweb/na/nd-20261128de83063",
-        "https://news.web.nhk/newsweb/na/nd-20261128de83075"
+        "https://news.web.nhk/newsweb/na/nd-20261128de83063"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-tourbox-elite-plus-black-friday/",
         "https://www.gizmodo.jp/article/2612-anker-soundcore-liberty-5-pro-max/",
         "https://www.gizmodo.jp/article/2612-amazon-now-black-friday/",
         "https://www.gizmodo.jp/article/amazon_smart-glasses_surveillance/",
@@ -702,8 +703,7 @@
         "https://www.gizmodo.jp/article/2611-anker-2-in-1-usb-c-cable/",
         "https://www.gizmodo.jp/article/2611-lego-yoshi-adults-welcome/",
         "https://www.gizmodo.jp/article/2611-iphone-18-and-iphone-air-2-dummy-models-leaked/",
-        "https://www.gizmodo.jp/article/2611-elecom-bluetooth-fingerprint-reader/",
-        "https://www.gizmodo.jp/article/2611-jensen-huang-nvidia-ceo-return-market-cap/"
+        "https://www.gizmodo.jp/article/2611-elecom-bluetooth-fingerprint-reader/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
