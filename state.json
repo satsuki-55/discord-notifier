@@ -100,6 +100,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo#0",
         "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o#0",
         "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o#1",
         "https://www.bbc.co.uk/news/articles/crx270jgdpjvo#0",
@@ -298,10 +299,10 @@
         "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#1",
         "https://www.bbc.co.uk/news/articles/cxvg29m9393do#0",
         "https://www.bbc.co.uk/news/articles/cxvg29m9393do#1",
-        "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo#0",
-        "https://www.bbc.co.uk/news/articles/cw0k6n23453jo#0"
+        "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84400",
         "https://news.web.nhk/newsweb/na/nd-20261111de73909",
         "https://news.web.nhk/newsweb/na/nd-20261201de84315",
         "https://news.web.nhk/newsweb/na/nd-20261201de84404",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de83060",
         "https://news.web.nhk/newsweb/na/nd-20261129de83132",
         "https://news.web.nhk/newsweb/na/nd-20261128de83071",
-        "https://news.web.nhk/newsweb/na/nd-20261128de83087",
-        "https://news.web.nhk/newsweb/na/nd-20261128de83070"
+        "https://news.web.nhk/newsweb/na/nd-20261128de83087"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/saloon-desk_sofa_work_gaming/",
