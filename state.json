@@ -302,6 +302,7 @@
         "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84119",
         "https://news.web.nhk/newsweb/na/nd-20261128de82863",
         "https://news.web.nhk/newsweb/na/nd-20261201de84127",
         "https://news.web.nhk/newsweb/na/nd-20261201de84122",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261122de79936",
         "https://news.web.nhk/newsweb/na/nd-20261128de82903",
         "https://news.web.nhk/newsweb/na/nd-20261128de82900",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82879",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82897"
+        "https://news.web.nhk/newsweb/na/nd-20261128de82879"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/twelve-south-powerclip-review/",
