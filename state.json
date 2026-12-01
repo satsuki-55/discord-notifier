@@ -303,6 +303,7 @@
         "https://www.bbc.co.uk/news/articles/cw0737zzn50mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84607",
         "https://news.web.nhk/newsweb/na/nd-20261201de84582",
         "https://news.web.nhk/newsweb/na/nd-20261201de84590",
         "https://news.web.nhk/newsweb/na/nd-20261201de84509",
@@ -501,10 +502,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261016de60175",
         "https://news.web.nhk/newsweb/na/nd-20261129de83151",
         "https://news.web.nhk/newsweb/na/nd-20261129de83199",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83196",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83165"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83196"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-nvidia-gpu-ocean-datacenter-powerbuoy/",
         "https://www.gizmodo.jp/article/cio-smartcoby-dual-apple-watch-charger/",
         "https://www.gizmodo.jp/article/favorite-dressing-amazon/",
         "https://www.gizmodo.jp/article/2612-cotton-sweat-1700-yen/",
@@ -703,8 +704,7 @@
         "https://www.gizmodo.jp/article/2611-flipper-one-network-hacking-tool/",
         "https://www.gizmodo.jp/article/2611-canva-mcp-release/",
         "https://www.gizmodo.jp/article/2611-fire-extinguishing-gadget-pouch/",
-        "https://www.gizmodo.jp/article/2611-tidal-bans-ai-generated-music/",
-        "https://www.gizmodo.jp/article/commercial-space-travel-virgin-galactic-apeiron/"
+        "https://www.gizmodo.jp/article/2611-tidal-bans-ai-generated-music/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
