@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/cq39g7dxl293o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84699",
         "https://news.web.nhk/newsweb/na/nd-20261202de84743",
         "https://news.web.nhk/newsweb/na/nd-20261202de84737",
         "https://news.web.nhk/newsweb/na/nd-20261202de84751",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83402",
         "https://news.web.nhk/newsweb/na/nd-20261130de83399",
         "https://news.web.nhk/newsweb/na/nd-20261130de83400",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83397",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83395"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83397"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/antarcticas-oldest-largest-iceberg-is-turning-an-ominous-blue-color-emy/",
