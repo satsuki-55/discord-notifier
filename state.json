@@ -100,6 +100,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po#0",
+        "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo#1",
+        "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo#1",
         "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo#0",
         "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o#0",
         "https://www.bbc.co.uk/news/articles/cmlywr43871do#0",
@@ -296,12 +299,10 @@
         "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo#1",
         "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo#0",
         "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno#1",
-        "https://www.bbc.co.uk/news/articles/cqm25dee40zxo#1",
-        "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o#0",
-        "https://www.bbc.co.uk/news/articles/cmd7122nrnygo#1",
-        "https://www.bbc.co.uk/news/articles/cm5y10yydln3o#2"
+        "https://www.bbc.co.uk/news/articles/cqm25dee40zxo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84085",
         "https://news.web.nhk/newsweb/na/nd-20261201de84092",
         "https://news.web.nhk/newsweb/na/nd-20261201de84082",
         "https://news.web.nhk/newsweb/na/nd-20261201de84089",
@@ -500,8 +501,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261128de82828",
         "https://news.web.nhk/newsweb/na/nd-20261128de82827",
         "https://news.web.nhk/newsweb/na/nd-20261128de82824",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82816",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82819"
+        "https://news.web.nhk/newsweb/na/nd-20261128de82816"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-product-red-airpods-max-2/",
