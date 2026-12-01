@@ -102,6 +102,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmd617633dp5o#1",
         "https://www.bbc.co.uk/news/articles/cjlydkypl13wo#0",
         "https://www.bbc.co.uk/news/articles/cjn50165p149o#1",
         "https://www.bbc.co.uk/news/articles/c6174w90yr4eo#1",
@@ -300,10 +301,10 @@
         "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo#0",
         "https://www.bbc.co.uk/news/articles/cr8684v6p73wo#0",
         "https://www.bbc.co.uk/news/articles/cmge320wven1o#1",
-        "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po#1",
-        "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o#1"
+        "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84628",
         "https://news.web.nhk/newsweb/na/nd-20261201de84645",
         "https://news.web.nhk/newsweb/na/nd-20261201de84643",
         "https://news.web.nhk/newsweb/na/nd-20261201de84621",
@@ -502,10 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83312",
         "https://news.web.nhk/newsweb/na/nd-20261129de83320",
         "https://news.web.nhk/newsweb/na/nd-20261129de83253",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83288",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83295"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83288"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/",
         "https://www.gizmodo.jp/article/spacex-starlink-iran-attack/",
         "https://www.gizmodo.jp/article/2612-montbell-inner-down-review/",
         "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/2611-gta6-performance-and-consoles/",
         "https://www.gizmodo.jp/article/2611-fake-elon-musk-crypto-scam/",
         "https://www.gizmodo.jp/article/byd-ti7_defender_eu_ban/",
-        "https://www.gizmodo.jp/article/yasuyuki-takaki-gizmodo-20th-anniversary-interview/",
-        "https://www.gizmodo.jp/article/2611-openai-gpt-6-2-reviews-anthropic/"
+        "https://www.gizmodo.jp/article/yasuyuki-takaki-gizmodo-20th-anniversary-interview/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
