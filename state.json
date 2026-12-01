@@ -102,6 +102,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do#0",
+        "https://www.bbc.co.uk/news/articles/cm4gnp3ndwnxo#1",
         "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o#0",
         "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do#1",
         "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o#1",
@@ -299,11 +301,10 @@
         "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko#0",
         "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo#1",
         "https://www.bbc.co.uk/news/articles/cxvg275y9de8o#1",
-        "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo#0",
-        "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo#1",
-        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo#0"
+        "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84702",
         "https://news.web.nhk/newsweb/na/nd-20261201de84688",
         "https://news.web.nhk/newsweb/na/nd-20261201de84123",
         "https://news.web.nhk/newsweb/na/nd-20261201de84653",
@@ -502,10 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261129de83339",
         "https://news.web.nhk/newsweb/na/nd-20261129de83322",
         "https://news.web.nhk/newsweb/na/nd-20261129de83221",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83197",
-        "https://news.web.nhk/newsweb/na/nd-20261129de83301"
+        "https://news.web.nhk/newsweb/na/nd-20261129de83197"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-amazon-yamazaki-hokori/",
         "https://www.gizmodo.jp/article/2612-bondi-blue-spigen-case/",
         "https://www.gizmodo.jp/article/2612-favorite-drinks/",
         "https://www.gizmodo.jp/article/2612-corsair-xeneon-edge/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/renault-5_ev/",
         "https://www.gizmodo.jp/article/2611-coffee-and-bowel-movement-study/",
         "https://www.gizmodo.jp/article/2611-superwood-stronger-than-steel/",
-        "https://www.gizmodo.jp/article/gta6-miami-reality-check/",
-        "https://www.gizmodo.jp/article/anika-no-dengon_interview/"
+        "https://www.gizmodo.jp/article/gta6-miami-reality-check/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
