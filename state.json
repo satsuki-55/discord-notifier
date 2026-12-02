@@ -304,6 +304,9 @@
         "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83444",
+        "https://news.web.nhk/newsweb/na/nd-20261202de84908",
+        "https://news.web.nhk/newsweb/na/nd-20261202de84897",
         "https://news.web.nhk/newsweb/na/nd-20261202de84892",
         "https://news.web.nhk/newsweb/na/nd-20261202de84812",
         "https://news.web.nhk/newsweb/na/nd-20261202de84860",
@@ -500,10 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83591",
         "https://news.web.nhk/newsweb/na/nd-20261130de83450",
         "https://news.web.nhk/newsweb/na/nd-20261130de83571",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83562",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83555",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83444",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83490"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83562"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-galaxy-s27-colors-and-specs-leak/",
