@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84789",
         "https://news.web.nhk/newsweb/na/nd-20261130de83444",
         "https://news.web.nhk/newsweb/na/nd-20261202de84908",
         "https://news.web.nhk/newsweb/na/nd-20261202de84897",
@@ -502,10 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83558",
         "https://news.web.nhk/newsweb/na/nd-20261130de83591",
         "https://news.web.nhk/newsweb/na/nd-20261130de83450",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83571",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83562"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83571"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-rinrei-ultra-hard-cleaner-bath-review/",
         "https://www.gizmodo.jp/article/2612-galaxy-s27-colors-and-specs-leak/",
         "https://www.gizmodo.jp/article/2612-atlantic-coral-island-discovery/",
         "https://www.gizmodo.jp/article/2611-switch2-ps5-xbox-diy-console/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/2611-gta6-hacker-sentencing/",
         "https://www.gizmodo.jp/article/project-vayu-fan-filter/",
         "https://www.gizmodo.jp/article/2611-gizmart-winter-fair-2026/",
-        "https://www.gizmodo.jp/article/notta-memo-pro/",
-        "https://www.gizmodo.jp/article/2611-hires-bear-repellent-speaker/"
+        "https://www.gizmodo.jp/article/notta-memo-pro/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
