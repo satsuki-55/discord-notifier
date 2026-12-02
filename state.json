@@ -103,6 +103,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c63dg0793zyvo#1",
+        "https://www.bbc.co.uk/news/videos/cm1j6947p35lo#1",
         "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o#0",
         "https://www.bbc.co.uk/news/articles/c6y80vl349zko#0",
         "https://www.bbc.co.uk/news/articles/cq98x906k86go#0",
@@ -300,11 +302,10 @@
         "https://www.bbc.co.uk/news/articles/cmd617633dp5o#0",
         "https://www.bbc.co.uk/news/articles/cjlydkypl13wo#1",
         "https://www.bbc.co.uk/news/articles/cmd617633dp5o#1",
-        "https://www.bbc.co.uk/news/articles/cjlydkypl13wo#0",
-        "https://www.bbc.co.uk/news/articles/cjn50165p149o#1",
-        "https://www.bbc.co.uk/news/articles/c6174w90yr4eo#1"
+        "https://www.bbc.co.uk/news/articles/cjlydkypl13wo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85115",
         "https://news.web.nhk/newsweb/na/nd-20261203de85386",
         "https://news.web.nhk/newsweb/na/nd-20261203de85396",
         "https://news.web.nhk/newsweb/na/nd-20261203de85384",
@@ -503,10 +504,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84117",
         "https://news.web.nhk/newsweb/na/nd-20261201de84118",
         "https://news.web.nhk/newsweb/na/nd-20261201de84104",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84096",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84085"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84096"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-retro-song-bird-gameboy-speaker/",
         "https://www.gizmodo.jp/article/2611-patagonia-jackson-glacier-jacket-review/",
         "https://www.gizmodo.jp/article/2612-ninja-soupi-soup-maker/",
         "https://www.gizmodo.jp/article/2612-amazon-insta360goultra/",
@@ -705,8 +706,7 @@
         "https://www.gizmodo.jp/article/2610-plaud-intelligence-review/",
         "https://www.gizmodo.jp/article/2611-security-goods-to-buy-on-amazon/",
         "https://www.gizmodo.jp/article/2611-cia-us-intelligence-hacked/",
-        "https://www.gizmodo.jp/article/2611-insta360-toast-e-paper-badge/",
-        "https://www.gizmodo.jp/article/2611-humanoid-robot-operator-tokyo/"
+        "https://www.gizmodo.jp/article/2611-insta360-toast-e-paper-badge/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
