@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/crx270jgdpjvo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85286",
         "https://news.web.nhk/newsweb/na/nd-20261202de85274",
         "https://news.web.nhk/newsweb/na/nd-20261202de85272",
         "https://news.web.nhk/newsweb/na/nd-20261130de83916",
@@ -503,10 +504,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83474",
         "https://news.web.nhk/newsweb/na/nd-20261130de83981",
         "https://news.web.nhk/newsweb/na/nd-20261130de83978",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83966",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83971"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83966"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/editors_favorite_games/",
         "https://www.gizmodo.jp/article/2612-audio-technica-ath-ckd7nc-review/",
         "https://www.gizmodo.jp/article/fujifilm-x-t6-release/",
         "https://www.gizmodo.jp/article/2612-keychron-b1-max/",
@@ -705,8 +706,7 @@
         "https://www.gizmodo.jp/article/2611-amazon-blackfriday-m5-macbook-air-13-inch/",
         "https://www.gizmodo.jp/article/researchers-test-2-400-year-old-leather-and-realize-its-frr/",
         "https://www.gizmodo.jp/article/earwax_bug_repellent_mechanism/",
-        "https://www.gizmodo.jp/article/2611-ai-rsa-encryption-breakthrough/",
-        "https://www.gizmodo.jp/article/2611-xbox-nano-controller-review/"
+        "https://www.gizmodo.jp/article/2611-ai-rsa-encryption-breakthrough/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
