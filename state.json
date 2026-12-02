@@ -305,6 +305,9 @@
         "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83916",
+        "https://news.web.nhk/newsweb/na/nd-20261202de85271",
+        "https://news.web.nhk/newsweb/na/nd-20261202de85277",
         "https://news.web.nhk/newsweb/na/nd-20261202de85265",
         "https://news.web.nhk/newsweb/na/nd-20261202de85266",
         "https://news.web.nhk/newsweb/na/nd-20261202de85223",
@@ -501,10 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83966",
         "https://news.web.nhk/newsweb/na/nd-20261130de83971",
         "https://news.web.nhk/newsweb/na/nd-20261130de83666",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83969",
-        "https://news.web.nhk/newsweb/na/nd-20261028de67175",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83921",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83916"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83969"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/fujifilm-x-t6-release/",
