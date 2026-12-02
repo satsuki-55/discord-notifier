@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/ck0531v1551yo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85311",
         "https://news.web.nhk/newsweb/na/nd-20261130de83979",
         "https://news.web.nhk/newsweb/na/nd-20261202de85299",
         "https://news.web.nhk/newsweb/na/nd-20261202de85294",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84010",
         "https://news.web.nhk/newsweb/na/nd-20261201de84016",
         "https://news.web.nhk/newsweb/na/nd-20261130de83994",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83976",
-        "https://news.web.nhk/newsweb/na/nd-20261130de84004"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83976"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/gyakusou_nike_running_collection/",
