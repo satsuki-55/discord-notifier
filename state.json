@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84810",
         "https://news.web.nhk/newsweb/na/nd-20261202de84788",
         "https://news.web.nhk/newsweb/na/nd-20261202de84790",
         "https://news.web.nhk/newsweb/na/nd-20261202de84787",
@@ -502,10 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83540",
         "https://news.web.nhk/newsweb/na/nd-20261130de83495",
         "https://news.web.nhk/newsweb/na/nd-20261130de83512",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83487",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83507"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83487"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-tokyo-tower-ai-datacenter/",
         "https://www.gizmodo.jp/article/2612-ugreen-solar-item-tracker-sale/",
         "https://www.gizmodo.jp/article/2612-mynaportal-app-vulnerability/",
         "https://www.gizmodo.jp/article/2611-1password-black-friday-sale/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/2611-hires-bear-repellent-speaker/",
         "https://www.gizmodo.jp/article/2611-flight-flap-phone-holder/",
         "https://www.gizmodo.jp/article/2611-galaxy-watch-2-year-cycle/",
-        "https://www.gizmodo.jp/article/2611-gemini-history-retention-two-months/",
-        "https://www.gizmodo.jp/article/2611-suno-ai-copyright-lawsuit-elvis-eminem/"
+        "https://www.gizmodo.jp/article/2611-gemini-history-retention-two-months/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
