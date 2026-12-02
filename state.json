@@ -102,6 +102,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo#0",
+        "https://www.bbc.co.uk/news/articles/cmlywr43871do#1",
         "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno#0",
         "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo#1",
         "https://www.bbc.co.uk/news/articles/cq36gz582ex6o#1",
@@ -299,9 +301,7 @@
         "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo#0",
         "https://www.bbc.co.uk/news/articles/cmy0ey401g65o#0",
         "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o#1",
-        "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro#1",
-        "https://www.bbc.co.uk/news/articles/c6rmgjynynero#0",
-        "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#0"
+        "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261130de83645",
@@ -506,6 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83641"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/us_datacenter_grid_costs_bill/",
         "https://www.gizmodo.jp/article/meta-muse-charm-launch/",
         "https://www.gizmodo.jp/article/smart-badge-findmine/",
         "https://www.gizmodo.jp/article/2612-amazon-blackfriday-anker-nebulap1i-projector/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/tansu-no-gen-bench-delivery-box/",
         "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/",
         "https://www.gizmodo.jp/article/nape-pro-se-dj/",
-        "https://www.gizmodo.jp/article/iphone-duo-apple-pencil-review/",
-        "https://www.gizmodo.jp/article/2611-spacex-starmind-space-data-center-fcc-approval/"
+        "https://www.gizmodo.jp/article/iphone-duo-apple-pencil-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
