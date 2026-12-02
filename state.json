@@ -304,6 +304,8 @@
         "https://www.bbc.co.uk/news/articles/c9kgmz28x484o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de73962",
+        "https://news.web.nhk/newsweb/na/nd-20261202de85099",
         "https://news.web.nhk/newsweb/na/nd-20261202de85092",
         "https://news.web.nhk/newsweb/na/nd-20261202de85095",
         "https://news.web.nhk/newsweb/na/nd-20261202de85056",
@@ -501,11 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83799",
         "https://news.web.nhk/newsweb/na/nd-20261127de82369",
         "https://news.web.nhk/newsweb/na/nd-20261130de83780",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83776",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83777",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83704"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83776"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-warren-buffett-obituary/",
         "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review_editor/",
         "https://www.gizmodo.jp/article/2612-hobonichi-pocke-magsafe-battery/",
         "https://www.gizmodo.jp/article/2612-bose-sale-amazon-black-friday/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/mont-bell_ul-wind-shell-mitten/",
         "https://www.gizmodo.jp/article/2611-origami-engineering-space-technology-outsense/",
         "https://www.gizmodo.jp/article/2611-new-clam-species-found-in-sea-urchin-throat/",
-        "https://www.gizmodo.jp/article/2611-elecom-waterproof-smartphone-case-bath/",
-        "https://www.gizmodo.jp/article/tansu-no-gen-bench-delivery-box/"
+        "https://www.gizmodo.jp/article/2611-elecom-waterproof-smartphone-case-bath/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
