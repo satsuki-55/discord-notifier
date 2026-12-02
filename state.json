@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85378",
         "https://news.web.nhk/newsweb/na/nd-20261203de85389",
         "https://news.web.nhk/newsweb/na/nd-20261203de85393",
         "https://news.web.nhk/newsweb/na/nd-20261203de85370",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84089",
         "https://news.web.nhk/newsweb/na/nd-20261201de84009",
         "https://news.web.nhk/newsweb/na/nd-20261201de84078",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83924",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84060"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83924"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-patagonia-jackson-glacier-jacket-review/",
