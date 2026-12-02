@@ -304,6 +304,8 @@
         "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84934",
+        "https://news.web.nhk/newsweb/na/nd-20261202de84952",
         "https://news.web.nhk/newsweb/na/nd-20261202de84896",
         "https://news.web.nhk/newsweb/na/nd-20261202de84930",
         "https://news.web.nhk/newsweb/na/nd-20261202de84893",
@@ -501,9 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83678",
         "https://news.web.nhk/newsweb/na/nd-20261130de83641",
         "https://news.web.nhk/newsweb/na/nd-20261130de83616",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83645",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83580",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83577"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83645"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/smart-badge-findmine/",
