@@ -102,6 +102,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqd01k4znkpko#0",
+        "https://www.bbc.co.uk/weather/articles/cwvg2r4vpjelo#1",
         "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do#1",
         "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo#0",
         "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo#1",
@@ -299,11 +301,10 @@
         "https://www.bbc.co.uk/news/articles/cmly74nvjglzo#1",
         "https://www.bbc.co.uk/news/videos/cmz6qneqwll9o#1",
         "https://www.bbc.co.uk/news/videos/c539g7w8lmjno#0",
-        "https://www.bbc.co.uk/news/articles/cmly74nvjglzo#0",
-        "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o#1",
-        "https://www.bbc.co.uk/news/articles/c9kgmz28x484o#0"
+        "https://www.bbc.co.uk/news/articles/cmly74nvjglzo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84981",
         "https://news.web.nhk/newsweb/na/nd-20261130de83776",
         "https://news.web.nhk/newsweb/na/nd-20261202de85089",
         "https://news.web.nhk/newsweb/na/nd-20261202de85149",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83448",
         "https://news.web.nhk/newsweb/na/nd-20261130de83735",
         "https://news.web.nhk/newsweb/na/nd-20261130de83857",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83852",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83799"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83852"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-warren-buffett-obituary/",
