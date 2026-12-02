@@ -102,6 +102,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo#0",
         "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo#3",
         "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o#3",
         "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o#0",
@@ -300,8 +301,7 @@
         "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o#0",
         "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o#1",
         "https://www.bbc.co.uk/news/articles/cq074p95z4llo#0",
-        "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go#1",
-        "https://www.bbc.co.uk/news/articles/c6lym94xm4n2o#0"
+        "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261202de84787",
@@ -506,6 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83446"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-mynaportal-app-vulnerability/",
         "https://www.gizmodo.jp/article/2611-1password-black-friday-sale/",
         "https://www.gizmodo.jp/article/2612-claude-apple-watch-app/",
         "https://www.gizmodo.jp/article/2612-airtag-2nd-gen-sale/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/2611-galaxy-watch-2-year-cycle/",
         "https://www.gizmodo.jp/article/2611-gemini-history-retention-two-months/",
         "https://www.gizmodo.jp/article/2611-suno-ai-copyright-lawsuit-elvis-eminem/",
-        "https://www.gizmodo.jp/article/2611-genspark-secondbrain-voicepad/",
-        "https://www.gizmodo.jp/article/2611-gt-air-3-smart-ar-helmet/"
+        "https://www.gizmodo.jp/article/2611-genspark-secondbrain-voicepad/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
