@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85383",
         "https://news.web.nhk/newsweb/na/nd-20261202de85115",
         "https://news.web.nhk/newsweb/na/nd-20261203de85386",
         "https://news.web.nhk/newsweb/na/nd-20261203de85396",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84121",
         "https://news.web.nhk/newsweb/na/nd-20261201de84117",
         "https://news.web.nhk/newsweb/na/nd-20261201de84118",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84104",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84096"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84104"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-standingdesk100erd055-ksv/",
