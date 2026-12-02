@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84874",
         "https://news.web.nhk/newsweb/na/nd-20261202de84789",
         "https://news.web.nhk/newsweb/na/nd-20261130de83444",
         "https://news.web.nhk/newsweb/na/nd-20261202de84908",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83609",
         "https://news.web.nhk/newsweb/na/nd-20261130de83558",
         "https://news.web.nhk/newsweb/na/nd-20261130de83591",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83450",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83571"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83450"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-pencil-pro-amazon-discount/",
