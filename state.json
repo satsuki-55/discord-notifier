@@ -102,6 +102,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#0",
+        "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#1",
         "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o#1",
         "https://www.bbc.co.uk/news/videos/cj20qgwxv429o#1",
         "https://www.bbc.co.uk/news/videos/c539g7w8lmjno#0",
@@ -299,11 +301,11 @@
         "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo#1",
         "https://www.bbc.co.uk/news/articles/cvze760e47ddo#0",
         "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo#1",
-        "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo#0",
-        "https://www.bbc.co.uk/news/articles/c6lym94xm4n2o#1",
-        "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo#1"
+        "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85235",
+        "https://news.web.nhk/newsweb/na/nd-20261202de85254",
         "https://news.web.nhk/newsweb/na/nd-20261202de84813",
         "https://news.web.nhk/newsweb/na/nd-20261202de85164",
         "https://news.web.nhk/newsweb/na/nd-20261202de85168",
@@ -501,11 +503,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83887",
         "https://news.web.nhk/newsweb/na/nd-20261130de83917",
         "https://news.web.nhk/newsweb/na/nd-20261130de83895",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83926",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83915",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83911"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83926"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/pico-space-pro-release/",
         "https://www.gizmodo.jp/article/regent-seaglider-crewed-flight/",
         "https://www.gizmodo.jp/article/winamp-revival-streaming/",
         "https://www.gizmodo.jp/article/2612-warren-buffett-obituary/",
@@ -704,8 +705,7 @@
         "https://www.gizmodo.jp/article/2611-xbox-nano-controller-review/",
         "https://www.gizmodo.jp/article/cheap_stick-vacuum_review/",
         "https://www.gizmodo.jp/article/openai_bugging_incident_14-dollar_device/",
-        "https://www.gizmodo.jp/article/mont-bell_ul-wind-shell-mitten/",
-        "https://www.gizmodo.jp/article/2611-origami-engineering-space-technology-outsense/"
+        "https://www.gizmodo.jp/article/mont-bell_ul-wind-shell-mitten/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
