@@ -304,6 +304,7 @@
         "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85168",
         "https://news.web.nhk/newsweb/na/nd-20261202de85174",
         "https://news.web.nhk/newsweb/na/nd-20261202de85127",
         "https://news.web.nhk/newsweb/na/nd-20261202de85157",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83915",
         "https://news.web.nhk/newsweb/na/nd-20261130de83911",
         "https://news.web.nhk/newsweb/na/nd-20261130de83908",
-        "https://news.web.nhk/newsweb/na/nd-20261028de67176",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83896"
+        "https://news.web.nhk/newsweb/na/nd-20261028de67176"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/winamp-revival-streaming/",
