@@ -102,6 +102,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq4gn9py2g42o#0",
+        "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o#0",
         "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo#0",
         "https://www.bbc.co.uk/news/videos/cr8948g0xe2no#0",
         "https://www.bbc.co.uk/news/articles/cm0evxd9x850o#0",
@@ -299,11 +301,11 @@
         "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo#1",
         "https://www.bbc.co.uk/news/articles/cjn50165p149o#0",
         "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o#1",
-        "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno#1",
-        "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno#0",
-        "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o#0"
+        "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85013",
+        "https://news.web.nhk/newsweb/na/nd-20261130de83498",
         "https://news.web.nhk/newsweb/na/nd-20261202de85017",
         "https://news.web.nhk/newsweb/na/nd-20261202de84999",
         "https://news.web.nhk/newsweb/na/nd-20261202de84912",
@@ -501,9 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83704",
         "https://news.web.nhk/newsweb/na/nd-20261130de83781",
         "https://news.web.nhk/newsweb/na/nd-20261130de83713",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83766",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83764",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83722"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83766"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-hobonichi-pocke-magsafe-battery/",
