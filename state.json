@@ -103,6 +103,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crp3e92v4z43o#0",
         "https://www.bbc.co.uk/news/articles/cw30gj38vq1po#1",
         "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o#1",
         "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo#0",
@@ -301,10 +302,10 @@
         "https://www.bbc.co.uk/news/articles/cmly7jve72r2o#0",
         "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo#0",
         "https://www.bbc.co.uk/news/articles/cmze7604xre3o#0",
-        "https://www.bbc.co.uk/news/articles/c98r7ydp7v0ko#0",
-        "https://www.bbc.co.uk/news/articles/ck0531v1551yo#1"
+        "https://www.bbc.co.uk/news/articles/c98r7ydp7v0ko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85314",
         "https://news.web.nhk/newsweb/na/nd-20261202de85311",
         "https://news.web.nhk/newsweb/na/nd-20261130de83979",
         "https://news.web.nhk/newsweb/na/nd-20261202de85299",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84032",
         "https://news.web.nhk/newsweb/na/nd-20261201de84010",
         "https://news.web.nhk/newsweb/na/nd-20261201de84016",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83994",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83976"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83994"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-instagram-head-iphone-duo-design-challenge/",
