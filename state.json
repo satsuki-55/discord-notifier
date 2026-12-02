@@ -304,6 +304,8 @@
         "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85092",
+        "https://news.web.nhk/newsweb/na/nd-20261202de85095",
         "https://news.web.nhk/newsweb/na/nd-20261202de85056",
         "https://news.web.nhk/newsweb/na/nd-20261202de85013",
         "https://news.web.nhk/newsweb/na/nd-20261130de83498",
@@ -501,9 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83780",
         "https://news.web.nhk/newsweb/na/nd-20261130de83776",
         "https://news.web.nhk/newsweb/na/nd-20261130de83777",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83704",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83781",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83713"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83704"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-hobonichi-pocke-magsafe-battery/",
