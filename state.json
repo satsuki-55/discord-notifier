@@ -304,6 +304,9 @@
         "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84812",
+        "https://news.web.nhk/newsweb/na/nd-20261202de84860",
+        "https://news.web.nhk/newsweb/na/nd-20261202de84831",
         "https://news.web.nhk/newsweb/na/nd-20261202de84810",
         "https://news.web.nhk/newsweb/na/nd-20261202de84788",
         "https://news.web.nhk/newsweb/na/nd-20261202de84790",
@@ -500,10 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83555",
         "https://news.web.nhk/newsweb/na/nd-20261130de83444",
         "https://news.web.nhk/newsweb/na/nd-20261130de83490",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83540",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83495",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83512",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83487"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83540"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-atlantic-coral-island-discovery/",
