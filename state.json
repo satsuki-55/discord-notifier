@@ -102,6 +102,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno#1",
         "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo#0",
         "https://www.bbc.co.uk/news/articles/cmlywr43871do#1",
         "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno#0",
@@ -300,10 +301,10 @@
         "https://www.bbc.co.uk/news/articles/cmy0ey401g65o#1",
         "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo#0",
         "https://www.bbc.co.uk/news/articles/cmy0ey401g65o#0",
-        "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o#1",
-        "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro#1"
+        "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84948",
         "https://news.web.nhk/newsweb/na/nd-20261130de83645",
         "https://news.web.nhk/newsweb/na/nd-20261202de84939",
         "https://news.web.nhk/newsweb/na/nd-20261202de84934",
@@ -502,8 +503,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83740",
         "https://news.web.nhk/newsweb/na/nd-20261130de83695",
         "https://news.web.nhk/newsweb/na/nd-20261130de83693",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83678",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83641"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83678"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/us_datacenter_grid_costs_bill/",
