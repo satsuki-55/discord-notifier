@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/cmn907005893o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85417",
         "https://news.web.nhk/newsweb/na/nd-20261203de85420",
         "https://news.web.nhk/newsweb/na/nd-20261203de85419",
         "https://news.web.nhk/newsweb/na/nd-20261203de85383",
@@ -503,10 +504,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84179",
         "https://news.web.nhk/newsweb/na/nd-20261201de84134",
         "https://news.web.nhk/newsweb/na/nd-20261201de84188",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84121",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84117"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84121"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-zsa-wireless-voyager/",
+        "https://www.gizmodo.jp/article/2612-chatgpt-dots-plus-user/",
         "https://www.gizmodo.jp/article/33dc3dec-7b96-4e12-b1d5-0f3d75813873/",
         "https://www.gizmodo.jp/article/2612-ai-generated-animated-film-academy-awards/",
         "https://www.gizmodo.jp/article/smartwatch_with_tentacle/",
@@ -704,9 +706,7 @@
         "https://www.gizmodo.jp/article/2611-m6-mac-mini-amazon-black-friday-sale/",
         "https://www.gizmodo.jp/article/nitori-projection-digital-clock-px5-bazzy/",
         "https://www.gizmodo.jp/article/tapo-c665g-kit-security-camera/",
-        "https://www.gizmodo.jp/article/apple-ipad-macos-test/",
-        "https://www.gizmodo.jp/article/expand-sonos-27-products-to-build-a-home-theater/",
-        "https://www.gizmodo.jp/article/2611-toyota-folding-ev-bike-bke/"
+        "https://www.gizmodo.jp/article/apple-ipad-macos-test/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
