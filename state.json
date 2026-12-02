@@ -103,6 +103,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6jrej28x8xro#0",
+        "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o#1",
         "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o#0",
         "https://www.bbc.co.uk/news/videos/cq23jez05yx3o#1",
         "https://www.bbc.co.uk/news/articles/crp3e92v4z43o#1",
@@ -300,11 +302,10 @@
         "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo#1",
         "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo#1",
         "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo#0",
-        "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o#0",
-        "https://www.bbc.co.uk/news/articles/cmlywr43871do#0",
-        "https://www.bbc.co.uk/news/articles/cmvg2vvjpwv6o#1"
+        "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85307",
         "https://news.web.nhk/newsweb/na/nd-20261202de85314",
         "https://news.web.nhk/newsweb/na/nd-20261202de85311",
         "https://news.web.nhk/newsweb/na/nd-20261130de83979",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261130de83997",
         "https://news.web.nhk/newsweb/na/nd-20261201de84032",
         "https://news.web.nhk/newsweb/na/nd-20261201de84010",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84016",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83994"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84016"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-oldest-mars-meteorite-found-sahara/",
