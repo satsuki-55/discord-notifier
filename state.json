@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85304",
         "https://news.web.nhk/newsweb/na/nd-20261202de85307",
         "https://news.web.nhk/newsweb/na/nd-20261202de85314",
         "https://news.web.nhk/newsweb/na/nd-20261202de85311",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84013",
         "https://news.web.nhk/newsweb/na/nd-20261130de83997",
         "https://news.web.nhk/newsweb/na/nd-20261201de84032",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84010",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84016"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84010"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-insta360goultra/",
