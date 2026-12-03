@@ -305,6 +305,8 @@
         "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85511",
+        "https://news.web.nhk/newsweb/na/nd-20261203de85556",
         "https://news.web.nhk/newsweb/na/nd-20261203de85517",
         "https://news.web.nhk/newsweb/na/nd-20261203de85447",
         "https://news.web.nhk/newsweb/na/nd-20261203de85535",
@@ -502,9 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84197",
         "https://news.web.nhk/newsweb/na/nd-20261201de84108",
         "https://news.web.nhk/newsweb/na/nd-20261201de84251",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84203",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84175",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84211"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84203"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ai_student_assessment_reform/",
