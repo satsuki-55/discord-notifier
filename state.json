@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85976",
         "https://news.web.nhk/newsweb/na/nd-20261203de85973",
         "https://news.web.nhk/newsweb/na/nd-20261203de85960",
         "https://news.web.nhk/newsweb/na/nd-20261203de85959",
@@ -504,10 +505,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84562",
         "https://news.web.nhk/newsweb/na/nd-20261201de84321",
         "https://news.web.nhk/newsweb/na/nd-20261201de84545",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84167",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84460"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84167"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/shokz_openrun-air-2_review/",
         "https://www.gizmodo.jp/article/2612-gemini-meteorshower-2023-december/",
         "https://www.gizmodo.jp/article/2612-spotify-wrapped-audio-twin/",
         "https://www.gizmodo.jp/article/2612-gizmodo-editors-favorite-books/",
@@ -706,8 +707,7 @@
         "https://www.gizmodo.jp/article/elon-musk-spacex-stock-kids/",
         "https://www.gizmodo.jp/article/2611-iphone-duo-apple-pencil-amazon-sale/",
         "https://www.gizmodo.jp/article/2611-galaxy-s27-ultra-camera-leak/",
-        "https://www.gizmodo.jp/article/2611-nvidia-southeast-asia-ai-chip-ban/",
-        "https://www.gizmodo.jp/article/anker-soundcore-3-sale/"
+        "https://www.gizmodo.jp/article/2611-nvidia-southeast-asia-ai-chip-ban/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
