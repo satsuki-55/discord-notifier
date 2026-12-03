@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/cq8e018jyjngo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86044",
         "https://news.web.nhk/newsweb/na/nd-20261203de85939",
         "https://news.web.nhk/newsweb/na/nd-20261203de85980",
         "https://news.web.nhk/newsweb/na/nd-20261204de86030",
@@ -504,8 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84653",
         "https://news.web.nhk/newsweb/na/nd-20261201de84322",
         "https://news.web.nhk/newsweb/na/nd-20261201de84671",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84669",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84628"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84669"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2611-apple-watch-se-3-discount/",
