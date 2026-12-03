@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo#3"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84321",
         "https://news.web.nhk/newsweb/na/nd-20261203de85982",
         "https://news.web.nhk/newsweb/na/nd-20261203de85977",
         "https://news.web.nhk/newsweb/na/nd-20261203de85979",
@@ -504,8 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84607",
         "https://news.web.nhk/newsweb/na/nd-20261201de84582",
         "https://news.web.nhk/newsweb/na/nd-20261201de84590",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84509",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84562"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84509"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/supermassive_black-hole_6-5-billion_solar_masses/",
