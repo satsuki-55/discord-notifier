@@ -104,6 +104,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmx20wpg5xezo#2",
         "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo#0",
         "https://www.bbc.co.uk/news/articles/cv5y12pelzkro#2",
         "https://www.bbc.co.uk/news/articles/c67021z2ndrjo#1",
@@ -302,10 +303,10 @@
         "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o#3",
         "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo#0",
         "https://www.bbc.co.uk/news/articles/cr89487pl9xyo#0",
-        "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o#0",
-        "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo#1"
+        "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86012",
         "https://news.web.nhk/newsweb/na/nd-20261204de86010",
         "https://news.web.nhk/newsweb/na/nd-20261203de85995",
         "https://news.web.nhk/newsweb/na/nd-20261203de85970",
@@ -504,8 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84629",
         "https://news.web.nhk/newsweb/na/nd-20261201de84622",
         "https://news.web.nhk/newsweb/na/nd-20261201de84619",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84623",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84607"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84623"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-epilogue-sn-operator-snes-cartridge-reader/",
