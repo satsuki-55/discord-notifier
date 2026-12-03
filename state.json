@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85580",
         "https://news.web.nhk/newsweb/na/nd-20261203de85561",
         "https://news.web.nhk/newsweb/na/nd-20261203de85570",
         "https://news.web.nhk/newsweb/na/nd-20261202de84786",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84266",
         "https://news.web.nhk/newsweb/na/nd-20261201de84283",
         "https://news.web.nhk/newsweb/na/nd-20261201de84265",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84260",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84197"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84260"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-blackfriday-ankersoundcore-sleepa30/",
