@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85433",
         "https://news.web.nhk/newsweb/na/nd-20261203de85717",
         "https://news.web.nhk/newsweb/na/nd-20261203de85571",
         "https://news.web.nhk/newsweb/na/nd-20261203de85687",
@@ -503,10 +504,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84319",
         "https://news.web.nhk/newsweb/na/nd-20261201de84307",
         "https://news.web.nhk/newsweb/na/nd-20261201de84310",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84335",
-        "https://news.web.nhk/newsweb/na/nd-20261128de82980"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84335"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/audenchi/",
         "https://www.gizmodo.jp/article/2612-kodak-keychain-digital-camera/",
         "https://www.gizmodo.jp/article/2611-where-to-invest-stocks-to-buy-tech-rally-nvda-huang-xfq/",
         "https://www.gizmodo.jp/article/soft_six-legged_robot_fastest/",
@@ -705,8 +706,7 @@
         "https://www.gizmodo.jp/article/2611-honor-wide-foldable-7000mah/",
         "https://www.gizmodo.jp/article/autonomous-bicycle-robot_mountain-trail/",
         "https://www.gizmodo.jp/article/heel_jan-komasa_interview/",
-        "https://www.gizmodo.jp/article/amazon_black-friday_apple_gadgets/",
-        "https://www.gizmodo.jp/article/2610-audio-technica-monitor-headphone-fps/"
+        "https://www.gizmodo.jp/article/amazon_black-friday_apple_gadgets/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
