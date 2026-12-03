@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/cmn907005893o#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85590",
         "https://news.web.nhk/newsweb/na/nd-20261203de85907",
         "https://news.web.nhk/newsweb/na/nd-20261203de85899",
         "https://news.web.nhk/newsweb/na/nd-20261203de85898",
@@ -504,10 +505,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84400",
         "https://news.web.nhk/newsweb/na/nd-20261111de73909",
         "https://news.web.nhk/newsweb/na/nd-20261201de84315",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84404",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84366"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84404"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-pro-w930-chair-sale/",
         "https://www.gizmodo.jp/article/ikea-kulturell-bluetooth-speaker/",
         "https://www.gizmodo.jp/article/2612-gizmart-winter-fair-4-keyboards/",
         "https://www.gizmodo.jp/article/audenchi/",
@@ -706,8 +707,7 @@
         "https://www.gizmodo.jp/article/2611-gta6-casiopea-radio/",
         "https://www.gizmodo.jp/article/2611-skechers-slip-ins-cozy-fit/",
         "https://www.gizmodo.jp/article/2611-iloud-micro-monitor-2/",
-        "https://www.gizmodo.jp/article/2611-honor-wide-foldable-7000mah/",
-        "https://www.gizmodo.jp/article/autonomous-bicycle-robot_mountain-trail/"
+        "https://www.gizmodo.jp/article/2611-honor-wide-foldable-7000mah/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
