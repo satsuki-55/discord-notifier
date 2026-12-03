@@ -104,6 +104,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#0",
         "https://www.bbc.co.uk/news/videos/c8y5xgvzv6e7o#1",
         "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o#0",
         "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo#1",
@@ -302,8 +303,7 @@
         "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo#2",
         "https://www.bbc.co.uk/news/articles/cmze7604xre3o#3",
         "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo#3",
-        "https://www.bbc.co.uk/news/articles/c6174w90yr4eo#0",
-        "https://www.bbc.co.uk/news/articles/cvn0d913zpz8o#2"
+        "https://www.bbc.co.uk/news/articles/c6174w90yr4eo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261203de85976",
@@ -508,6 +508,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84167"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-cio-retractable-usb-c-cable-cerberus/",
         "https://www.gizmodo.jp/article/shokz_openrun-air-2_review/",
         "https://www.gizmodo.jp/article/2612-gemini-meteorshower-2023-december/",
         "https://www.gizmodo.jp/article/2612-spotify-wrapped-audio-twin/",
@@ -706,8 +707,7 @@
         "https://www.gizmodo.jp/article/2611-amazon-blackfriday-mac-minim6/",
         "https://www.gizmodo.jp/article/elon-musk-spacex-stock-kids/",
         "https://www.gizmodo.jp/article/2611-iphone-duo-apple-pencil-amazon-sale/",
-        "https://www.gizmodo.jp/article/2611-galaxy-s27-ultra-camera-leak/",
-        "https://www.gizmodo.jp/article/2611-nvidia-southeast-asia-ai-chip-ban/"
+        "https://www.gizmodo.jp/article/2611-galaxy-s27-ultra-camera-leak/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
