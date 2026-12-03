@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85463",
         "https://news.web.nhk/newsweb/na/nd-20261203de85426",
         "https://news.web.nhk/newsweb/na/nd-20261203de85432",
         "https://news.web.nhk/newsweb/na/nd-20261203de85430",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84119",
         "https://news.web.nhk/newsweb/na/nd-20261128de82863",
         "https://news.web.nhk/newsweb/na/nd-20261201de84127",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84122",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84179"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84122"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-loe-keyboard-desk-organizer/",
