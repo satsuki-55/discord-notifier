@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85960",
         "https://news.web.nhk/newsweb/na/nd-20261203de85959",
         "https://news.web.nhk/newsweb/na/nd-20261203de85913",
         "https://news.web.nhk/newsweb/na/nd-20261203de85953",
@@ -504,8 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84545",
         "https://news.web.nhk/newsweb/na/nd-20261201de84167",
         "https://news.web.nhk/newsweb/na/nd-20261201de84460",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84515",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84482"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84515"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-spotify-wrapped-audio-twin/",
