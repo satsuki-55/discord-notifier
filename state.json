@@ -103,6 +103,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cvde164y7ypjo#1",
         "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o#0",
         "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo#1",
         "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o#1",
@@ -301,10 +302,10 @@
         "https://www.bbc.co.uk/news/videos/cm1j69r7l102o#0",
         "https://www.bbc.co.uk/news/articles/cmlydkyd1930o#0",
         "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o#0",
-        "https://www.bbc.co.uk/news/articles/crly5z4ppvjko#1",
-        "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no#1"
+        "https://www.bbc.co.uk/news/articles/crly5z4ppvjko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85652",
         "https://news.web.nhk/newsweb/na/nd-20261203de85614",
         "https://news.web.nhk/newsweb/na/nd-20261203de85601",
         "https://news.web.nhk/newsweb/na/nd-20261203de85580",
@@ -503,10 +504,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84308",
         "https://news.web.nhk/newsweb/na/nd-20261201de84311",
         "https://news.web.nhk/newsweb/na/nd-20261201de84148",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84266",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84283"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84266"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-kodak-keychain-digital-camera/",
         "https://www.gizmodo.jp/article/2611-where-to-invest-stocks-to-buy-tech-rally-nvda-huang-xfq/",
         "https://www.gizmodo.jp/article/soft_six-legged_robot_fastest/",
         "https://www.gizmodo.jp/article/2612-leica-q3-43-monochrom-leak/",
@@ -705,8 +706,7 @@
         "https://www.gizmodo.jp/article/autonomous-bicycle-robot_mountain-trail/",
         "https://www.gizmodo.jp/article/heel_jan-komasa_interview/",
         "https://www.gizmodo.jp/article/amazon_black-friday_apple_gadgets/",
-        "https://www.gizmodo.jp/article/2610-audio-technica-monitor-headphone-fps/",
-        "https://www.gizmodo.jp/article/fb1d9940-2e2f-4abe-a105-58b47d8f007d/"
+        "https://www.gizmodo.jp/article/2610-audio-technica-monitor-headphone-fps/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
