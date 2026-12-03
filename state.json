@@ -305,6 +305,7 @@
         "https://www.bbc.co.uk/news/articles/cm8x012rged9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85432",
         "https://news.web.nhk/newsweb/na/nd-20261203de85430",
         "https://news.web.nhk/newsweb/na/nd-20261203de85417",
         "https://news.web.nhk/newsweb/na/nd-20261203de85420",
@@ -503,8 +504,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84127",
         "https://news.web.nhk/newsweb/na/nd-20261201de84122",
         "https://news.web.nhk/newsweb/na/nd-20261201de84179",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84134",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84188"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84134"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-higuma-forecast-ntt-drone/",
