@@ -104,6 +104,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck5y193llx7ro#0",
         "https://www.bbc.co.uk/news/articles/cmpw4nx9ggw2o#1",
         "https://www.bbc.co.uk/news/articles/cq8e018jyjngo#0",
         "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo#0",
@@ -302,8 +303,7 @@
         "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro#0",
         "https://www.bbc.co.uk/news/articles/cr89487pl9xyo#1",
         "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo#0",
-        "https://www.bbc.co.uk/news/articles/c60qjpp72l3go#0",
-        "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o#1"
+        "https://www.bbc.co.uk/news/articles/c60qjpp72l3go#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261204de86046",
@@ -508,6 +508,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84671"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/3coins-smart-power-tap/",
         "https://www.gizmodo.jp/article/2611-apple-watch-se-3-discount/",
         "https://www.gizmodo.jp/article/2612-epilogue-sn-operator-snes-cartridge-reader/",
         "https://www.gizmodo.jp/article/supermassive_black-hole_6-5-billion_solar_masses/",
@@ -706,8 +707,7 @@
         "https://www.gizmodo.jp/article/2611-yanmar-bio-composter-yc100s/",
         "https://www.gizmodo.jp/article/lenovo_legion-go-beam_leak/",
         "https://www.gizmodo.jp/article/2611-like-a-dragon-series-summary/",
-        "https://www.gizmodo.jp/article/jackery_homepower-1000-plus-v2_review/",
-        "https://www.gizmodo.jp/article/2611-sanwa-hdmi-dp-hybrid-hub/"
+        "https://www.gizmodo.jp/article/jackery_homepower-1000-plus-v2_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
