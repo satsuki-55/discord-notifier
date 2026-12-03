@@ -306,6 +306,8 @@
         "https://www.bbc.co.uk/news/articles/cmn907005893o#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85878",
+        "https://news.web.nhk/newsweb/na/nd-20261203de85885",
         "https://news.web.nhk/newsweb/na/nd-20261203de85787",
         "https://news.web.nhk/newsweb/na/nd-20261203de85809",
         "https://news.web.nhk/newsweb/na/nd-20261203de85816",
@@ -503,9 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84366",
         "https://news.web.nhk/newsweb/na/nd-20261201de84304",
         "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84313",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84349",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84348"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84313"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-gizmart-winter-fair-4-keyboards/",
