@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86051",
         "https://news.web.nhk/newsweb/na/nd-20261204de86054",
         "https://news.web.nhk/newsweb/na/nd-20261204de86053",
         "https://news.web.nhk/newsweb/na/nd-20261204de86055",
@@ -504,8 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84714",
         "https://news.web.nhk/newsweb/na/nd-20261201de84710",
         "https://news.web.nhk/newsweb/na/nd-20261201de84709",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84707",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84702"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84707"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-protein-karaage-review/",
