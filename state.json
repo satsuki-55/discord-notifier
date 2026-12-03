@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/cmn907005893o#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85907",
         "https://news.web.nhk/newsweb/na/nd-20261203de85899",
         "https://news.web.nhk/newsweb/na/nd-20261203de85898",
         "https://news.web.nhk/newsweb/na/nd-20261203de85878",
@@ -504,8 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261111de73909",
         "https://news.web.nhk/newsweb/na/nd-20261201de84315",
         "https://news.web.nhk/newsweb/na/nd-20261201de84404",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84366",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84304"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84366"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ikea-kulturell-bluetooth-speaker/",
@@ -724,6 +724,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "2vB7c31Tp_U",
         "2EC2lPUBv00",
         "Ky81F9LWxYk",
         "3O7MevFaSEE",
