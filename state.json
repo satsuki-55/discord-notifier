@@ -307,6 +307,7 @@
         "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86237",
         "https://news.web.nhk/newsweb/na/nd-20261204de86169",
         "https://news.web.nhk/newsweb/na/nd-20261204de86130",
         "https://news.web.nhk/newsweb/na/nd-20261204de86243",
@@ -505,8 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84810",
         "https://news.web.nhk/newsweb/na/nd-20261202de84788",
         "https://news.web.nhk/newsweb/na/nd-20261202de84790",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84787",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84773"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84787"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-layton-professor-new-world-of-steam-sale/",
