@@ -307,6 +307,7 @@
         "https://www.bbc.co.uk/news/articles/crp3e92v4z43o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86518",
         "https://news.web.nhk/newsweb/na/nd-20261204de86539",
         "https://news.web.nhk/newsweb/na/nd-20261204de86509",
         "https://news.web.nhk/newsweb/na/nd-20261204de86465",
@@ -505,8 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85099",
         "https://news.web.nhk/newsweb/na/nd-20261202de85092",
         "https://news.web.nhk/newsweb/na/nd-20261202de85095",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85056",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85013"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85056"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-creative-cloud-pro-sale-58-off/",
