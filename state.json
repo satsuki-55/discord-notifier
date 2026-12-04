@@ -107,6 +107,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo#1",
         "https://www.bbc.co.uk/news/articles/cx4gn01ypemno#1",
         "https://www.bbc.co.uk/news/articles/c94gnlype6g8o#0",
         "https://www.bbc.co.uk/news/articles/c6d71zggz55po#1",
@@ -305,10 +306,11 @@
         "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o#0",
         "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo#0",
         "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo#1",
-        "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o#1",
-        "https://www.bbc.co.uk/news/articles/c90k6deryjrpo#0"
+        "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85180",
+        "https://news.web.nhk/newsweb/na/nd-20261205de86662",
         "https://news.web.nhk/newsweb/na/nd-20261205de86660",
         "https://news.web.nhk/newsweb/na/nd-20261204de86637",
         "https://news.web.nhk/newsweb/na/nd-20261204de86633",
@@ -506,9 +508,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85314",
         "https://news.web.nhk/newsweb/na/nd-20261202de85311",
         "https://news.web.nhk/newsweb/na/nd-20261130de83979",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85299",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85294",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85180"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85299"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/",
