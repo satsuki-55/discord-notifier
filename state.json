@@ -307,6 +307,8 @@
         "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86547",
+        "https://news.web.nhk/newsweb/na/nd-20261204de86556",
         "https://news.web.nhk/newsweb/na/nd-20261204de86522",
         "https://news.web.nhk/newsweb/na/nd-20261204de86486",
         "https://news.web.nhk/newsweb/na/nd-20261204de86545",
@@ -504,11 +506,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84981",
         "https://news.web.nhk/newsweb/na/nd-20261130de83776",
         "https://news.web.nhk/newsweb/na/nd-20261202de85089",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85149",
-        "https://news.web.nhk/newsweb/na/nd-20261111de73962",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85099"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85149"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-amazon-nitrile-gloves-review/",
         "https://www.gizmodo.jp/article/2612-bitplay-review/",
         "https://www.gizmodo.jp/article/2612-creative-cloud-pro-sale-58-off/",
         "https://www.gizmodo.jp/article/2612-anker-eufy-solocame50-amazon-blackfriday/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/2611-apple-watch-ultra-titanium-milanese-loop/",
         "https://www.gizmodo.jp/article/306452-2611-amazon-cio-magnethenkanadaptor/",
         "https://www.gizmodo.jp/article/2611-trumps-social-media-early-access-api/",
-        "https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/",
-        "https://www.gizmodo.jp/article/2611-wind-turbine-blade-recycling-graphene/"
+        "https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
