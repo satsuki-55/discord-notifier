@@ -307,6 +307,8 @@
         "https://www.bbc.co.uk/news/articles/cme8766k31l5o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86262",
+        "https://news.web.nhk/newsweb/na/nd-20261204de86256",
         "https://news.web.nhk/newsweb/na/nd-20261204de86251",
         "https://news.web.nhk/newsweb/na/nd-20261204de86229",
         "https://news.web.nhk/newsweb/na/nd-20261204de86237",
@@ -504,9 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84892",
         "https://news.web.nhk/newsweb/na/nd-20261202de84812",
         "https://news.web.nhk/newsweb/na/nd-20261202de84860",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84831",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84810",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84788"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84831"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-sony-uab-c200-usb-dac/",
