@@ -105,6 +105,10 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crq5vywwg971o#0",
+        "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o#1",
+        "https://www.bbc.co.uk/news/articles/c6808154en8go#1",
+        "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo#1",
         "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo#0",
         "https://www.bbc.co.uk/news/articles/cm702lg869j1o#0",
         "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo#1",
@@ -300,11 +304,7 @@
         "https://www.bbc.co.uk/news/articles/c62058qv7nx9o#1",
         "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o#1",
         "https://www.bbc.co.uk/news/articles/ck7823xn27q9o#0",
-        "https://www.bbc.co.uk/news/articles/c62058qv7nx9o#0",
-        "https://www.bbc.co.uk/news/articles/ck7823xn27q9o#1",
-        "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo#0",
-        "https://www.bbc.co.uk/news/articles/cme8766k31l5o#1",
-        "https://www.bbc.co.uk/news/articles/cjy5xg1075nko#1"
+        "https://www.bbc.co.uk/news/articles/c62058qv7nx9o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261204de86618",
@@ -509,6 +509,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85265"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/ecoflow-rapid5000-power-bank/",
+        "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone/",
         "https://www.gizmodo.jp/article/skylrk-justin-bieber-wired-earphones/",
         "https://www.gizmodo.jp/article/mutek-jp-2026-best-acts/",
         "https://www.gizmodo.jp/article/editors_memorable_movies/",
@@ -706,9 +708,7 @@
         "https://www.gizmodo.jp/article/the-best-lego-gifts-of-2026/",
         "https://www.gizmodo.jp/article/toyotomi_k3r-gm_stove/",
         "https://www.gizmodo.jp/article/2611-rolbahn-mini-holiday-notebook/",
-        "https://www.gizmodo.jp/article/2611-nape-pro-se-usage/",
-        "https://www.gizmodo.jp/article/russia-allegedly-sent-a-spy-to-california-to-stalk-palantir-employees/",
-        "https://www.gizmodo.jp/article/2611-elecom-usb-c-cable-spec/"
+        "https://www.gizmodo.jp/article/2611-nape-pro-se-usage/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
