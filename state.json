@@ -105,6 +105,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#1",
         "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#0",
         "https://www.bbc.co.uk/news/articles/cm868vjl9502o#1",
         "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo#1",
@@ -303,10 +304,10 @@
         "https://www.bbc.co.uk/news/articles/c6jrej28x8xro#1",
         "https://www.bbc.co.uk/news/articles/cmlywr43871do#0",
         "https://www.bbc.co.uk/news/articles/c6jrej28x8xro#0",
-        "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o#1",
-        "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o#0"
+        "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86564",
         "https://news.web.nhk/newsweb/na/nd-20261204de86551",
         "https://news.web.nhk/newsweb/na/nd-20261204de86257",
         "https://news.web.nhk/newsweb/na/nd-20261204de86547",
@@ -505,8 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85127",
         "https://news.web.nhk/newsweb/na/nd-20261202de85157",
         "https://news.web.nhk/newsweb/na/nd-20261202de85102",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84981",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83776"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84981"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-nitrile-gloves-review/",
