@@ -307,6 +307,7 @@
         "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86223",
         "https://news.web.nhk/newsweb/na/nd-20261204de86216",
         "https://news.web.nhk/newsweb/na/nd-20261204de86201",
         "https://news.web.nhk/newsweb/na/nd-20261204de86190",
@@ -505,10 +506,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84768",
         "https://news.web.nhk/newsweb/na/nd-20261201de84650",
         "https://news.web.nhk/newsweb/na/nd-20261202de84749",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84733",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84744"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84733"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-keychron-orca-echo-thick-version/",
         "https://www.gizmodo.jp/article/2612-olight-oclip-pro/",
         "https://www.gizmodo.jp/article/2612-iphone-20th-anniversary-design/",
         "https://www.gizmodo.jp/article/2612-instagram-ai-image-label-rule/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/2611-anker-nano-universal-charger-100w/",
         "https://www.gizmodo.jp/article/2611-yamasaki-jitsugyo-drain-net-holder/",
         "https://www.gizmodo.jp/article/pakupaku-roller_review/",
-        "https://www.gizmodo.jp/article/2611-mac-mini-docking-station-expansion/",
-        "https://www.gizmodo.jp/article/2611-nape-pro-se-three-days-left/"
+        "https://www.gizmodo.jp/article/2611-mac-mini-docking-station-expansion/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
