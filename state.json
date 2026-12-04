@@ -307,6 +307,8 @@
         "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86611",
+        "https://news.web.nhk/newsweb/na/nd-20261204de86599",
         "https://news.web.nhk/newsweb/na/nd-20261204de86423",
         "https://news.web.nhk/newsweb/na/nd-20261204de86587",
         "https://news.web.nhk/newsweb/na/nd-20261204de86590",
@@ -504,9 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85254",
         "https://news.web.nhk/newsweb/na/nd-20261202de84813",
         "https://news.web.nhk/newsweb/na/nd-20261202de85164",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85168",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85174",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85127"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85168"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-tenku-pico-5-ai-pc/",
