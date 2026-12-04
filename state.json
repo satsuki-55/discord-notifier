@@ -307,6 +307,8 @@
         "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86336",
+        "https://news.web.nhk/newsweb/na/nd-20261204de86406",
         "https://news.web.nhk/newsweb/na/nd-20261204de86377",
         "https://news.web.nhk/newsweb/na/nd-20261204de86346",
         "https://news.web.nhk/newsweb/na/nd-20261204de86424",
@@ -504,9 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84939",
         "https://news.web.nhk/newsweb/na/nd-20261202de84934",
         "https://news.web.nhk/newsweb/na/nd-20261202de84952",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84896",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84930",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84893"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84896"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ugreen-qi2-wireless-charger-sale/",
