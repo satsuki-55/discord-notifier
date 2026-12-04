@@ -105,6 +105,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq98xjre6jeno#0",
         "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#1",
         "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#0",
         "https://www.bbc.co.uk/news/articles/cm868vjl9502o#1",
@@ -303,8 +304,7 @@
         "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo#0",
         "https://www.bbc.co.uk/news/articles/c6jrej28x8xro#1",
         "https://www.bbc.co.uk/news/articles/cmlywr43871do#0",
-        "https://www.bbc.co.uk/news/articles/c6jrej28x8xro#0",
-        "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o#1"
+        "https://www.bbc.co.uk/news/articles/c6jrej28x8xro#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261204de86564",
@@ -509,6 +509,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84981"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-kodak-pixpro-c1-review/",
         "https://www.gizmodo.jp/article/2612-amazon-nitrile-gloves-review/",
         "https://www.gizmodo.jp/article/2612-bitplay-review/",
         "https://www.gizmodo.jp/article/2612-creative-cloud-pro-sale-58-off/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/",
         "https://www.gizmodo.jp/article/2611-apple-watch-ultra-titanium-milanese-loop/",
         "https://www.gizmodo.jp/article/306452-2611-amazon-cio-magnethenkanadaptor/",
-        "https://www.gizmodo.jp/article/2611-trumps-social-media-early-access-api/",
-        "https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/"
+        "https://www.gizmodo.jp/article/2611-trumps-social-media-early-access-api/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
