@@ -307,6 +307,7 @@
         "https://www.bbc.co.uk/news/articles/c6n908eyd4w9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86373",
         "https://news.web.nhk/newsweb/na/nd-20261204de86467",
         "https://news.web.nhk/newsweb/na/nd-20261204de86380",
         "https://news.web.nhk/newsweb/na/nd-20261204de86457",
@@ -505,8 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85017",
         "https://news.web.nhk/newsweb/na/nd-20261202de84999",
         "https://news.web.nhk/newsweb/na/nd-20261202de84912",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84972",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84957"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84972"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-anker-eufy-solocame50-amazon-blackfriday/",
