@@ -105,6 +105,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm5y1526nr29o#0",
+        "https://www.bbc.co.uk/news/articles/cmwy8161dg59o#1",
+        "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo#1",
         "https://www.bbc.co.uk/news/articles/cm742wxl49p1o#0",
         "https://www.bbc.co.uk/news/articles/cm742wxl49p1o#1",
         "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o#0",
@@ -301,12 +304,11 @@
         "https://www.bbc.co.uk/news/videos/cj20qgwxv429o#1",
         "https://www.bbc.co.uk/news/videos/c539g7w8lmjno#0",
         "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo#0",
-        "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo#1",
-        "https://www.bbc.co.uk/news/articles/cqd01k4znkpko#0",
-        "https://www.bbc.co.uk/weather/articles/cwvg2r4vpjelo#1",
-        "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do#1"
+        "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86225",
+        "https://news.web.nhk/newsweb/na/nd-20261204de86195",
         "https://news.web.nhk/newsweb/na/nd-20261204de86223",
         "https://news.web.nhk/newsweb/na/nd-20261204de86216",
         "https://news.web.nhk/newsweb/na/nd-20261204de86201",
@@ -504,11 +506,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84760",
         "https://news.web.nhk/newsweb/na/nd-20261202de84755",
         "https://news.web.nhk/newsweb/na/nd-20261202de84768",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84650",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84749",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84733"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84650"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-layton-professor-new-world-of-steam-sale/",
         "https://www.gizmodo.jp/article/2612-keychron-orca-echo-thick-version/",
         "https://www.gizmodo.jp/article/2612-olight-oclip-pro/",
         "https://www.gizmodo.jp/article/2612-iphone-20th-anniversary-design/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/ev_black-friday_discount/",
         "https://www.gizmodo.jp/article/2611-anker-nano-universal-charger-100w/",
         "https://www.gizmodo.jp/article/2611-yamasaki-jitsugyo-drain-net-holder/",
-        "https://www.gizmodo.jp/article/pakupaku-roller_review/",
-        "https://www.gizmodo.jp/article/2611-mac-mini-docking-station-expansion/"
+        "https://www.gizmodo.jp/article/pakupaku-roller_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
