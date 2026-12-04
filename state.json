@@ -308,6 +308,7 @@
         "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86637",
         "https://news.web.nhk/newsweb/na/nd-20261204de86633",
         "https://news.web.nhk/newsweb/na/nd-20261204de86635",
         "https://news.web.nhk/newsweb/na/nd-20261204de86636",
@@ -506,8 +507,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85299",
         "https://news.web.nhk/newsweb/na/nd-20261202de85294",
         "https://news.web.nhk/newsweb/na/nd-20261202de85180",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85280",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85282"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85280"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/",
