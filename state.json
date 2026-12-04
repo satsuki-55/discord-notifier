@@ -306,6 +306,8 @@
         "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86165",
+        "https://news.web.nhk/newsweb/na/nd-20261201de84705",
         "https://news.web.nhk/newsweb/na/nd-20261204de86181",
         "https://news.web.nhk/newsweb/na/nd-20261204de86079",
         "https://news.web.nhk/newsweb/na/nd-20261204de86117",
@@ -503,9 +505,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84752",
         "https://news.web.nhk/newsweb/na/nd-20261202de84746",
         "https://news.web.nhk/newsweb/na/nd-20261201de84703",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84738",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84730",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84675"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84738"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iphone-18-vs-iphone-18e/",
