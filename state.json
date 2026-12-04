@@ -306,6 +306,7 @@
         "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86181",
         "https://news.web.nhk/newsweb/na/nd-20261204de86079",
         "https://news.web.nhk/newsweb/na/nd-20261204de86117",
         "https://news.web.nhk/newsweb/na/nd-20261204de86086",
@@ -504,10 +505,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84703",
         "https://news.web.nhk/newsweb/na/nd-20261202de84738",
         "https://news.web.nhk/newsweb/na/nd-20261201de84730",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84675",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84705"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84675"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-iphone-18-vs-iphone-18e/",
         "https://www.gizmodo.jp/article/2612-cio-10000mah-built-in-cable-battery/",
         "https://www.gizmodo.jp/article/2612-toshiba-pocket-radio-ax-pr40/",
         "https://www.gizmodo.jp/article/2612-karcher-oc-handy-compact/",
@@ -706,8 +707,7 @@
         "https://www.gizmodo.jp/article/2611-nape-pro-se-three-days-left/",
         "https://www.gizmodo.jp/article/2611-sodium-ion-mobile-battery/",
         "https://www.gizmodo.jp/article/2611-msi-27-inch-4k-monitor-deal/",
-        "https://www.gizmodo.jp/article/2611-video-conference-scam-deepfake-fbi/",
-        "https://www.gizmodo.jp/article/2611-star-wars-galactic-racer-review/"
+        "https://www.gizmodo.jp/article/2611-video-conference-scam-deepfake-fbi/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
