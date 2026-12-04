@@ -105,6 +105,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/cm2d975e95wgo#0",
+        "https://www.bbc.co.uk/news/articles/cm98xj189ly3o#1",
+        "https://www.bbc.co.uk/news/videos/cm752x3l25eno#1",
         "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro#1",
         "https://www.bbc.co.uk/news/articles/cm5y1526nr29o#1",
         "https://www.bbc.co.uk/news/articles/cw5y12262y5no#1",
@@ -301,10 +304,7 @@
         "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o#1",
         "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo#0",
         "https://www.bbc.co.uk/news/articles/cvze760e47ddo#0",
-        "https://www.bbc.co.uk/news/articles/cme8766k31l5o#0",
-        "https://www.bbc.co.uk/news/articles/ckreg328zy25o#1",
-        "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o#0",
-        "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#0"
+        "https://www.bbc.co.uk/news/articles/cme8766k31l5o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261204de86251",
@@ -509,6 +509,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84788"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-sony-uab-c200-usb-dac/",
         "https://www.gizmodo.jp/article/2612-autonomous-ai-hacker-attacks-perplexity/",
         "https://www.gizmodo.jp/article/2611-ai-tech-stocks-rout-walmart-berkshire-buffett-defensive-investing-consumer-ety/",
         "https://www.gizmodo.jp/article/2612-layton-professor-new-world-of-steam-sale/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/humanoid-robot_awa-odori_dance/",
         "https://www.gizmodo.jp/article/ai-heavy-machinery-acrobatics/",
         "https://www.gizmodo.jp/article/harman_kardon-allure-2/",
-        "https://www.gizmodo.jp/article/ev_black-friday_discount/",
-        "https://www.gizmodo.jp/article/2611-anker-nano-universal-charger-100w/"
+        "https://www.gizmodo.jp/article/ev_black-friday_discount/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
