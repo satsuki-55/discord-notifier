@@ -105,6 +105,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro#1",
         "https://www.bbc.co.uk/news/articles/cm5y1526nr29o#1",
         "https://www.bbc.co.uk/news/articles/cw5y12262y5no#1",
         "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro#0",
@@ -303,10 +304,10 @@
         "https://www.bbc.co.uk/news/articles/cme8766k31l5o#0",
         "https://www.bbc.co.uk/news/articles/ckreg328zy25o#1",
         "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o#0",
-        "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#0",
-        "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#1"
+        "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86253",
         "https://news.web.nhk/newsweb/na/nd-20261204de86240",
         "https://news.web.nhk/newsweb/na/nd-20261204de86073",
         "https://news.web.nhk/newsweb/na/nd-20261204de86232",
@@ -505,8 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84773",
         "https://news.web.nhk/newsweb/na/nd-20261202de84759",
         "https://news.web.nhk/newsweb/na/nd-20261201de84704",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84771",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84760"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84771"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-layton-professor-new-world-of-steam-sale/",
