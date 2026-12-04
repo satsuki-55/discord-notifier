@@ -104,6 +104,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o#0",
         "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo#0",
         "https://www.bbc.co.uk/news/articles/ck0j0llv83nno#0",
         "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro#0",
@@ -302,10 +303,10 @@
         "https://www.bbc.co.uk/news/videos/cq1j690kr7reo#1",
         "https://www.bbc.co.uk/news/articles/cq4gn9py2g42o#0",
         "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o#0",
-        "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo#0",
-        "https://www.bbc.co.uk/news/videos/cr8948g0xe2no#0"
+        "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86062",
         "https://news.web.nhk/newsweb/na/nd-20261204de86058",
         "https://news.web.nhk/newsweb/na/nd-20261204de86051",
         "https://news.web.nhk/newsweb/na/nd-20261204de86054",
@@ -504,10 +505,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84722",
         "https://news.web.nhk/newsweb/na/nd-20261201de84712",
         "https://news.web.nhk/newsweb/na/nd-20261201de84714",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84710",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84709"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84710"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-amazon-laptop-cooling-stand-review/",
+        "https://www.gizmodo.jp/article/2612-gundam-haro-iss-space/",
         "https://www.gizmodo.jp/article/2612-artificial-muscle-robot-movement/",
         "https://www.gizmodo.jp/article/2612-protein-karaage-review/",
         "https://www.gizmodo.jp/article/2611-amazon-sanwadirect-carcharger2port-dhx/",
@@ -705,9 +707,7 @@
         "https://www.gizmodo.jp/article/2611-japan-ai-regulation-penalties/",
         "https://www.gizmodo.jp/article/2611-surface-duo-ios-install/",
         "https://www.gizmodo.jp/article/ev-car-wheels-2/",
-        "https://www.gizmodo.jp/article/ai_data-center_midterm_election_texas/",
-        "https://www.gizmodo.jp/article/character-ai_bankruptcy_user-data_sale/",
-        "https://www.gizmodo.jp/article/2611-yanmar-bio-composter-yc100s/"
+        "https://www.gizmodo.jp/article/ai_data-center_midterm_election_texas/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZQuKT0hFy8E",
