@@ -104,6 +104,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/weather/articles/ck4gn6504462o#0",
+        "https://www.bbc.co.uk/weather/articles/ck4gn6504462o#1",
         "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo#0",
         "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o#1",
         "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o#0",
@@ -301,9 +303,7 @@
         "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo#1",
         "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo#1",
         "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo#0",
-        "https://www.bbc.co.uk/news/articles/cqzjr0909080o#1",
-        "https://www.bbc.co.uk/news/videos/cq1j690kr7reo#1",
-        "https://www.bbc.co.uk/news/articles/cq4gn9py2g42o#0"
+        "https://www.bbc.co.uk/news/articles/cqzjr0909080o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261201de84710",
