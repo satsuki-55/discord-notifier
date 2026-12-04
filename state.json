@@ -307,6 +307,7 @@
         "https://www.bbc.co.uk/news/articles/c6jrej28x8xro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86590",
         "https://news.web.nhk/newsweb/na/nd-20261204de86564",
         "https://news.web.nhk/newsweb/na/nd-20261204de86551",
         "https://news.web.nhk/newsweb/na/nd-20261204de86257",
@@ -505,10 +506,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85174",
         "https://news.web.nhk/newsweb/na/nd-20261202de85127",
         "https://news.web.nhk/newsweb/na/nd-20261202de85157",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85102",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84981"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85102"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/movie_inside-gaza_interview/",
         "https://www.gizmodo.jp/article/nikon-z70/",
         "https://www.gizmodo.jp/article/ulanzi-d100h-dial-review/",
         "https://www.gizmodo.jp/article/2612-kodak-pixpro-c1-review/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/2611-3d-printer-dentures-2-year-study/",
         "https://www.gizmodo.jp/article/2611-tacs-automatic-cassette-watch/",
         "https://www.gizmodo.jp/article/2611-codex-reduces-network-traffic/",
-        "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/",
-        "https://www.gizmodo.jp/article/2611-apple-watch-ultra-titanium-milanese-loop/"
+        "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
