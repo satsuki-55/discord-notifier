@@ -307,6 +307,7 @@
         "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86346",
         "https://news.web.nhk/newsweb/na/nd-20261204de86424",
         "https://news.web.nhk/newsweb/na/nd-20261204de86419",
         "https://news.web.nhk/newsweb/na/nd-20261204de86388",
@@ -505,8 +506,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84896",
         "https://news.web.nhk/newsweb/na/nd-20261202de84930",
         "https://news.web.nhk/newsweb/na/nd-20261202de84893",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84926",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84874"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84926"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/aquos-sense11-walk/",
