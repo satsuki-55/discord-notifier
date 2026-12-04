@@ -307,6 +307,8 @@
         "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85164",
+        "https://news.web.nhk/newsweb/na/nd-20261204de86614",
         "https://news.web.nhk/newsweb/na/nd-20261202de85168",
         "https://news.web.nhk/newsweb/na/nd-20261202de85174",
         "https://news.web.nhk/newsweb/na/nd-20261204de86572",
@@ -504,11 +506,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85265",
         "https://news.web.nhk/newsweb/na/nd-20261202de85266",
         "https://news.web.nhk/newsweb/na/nd-20261202de85223",
-        "https://news.web.nhk/newsweb/na/nd-20261130de83915",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85235",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85254"
+        "https://news.web.nhk/newsweb/na/nd-20261130de83915"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/editors_memorable_movies/",
         "https://www.gizmodo.jp/article/2612-tenku-pico-5-ai-pc/",
         "https://www.gizmodo.jp/article/invisispeech-tooth-silent-speech/",
         "https://www.gizmodo.jp/article/movie_inside-gaza_interview/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/russia-allegedly-sent-a-spy-to-california-to-stalk-palantir-employees/",
         "https://www.gizmodo.jp/article/2611-elecom-usb-c-cable-spec/",
         "https://www.gizmodo.jp/article/amazon-g-shock-gma-s160-2611/",
-        "https://www.gizmodo.jp/article/2611-3d-printer-dentures-2-year-study/",
-        "https://www.gizmodo.jp/article/2611-tacs-automatic-cassette-watch/"
+        "https://www.gizmodo.jp/article/2611-3d-printer-dentures-2-year-study/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
