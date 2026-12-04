@@ -307,6 +307,8 @@
         "https://www.bbc.co.uk/news/articles/c6n908eyd4w9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86465",
+        "https://news.web.nhk/newsweb/na/nd-20261204de86447",
         "https://news.web.nhk/newsweb/na/nd-20261204de86536",
         "https://news.web.nhk/newsweb/na/nd-20261204de86373",
         "https://news.web.nhk/newsweb/na/nd-20261204de86467",
@@ -504,11 +506,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85056",
         "https://news.web.nhk/newsweb/na/nd-20261202de85013",
         "https://news.web.nhk/newsweb/na/nd-20261130de83498",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85017",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84999",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84912"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85017"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-creative-cloud-pro-sale-58-off/",
         "https://www.gizmodo.jp/article/2612-anker-eufy-solocame50-amazon-blackfriday/",
         "https://www.gizmodo.jp/article/2612-elecom-battery-air-pump/",
         "https://www.gizmodo.jp/article/2612-ugreen-qi2-wireless-charger-sale/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/2611-trumps-social-media-early-access-api/",
         "https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/",
         "https://www.gizmodo.jp/article/2611-wind-turbine-blade-recycling-graphene/",
-        "https://www.gizmodo.jp/article/porsche-550-j_ev_reboot/",
-        "https://www.gizmodo.jp/article/2611-dqm4-bianca-flora-switch2-sale/"
+        "https://www.gizmodo.jp/article/porsche-550-j_ev_reboot/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
@@ -726,6 +726,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "lrSCjzznZhM",
         "2vB7c31Tp_U",
         "2EC2lPUBv00",
         "Ky81F9LWxYk",
