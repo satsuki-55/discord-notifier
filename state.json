@@ -307,6 +307,7 @@
         "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86377",
         "https://news.web.nhk/newsweb/na/nd-20261204de86346",
         "https://news.web.nhk/newsweb/na/nd-20261204de86424",
         "https://news.web.nhk/newsweb/na/nd-20261204de86419",
@@ -505,10 +506,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84952",
         "https://news.web.nhk/newsweb/na/nd-20261202de84896",
         "https://news.web.nhk/newsweb/na/nd-20261202de84930",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84893",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84926"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84893"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-ugreen-qi2-wireless-charger-sale/",
         "https://www.gizmodo.jp/article/aquos-sense11-walk/",
         "https://www.gizmodo.jp/article/2612-best-budget-wired-earphones-amazon/",
         "https://www.gizmodo.jp/article/ba0fbbd2-e0e5-42ff-8c6b-0c97b70edb3c/",
@@ -707,8 +708,7 @@
         "https://www.gizmodo.jp/article/porsche-550-j_ev_reboot/",
         "https://www.gizmodo.jp/article/2611-dqm4-bianca-flora-switch2-sale/",
         "https://www.gizmodo.jp/article/2611-anker-soundcore-liberty-5-pro/",
-        "https://www.gizmodo.jp/article/teva_hurricane-trail-setter-gtx_review/",
-        "https://www.gizmodo.jp/article/nitori_range-grill_review/"
+        "https://www.gizmodo.jp/article/teva_hurricane-trail-setter-gtx_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
