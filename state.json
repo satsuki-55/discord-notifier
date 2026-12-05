@@ -107,6 +107,10 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o#1",
+        "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo#2",
+        "https://www.bbc.co.uk/news/articles/crgqxlq810glo#2",
+        "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o#2",
         "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo#0",
         "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno#1",
         "https://www.bbc.co.uk/news/videos/cme87w1wwly0o#1",
@@ -302,13 +306,10 @@
         "https://www.bbc.co.uk/news/articles/c804wv23dk5yo#0",
         "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo#0",
         "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o#0",
-        "https://www.bbc.co.uk/news/articles/c6wy070x0j8do#0",
-        "https://www.bbc.co.uk/news/articles/cjg462661wxgo#0",
-        "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o#0",
-        "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#0",
-        "https://www.bbc.co.uk/news/articles/crlyex48927go#0"
+        "https://www.bbc.co.uk/news/articles/c6wy070x0j8do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261205de86715",
         "https://news.web.nhk/newsweb/na/nd-20261205de86714",
         "https://news.web.nhk/newsweb/na/nd-20261111de73966",
@@ -507,8 +508,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85374",
         "https://news.web.nhk/newsweb/na/nd-20261203de85399",
         "https://news.web.nhk/newsweb/na/nd-20261203de85378",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85389",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85393"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85389"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-redox-flow-battery-switzerland/",
