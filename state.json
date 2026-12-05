@@ -312,6 +312,7 @@
         "https://www.bbc.co.uk/news/articles/cxr5g723j55ro#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de86943",
         "https://news.web.nhk/newsweb/na/nd-20261206de86918",
         "https://news.web.nhk/newsweb/na/nd-20261206de86942",
         "https://news.web.nhk/newsweb/na/nd-20261206de86934",
@@ -510,8 +511,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85840",
         "https://news.web.nhk/newsweb/na/nd-20261203de85590",
         "https://news.web.nhk/newsweb/na/nd-20261203de85907",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85899",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85898"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85899"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-tiny-house-boat-solar/",
