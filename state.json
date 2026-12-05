@@ -310,6 +310,7 @@
         "https://www.bbc.co.uk/news/articles/crp3e903v723o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86774",
         "https://news.web.nhk/newsweb/na/nd-20261205de86751",
         "https://news.web.nhk/newsweb/na/nd-20261205de86752",
         "https://news.web.nhk/newsweb/na/nd-20261205de86733",
@@ -508,10 +509,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85417",
         "https://news.web.nhk/newsweb/na/nd-20261203de85420",
         "https://news.web.nhk/newsweb/na/nd-20261203de85419",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85383",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85115"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85383"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-editorial-favorite-snacks/",
         "https://www.gizmodo.jp/article/kokuyo_campus-note_artists_collaboration/",
         "https://www.gizmodo.jp/article/2612-muji-bento-box-review/",
         "https://www.gizmodo.jp/article/2612-fire-tv-stick-sale-3980/",
@@ -710,8 +711,7 @@
         "https://www.gizmodo.jp/article/2611-china-flying-car-first-flight/",
         "https://www.gizmodo.jp/article/2611-alphatheta-hdj-f5-soniclink-dj-headphones/",
         "https://www.gizmodo.jp/article/nape-pro-se-heavy-ball-custom-re/",
-        "https://www.gizmodo.jp/article/2611-cio-flex-cable-7cm/",
-        "https://www.gizmodo.jp/article/2611-kindle-2026-review/"
+        "https://www.gizmodo.jp/article/2611-cio-flex-cable-7cm/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
