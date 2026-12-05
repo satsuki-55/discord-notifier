@@ -309,6 +309,7 @@
         "https://www.bbc.co.uk/news/articles/crlyex48927go#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86715",
         "https://news.web.nhk/newsweb/na/nd-20261205de86714",
         "https://news.web.nhk/newsweb/na/nd-20261111de73966",
         "https://news.web.nhk/newsweb/na/nd-20261205de86704",
@@ -507,8 +508,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85399",
         "https://news.web.nhk/newsweb/na/nd-20261203de85378",
         "https://news.web.nhk/newsweb/na/nd-20261203de85389",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85393",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85370"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85393"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-redox-flow-battery-switzerland/",
