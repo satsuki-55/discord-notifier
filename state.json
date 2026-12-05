@@ -312,6 +312,7 @@
         "https://www.bbc.co.uk/news/videos/c8y5xgvzv6e7o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de86923",
         "https://news.web.nhk/newsweb/na/nd-20261206de86910",
         "https://news.web.nhk/newsweb/na/nd-20261206de86915",
         "https://news.web.nhk/newsweb/na/nd-20261205de86901",
@@ -510,8 +511,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85816",
         "https://news.web.nhk/newsweb/na/nd-20261203de85593",
         "https://news.web.nhk/newsweb/na/nd-20261203de85433",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85717",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85571"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85717"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-jwst-most-distant-galaxy-mom-z14/",
