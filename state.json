@@ -310,6 +310,7 @@
         "https://www.bbc.co.uk/news/articles/c6wy070x0j8do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86733",
         "https://news.web.nhk/newsweb/na/nd-20261205de86746",
         "https://news.web.nhk/newsweb/na/nd-20261205de86736",
         "https://news.web.nhk/newsweb/na/nd-20261205de86732",
@@ -508,8 +509,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85383",
         "https://news.web.nhk/newsweb/na/nd-20261202de85115",
         "https://news.web.nhk/newsweb/na/nd-20261203de85386",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85396",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85384"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85396"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
