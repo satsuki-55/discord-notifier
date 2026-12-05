@@ -312,6 +312,7 @@
         "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86881",
         "https://news.web.nhk/newsweb/na/nd-20261205de86785",
         "https://news.web.nhk/newsweb/na/nd-20261205de86872",
         "https://news.web.nhk/newsweb/na/nd-20261205de86833",
@@ -510,8 +511,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85650",
         "https://news.web.nhk/newsweb/na/nd-20261203de85652",
         "https://news.web.nhk/newsweb/na/nd-20261203de85614",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85601",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85580"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85601"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-cio-usb-c-magsafe-connector/",
