@@ -312,6 +312,7 @@
         "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86860",
         "https://news.web.nhk/newsweb/na/nd-20261205de86794",
         "https://news.web.nhk/newsweb/na/nd-20261205de86868",
         "https://news.web.nhk/newsweb/na/nd-20261205de86854",
@@ -510,8 +511,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85580",
         "https://news.web.nhk/newsweb/na/nd-20261203de85561",
         "https://news.web.nhk/newsweb/na/nd-20261203de85570",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84786",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85511"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84786"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-basic-emergency-escape-hammer/",
