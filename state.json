@@ -312,6 +312,7 @@
         "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86885",
         "https://news.web.nhk/newsweb/na/nd-20261205de86898",
         "https://news.web.nhk/newsweb/na/nd-20261206de86929",
         "https://news.web.nhk/newsweb/na/nd-20261206de86919",
@@ -510,10 +511,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85898",
         "https://news.web.nhk/newsweb/na/nd-20261203de85878",
         "https://news.web.nhk/newsweb/na/nd-20261203de85885",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85787",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85809"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85787"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-google-spirit-airlines-data-acquisition/",
         "https://www.gizmodo.jp/article/2612-jwst-most-distant-galaxy-mom-z14/",
         "https://www.gizmodo.jp/article/new_egg-eating-snake_species/",
         "https://www.gizmodo.jp/article/climate_change_submarine_cable-risk/",
@@ -712,8 +713,7 @@
         "https://www.gizmodo.jp/article/google_mirror-dimension_ai-agents/",
         "https://www.gizmodo.jp/article/2611-google-account-suspension-false-positive-restored/",
         "https://www.gizmodo.jp/article/amazon-drone-crash-shampoo/",
-        "https://www.gizmodo.jp/article/anker-nano-ii-65w-charger-sale/",
-        "https://www.gizmodo.jp/article/the-north-face_vectiv-nuptse-gore-tex_review/"
+        "https://www.gizmodo.jp/article/anker-nano-ii-65w-charger-sale/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
