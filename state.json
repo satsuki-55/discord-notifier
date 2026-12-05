@@ -309,6 +309,7 @@
         "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86686",
         "https://news.web.nhk/newsweb/na/nd-20261205de86685",
         "https://news.web.nhk/newsweb/na/nd-20261205de86680",
         "https://news.web.nhk/newsweb/na/nd-20261204de86577",
@@ -507,8 +508,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85370",
         "https://news.web.nhk/newsweb/na/nd-20261202de85360",
         "https://news.web.nhk/newsweb/na/nd-20261203de85371",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85369",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85326"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85369"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/iphone-duo-apple-case-review/",
