@@ -311,6 +311,7 @@
         "https://www.bbc.co.uk/news/articles/cklyexwdev96o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86839",
         "https://news.web.nhk/newsweb/na/nd-20261205de86806",
         "https://news.web.nhk/newsweb/na/nd-20261205de86802",
         "https://news.web.nhk/newsweb/na/nd-20261205de86779",
@@ -509,8 +510,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85517",
         "https://news.web.nhk/newsweb/na/nd-20261203de85447",
         "https://news.web.nhk/newsweb/na/nd-20261203de85535",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85505",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85463"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85505"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/",
