@@ -110,6 +110,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cx987p44lrdgo#1",
         "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo#0",
         "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
         "https://www.bbc.co.uk/news/videos/cw20x41m4n82o#0",
@@ -308,10 +309,10 @@
         "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no#0",
         "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no#1",
         "https://www.bbc.co.uk/news/articles/cqj3k8mg25r7o#1",
-        "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo#0",
-        "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o#1"
+        "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86794",
         "https://news.web.nhk/newsweb/na/nd-20261205de86868",
         "https://news.web.nhk/newsweb/na/nd-20261205de86854",
         "https://news.web.nhk/newsweb/na/nd-20261205de86805",
@@ -510,8 +511,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85561",
         "https://news.web.nhk/newsweb/na/nd-20261203de85570",
         "https://news.web.nhk/newsweb/na/nd-20261202de84786",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85511",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85556"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85511"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-basic-emergency-escape-hammer/",
