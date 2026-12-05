@@ -108,6 +108,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crp3eze24w1po#1",
         "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o#1",
         "https://www.bbc.co.uk/news/videos/cm7427nlk0yko#0",
         "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o#2",
@@ -306,10 +307,10 @@
         "https://www.bbc.co.uk/news/articles/cklyexwdev96o#0",
         "https://www.bbc.co.uk/news/articles/ckj05eerl7nro#1",
         "https://www.bbc.co.uk/news/videos/cm1j69r7l102o#0",
-        "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo#0",
-        "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#0"
+        "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86802",
         "https://news.web.nhk/newsweb/na/nd-20261205de86779",
         "https://news.web.nhk/newsweb/na/nd-20261205de86816",
         "https://news.web.nhk/newsweb/na/nd-20261205de86800",
@@ -508,8 +509,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85535",
         "https://news.web.nhk/newsweb/na/nd-20261203de85505",
         "https://news.web.nhk/newsweb/na/nd-20261203de85463",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85426",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85432"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85426"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nasa-mars-mission-trouble/",
