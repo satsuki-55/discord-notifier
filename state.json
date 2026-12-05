@@ -310,6 +310,7 @@
         "https://www.bbc.co.uk/news/articles/c6wy070x0j8do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86734",
         "https://news.web.nhk/newsweb/na/nd-20261205de86721",
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261205de86715",
@@ -508,8 +509,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85384",
         "https://news.web.nhk/newsweb/na/nd-20261203de85373",
         "https://news.web.nhk/newsweb/na/nd-20261203de85374",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85399",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85378"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85399"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-keychron-orca-echo-normal-profile/",
