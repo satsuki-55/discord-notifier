@@ -310,6 +310,7 @@
         "https://www.bbc.co.uk/news/articles/c6wy070x0j8do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86721",
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261205de86715",
         "https://news.web.nhk/newsweb/na/nd-20261205de86714",
@@ -508,10 +509,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85373",
         "https://news.web.nhk/newsweb/na/nd-20261203de85374",
         "https://news.web.nhk/newsweb/na/nd-20261203de85399",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85378",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85389"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85378"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-keychron-orca-echo-normal-profile/",
         "https://www.gizmodo.jp/article/2612-keys-to-go-2-review/",
         "https://www.gizmodo.jp/article/2612-amazon-salad-spinner-review/",
         "https://www.gizmodo.jp/article/2612-redox-flow-battery-switzerland/",
@@ -710,8 +711,7 @@
         "https://www.gizmodo.jp/article/nape-pro-serato-dj-pro-controller/",
         "https://www.gizmodo.jp/article/2611-nape-pro-se-setup-keymap/",
         "https://www.gizmodo.jp/article/2611-apple-smart-glasses-siri-ai/",
-        "https://www.gizmodo.jp/article/amazon-yamazaki-monitorrack-tower-2611/",
-        "https://www.gizmodo.jp/article/2611-mac-chatgpt-memory-reduction/"
+        "https://www.gizmodo.jp/article/amazon-yamazaki-monitorrack-tower-2611/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
