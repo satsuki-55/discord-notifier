@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cmwy8161dg59o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87240",
         "https://news.web.nhk/newsweb/na/nd-20261206de87232",
         "https://news.web.nhk/newsweb/na/nd-20261206de87188",
         "https://news.web.nhk/newsweb/na/nd-20261206de87184",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de86007",
         "https://news.web.nhk/newsweb/na/nd-20261204de86025",
         "https://news.web.nhk/newsweb/na/nd-20261204de86012",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86010",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85995"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86010"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-commodore-fiio-talkback-earphones/",
