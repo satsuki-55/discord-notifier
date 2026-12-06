@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cm5y1526nr29o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87466",
         "https://news.web.nhk/newsweb/na/nd-20261207de87467",
         "https://news.web.nhk/newsweb/na/nd-20261207de87463",
         "https://news.web.nhk/newsweb/na/nd-20261207de87454",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86086",
         "https://news.web.nhk/newsweb/na/nd-20261204de86081",
         "https://news.web.nhk/newsweb/na/nd-20261204de86078",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86026",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86065"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86026"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2610-ugreen-5-port-usb-charger-review-gyo/",
