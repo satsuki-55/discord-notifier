@@ -111,6 +111,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c893rwdrx26xo#1",
         "https://www.bbc.co.uk/news/articles/c804w1yykx2ko#0",
         "https://www.bbc.co.uk/news/articles/cqgm340l8x41o#1",
         "https://www.bbc.co.uk/news/articles/cwm25d75l8gro#2",
@@ -309,10 +310,10 @@
         "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko#0",
         "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o#0",
         "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o#0",
-        "https://www.bbc.co.uk/news/articles/cvp8602n58rgo#0",
-        "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo#0"
+        "https://www.bbc.co.uk/news/articles/cvp8602n58rgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87190",
         "https://news.web.nhk/newsweb/na/nd-20261206de87224",
         "https://news.web.nhk/newsweb/na/nd-20261206de87160",
         "https://news.web.nhk/newsweb/na/nd-20261111de73967",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85995",
         "https://news.web.nhk/newsweb/na/nd-20261203de85970",
         "https://news.web.nhk/newsweb/na/nd-20261201de84321",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85982",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85977"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85982"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/oripia-foldable-digital-piano-velocity/",
