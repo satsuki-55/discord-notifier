@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87060",
         "https://news.web.nhk/newsweb/na/nd-20261206de87118",
         "https://news.web.nhk/newsweb/na/nd-20261206de87062",
         "https://news.web.nhk/newsweb/na/nd-20261206de87071",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85979",
         "https://news.web.nhk/newsweb/na/nd-20261203de85976",
         "https://news.web.nhk/newsweb/na/nd-20261203de85973",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85960",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85959"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85960"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-portable-power-station-solar-panel-set/",
@@ -732,6 +732,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "ZV3JvGJjuw8",
         "lrSCjzznZhM",
         "2vB7c31Tp_U",
         "2EC2lPUBv00",
