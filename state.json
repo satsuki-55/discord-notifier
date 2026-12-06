@@ -312,6 +312,7 @@
         "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de86994",
         "https://news.web.nhk/newsweb/na/nd-20261206de86976",
         "https://news.web.nhk/newsweb/na/nd-20261206de86945",
         "https://news.web.nhk/newsweb/na/nd-20261206de86965",
@@ -510,8 +511,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85919",
         "https://news.web.nhk/newsweb/na/nd-20261203de85909",
         "https://news.web.nhk/newsweb/na/nd-20261203de85904",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85905",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85840"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85905"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-philips-moving-sound-100th-anniversary-audio/",
