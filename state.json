@@ -312,6 +312,7 @@
         "https://www.bbc.co.uk/news/articles/c67021z2ndrjo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87029",
         "https://news.web.nhk/newsweb/na/nd-20261206de86994",
         "https://news.web.nhk/newsweb/na/nd-20261206de86976",
         "https://news.web.nhk/newsweb/na/nd-20261206de86945",
@@ -510,8 +511,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85927",
         "https://news.web.nhk/newsweb/na/nd-20261203de85919",
         "https://news.web.nhk/newsweb/na/nd-20261203de85909",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85904",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85905"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85904"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-drain-slime-remover-review/",
