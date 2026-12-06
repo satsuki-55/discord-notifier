@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87184",
         "https://news.web.nhk/newsweb/na/nd-20261206de87190",
         "https://news.web.nhk/newsweb/na/nd-20261206de87224",
         "https://news.web.nhk/newsweb/na/nd-20261206de87160",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86010",
         "https://news.web.nhk/newsweb/na/nd-20261203de85995",
         "https://news.web.nhk/newsweb/na/nd-20261203de85970",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84321",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85982"
+        "https://news.web.nhk/newsweb/na/nd-20261201de84321"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-gentos-led-work-light-pet-bottle-lantern/",
         "https://www.gizmodo.jp/article/oripia-foldable-digital-piano-velocity/",
         "https://www.gizmodo.jp/article/2612-ugreen-45w-5port-charger/",
         "https://www.gizmodo.jp/article/2612-europe-data-centers-renewable-energy-impact/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-kaedear-dial-chain-lock-review/",
         "https://www.gizmodo.jp/article/2611-apple-watch-series-10-to-ultra-4-review/",
         "https://www.gizmodo.jp/article/twelve-south-powerclip-review/",
-        "https://www.gizmodo.jp/article/2611-combo-ski-snow-gear/",
-        "https://www.gizmodo.jp/article/mio-click-fidget-toy/"
+        "https://www.gizmodo.jp/article/2611-combo-ski-snow-gear/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
