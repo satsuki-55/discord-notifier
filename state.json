@@ -111,6 +111,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o#2",
         "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno#0",
         "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o#0",
         "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o#0",
@@ -309,10 +310,10 @@
         "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#0",
         "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o#0",
         "https://www.bbc.co.uk/news/articles/cmgred51znx2o#0",
-        "https://www.bbc.co.uk/news/videos/ckj05ny9en1go#0",
-        "https://www.bbc.co.uk/news/videos/crz6qygx4n65o#1"
+        "https://www.bbc.co.uk/news/videos/ckj05ny9en1go#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87368",
         "https://news.web.nhk/newsweb/na/nd-20261206de87166",
         "https://news.web.nhk/newsweb/na/nd-20261206de87322",
         "https://news.web.nhk/newsweb/na/nd-20261206de87319",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86030",
         "https://news.web.nhk/newsweb/na/nd-20261204de86032",
         "https://news.web.nhk/newsweb/na/nd-20261203de86000",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86027",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85993"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86027"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2611-ai-hacking-security-cloud/",
         "https://www.gizmodo.jp/article/2612-super-el-nino-california-dairy-manure-flood-risk/",
         "https://www.gizmodo.jp/article/android-malware-pre-installed/",
         "https://www.gizmodo.jp/article/2612-yamazen-folding-desk/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/saloon-desk_sofa_work_gaming/",
         "https://www.gizmodo.jp/article/2612-tourbox-elite-plus-black-friday/",
         "https://www.gizmodo.jp/article/2612-anker-soundcore-liberty-5-pro-max/",
-        "https://www.gizmodo.jp/article/2612-amazon-now-black-friday/",
-        "https://www.gizmodo.jp/article/amazon_smart-glasses_surveillance/"
+        "https://www.gizmodo.jp/article/2612-amazon-now-black-friday/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
