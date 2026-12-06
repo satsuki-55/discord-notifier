@@ -111,6 +111,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o#0",
         "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o#1",
         "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo#1",
         "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o#2",
@@ -309,10 +310,10 @@
         "https://www.bbc.co.uk/news/videos/ckj05ny9en1go#0",
         "https://www.bbc.co.uk/news/videos/crz6qygx4n65o#1",
         "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o#0",
-        "https://www.bbc.co.uk/news/articles/cxr5g723j55ro#1",
-        "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno#0"
+        "https://www.bbc.co.uk/news/articles/cxr5g723j55ro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87319",
         "https://news.web.nhk/newsweb/na/nd-20261206de87335",
         "https://news.web.nhk/newsweb/na/nd-20261206de87325",
         "https://news.web.nhk/newsweb/na/nd-20261206de87265",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86027",
         "https://news.web.nhk/newsweb/na/nd-20261203de85993",
         "https://news.web.nhk/newsweb/na/nd-20261204de86031",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86020",
-        "https://news.web.nhk/newsweb/na/nd-20261203de86007"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86020"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-yamazen-folding-desk/",
@@ -732,6 +732,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "cJKPlSCVLNs",
         "ZV3JvGJjuw8",
         "lrSCjzznZhM",
         "2vB7c31Tp_U",
