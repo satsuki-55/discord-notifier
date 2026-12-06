@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/c3702117kdj5o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87433",
         "https://news.web.nhk/newsweb/na/nd-20261207de87432",
         "https://news.web.nhk/newsweb/na/nd-20261207de87413",
         "https://news.web.nhk/newsweb/na/nd-20261206de87329",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86053",
         "https://news.web.nhk/newsweb/na/nd-20261204de86055",
         "https://news.web.nhk/newsweb/na/nd-20261204de86056",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86052",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86046"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86052"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-relay-2-zombie-satellite-signal/",
