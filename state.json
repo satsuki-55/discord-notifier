@@ -111,6 +111,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o#0",
         "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o#1",
         "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#0",
         "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o#1",
@@ -309,10 +310,11 @@
         "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o#1",
         "https://www.bbc.co.uk/news/articles/cmgred51znx2o#1",
         "https://www.bbc.co.uk/news/articles/c6x28yxye5eno#1",
-        "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o#1",
-        "https://www.bbc.co.uk/news/articles/cj752xd45702o#1"
+        "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87160",
+        "https://news.web.nhk/newsweb/na/nd-20261111de73967",
         "https://news.web.nhk/newsweb/na/nd-20261206de87121",
         "https://news.web.nhk/newsweb/na/nd-20261206de87060",
         "https://news.web.nhk/newsweb/na/nd-20261206de87118",
@@ -510,9 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84321",
         "https://news.web.nhk/newsweb/na/nd-20261203de85982",
         "https://news.web.nhk/newsweb/na/nd-20261203de85977",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85979",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85976",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85973"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85979"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-kioxia-microsd-128gb-amazon-black-friday/",
