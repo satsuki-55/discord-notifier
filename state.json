@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cxr5g723j55ro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87322",
         "https://news.web.nhk/newsweb/na/nd-20261206de87319",
         "https://news.web.nhk/newsweb/na/nd-20261206de87335",
         "https://news.web.nhk/newsweb/na/nd-20261206de87325",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de86000",
         "https://news.web.nhk/newsweb/na/nd-20261204de86027",
         "https://news.web.nhk/newsweb/na/nd-20261203de85993",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86031",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86020"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86031"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/android-malware-pre-installed/",
         "https://www.gizmodo.jp/article/2612-yamazen-folding-desk/",
         "https://www.gizmodo.jp/article/2612-keychron-orca-echo-normal-profile-discount/",
         "https://www.gizmodo.jp/article/2612-commodore-fiio-talkback-earphones/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-anker-soundcore-liberty-5-pro-max/",
         "https://www.gizmodo.jp/article/2612-amazon-now-black-friday/",
         "https://www.gizmodo.jp/article/amazon_smart-glasses_surveillance/",
-        "https://www.gizmodo.jp/article/2612-openai-sues-apple-trade-secrets/",
-        "https://www.gizmodo.jp/article/2612-kaedear-dial-chain-lock-review/"
+        "https://www.gizmodo.jp/article/2612-openai-sues-apple-trade-secrets/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
