@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cv5y12pelzkro#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87053",
         "https://news.web.nhk/newsweb/na/nd-20261206de87001",
         "https://news.web.nhk/newsweb/na/nd-20261206de87069",
         "https://news.web.nhk/newsweb/na/nd-20261206de87029",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261203de85959",
         "https://news.web.nhk/newsweb/na/nd-20261203de85913",
         "https://news.web.nhk/newsweb/na/nd-20261203de85953",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85927",
-        "https://news.web.nhk/newsweb/na/nd-20261203de85919"
+        "https://news.web.nhk/newsweb/na/nd-20261203de85927"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-bitplay-foldable-crossbody-shopping-bag-review/",
