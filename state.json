@@ -112,6 +112,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo#0",
+        "https://www.bbc.co.uk/news/articles/cqy4j193jz18o#1",
         "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo#0",
         "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo#0",
         "https://www.bbc.co.uk/news/videos/cw20x41m4n82o#0",
@@ -309,9 +311,7 @@
         "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#1",
         "https://www.bbc.co.uk/news/articles/ck62pw71237wo#0",
         "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo#1",
-        "https://www.bbc.co.uk/news/articles/c63rgz4d957qo#1",
-        "https://www.bbc.co.uk/news/articles/cwvg2vqem094o#2",
-        "https://www.bbc.co.uk/news/articles/cwvg2vqem094o#0"
+        "https://www.bbc.co.uk/news/articles/c63rgz4d957qo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261208de88107",
@@ -516,6 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86533"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-uber-eats-antimonopoly-investigation/",
         "https://www.gizmodo.jp/article/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months/",
         "https://www.gizmodo.jp/article/2612-china-desert-solar-panels-greening/",
         "https://www.gizmodo.jp/article/2612-ai-toy-safety-concerns/",
@@ -714,8 +715,7 @@
         "https://www.gizmodo.jp/article/smartwatch_with_tentacle/",
         "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-standingdesk100erd055-ksv/",
         "https://www.gizmodo.jp/article/2612-retro-song-bird-gameboy-speaker/",
-        "https://www.gizmodo.jp/article/2611-patagonia-jackson-glacier-jacket-review/",
-        "https://www.gizmodo.jp/article/2612-ninja-soupi-soup-maker/"
+        "https://www.gizmodo.jp/article/2611-patagonia-jackson-glacier-jacket-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
