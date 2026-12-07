@@ -111,6 +111,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/cve87jz4e2d8o#0",
         "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o#1",
         "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo#1",
         "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o#1",
@@ -309,10 +310,11 @@
         "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo#1",
         "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo#1",
         "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo#0",
-        "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo#1",
-        "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#1"
+        "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87774",
+        "https://news.web.nhk/newsweb/na/nd-20261207de87898",
         "https://news.web.nhk/newsweb/na/nd-20261207de87862",
         "https://news.web.nhk/newsweb/na/nd-20261207de87772",
         "https://news.web.nhk/newsweb/na/nd-20261207de87838",
@@ -510,9 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86256",
         "https://news.web.nhk/newsweb/na/nd-20261204de86251",
         "https://news.web.nhk/newsweb/na/nd-20261204de86229",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86237",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86169",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86130"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86237"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iphone-duo-vs-galaxy-z-fold8/",
