@@ -314,6 +314,8 @@
         "https://www.bbc.co.uk/news/articles/c94gnlype6g8o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87958",
+        "https://news.web.nhk/newsweb/na/nd-20261207de87960",
         "https://news.web.nhk/newsweb/na/nd-20261207de87680",
         "https://news.web.nhk/newsweb/na/nd-20261207de87951",
         "https://news.web.nhk/newsweb/na/nd-20261207de87972",
@@ -511,9 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261111de73963",
         "https://news.web.nhk/newsweb/na/nd-20261204de86386",
         "https://news.web.nhk/newsweb/na/nd-20261204de86336",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86406",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86377",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86346"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86406"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/galaxy-s27-price-leak/",
