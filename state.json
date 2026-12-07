@@ -112,6 +112,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o#0",
         "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#1",
         "https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo#1",
         "https://www.bbc.co.uk/news/videos/cwx2e37m525lo#0",
@@ -310,10 +311,12 @@
         "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo#0",
         "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o#1",
         "https://www.bbc.co.uk/news/articles/cqgm340l8x41o#0",
-        "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o#0",
-        "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo#1"
+        "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87995",
+        "https://news.web.nhk/newsweb/na/nd-20261207de87986",
+        "https://news.web.nhk/newsweb/na/nd-20261207de87962",
         "https://news.web.nhk/newsweb/na/nd-20261207de87965",
         "https://news.web.nhk/newsweb/na/nd-20261207de87958",
         "https://news.web.nhk/newsweb/na/nd-20261207de87960",
@@ -510,10 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86380",
         "https://news.web.nhk/newsweb/na/nd-20261204de86457",
         "https://news.web.nhk/newsweb/na/nd-20261204de86492",
-        "https://news.web.nhk/newsweb/na/nd-20261202de84952",
-        "https://news.web.nhk/newsweb/na/nd-20261111de73963",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86386",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86336"
+        "https://news.web.nhk/newsweb/na/nd-20261202de84952"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-anker-power-bank-25000mah-review/",
