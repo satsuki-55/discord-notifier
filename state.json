@@ -314,6 +314,8 @@
         "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87865",
+        "https://news.web.nhk/newsweb/na/nd-20261207de87886",
         "https://news.web.nhk/newsweb/na/nd-20261207de87794",
         "https://news.web.nhk/newsweb/na/nd-20261207de87774",
         "https://news.web.nhk/newsweb/na/nd-20261207de87898",
@@ -511,11 +513,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86074",
         "https://news.web.nhk/newsweb/na/nd-20261111de73965",
         "https://news.web.nhk/newsweb/na/nd-20261204de86262",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86256",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86251",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86229"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86256"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-like-a-dragon-series-summary/",
         "https://www.gizmodo.jp/article/2612-iwo-to-submarine-volcano-growth/",
         "https://www.gizmodo.jp/article/2612-iphone-duo-vs-galaxy-z-fold8/",
         "https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/",
@@ -714,8 +715,7 @@
         "https://www.gizmodo.jp/article/regent-seaglider-crewed-flight/",
         "https://www.gizmodo.jp/article/winamp-revival-streaming/",
         "https://www.gizmodo.jp/article/2612-warren-buffett-obituary/",
-        "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review_editor/",
-        "https://www.gizmodo.jp/article/2612-hobonichi-pocke-magsafe-battery/"
+        "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review_editor/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
