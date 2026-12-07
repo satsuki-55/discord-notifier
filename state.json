@@ -111,6 +111,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo#0",
         "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do#1",
         "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do#0",
         "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo#0",
@@ -309,8 +310,7 @@
         "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o#1",
         "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo#1",
         "https://www.bbc.co.uk/news/articles/cry49qevk0xqo#1",
-        "https://www.bbc.co.uk/news/videos/c6879rnnrjy1o#1",
-        "https://www.bbc.co.uk/news/articles/crq5vywwg971o#0"
+        "https://www.bbc.co.uk/news/videos/c6879rnnrjy1o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261207de87554",
@@ -515,6 +515,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86195"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/black-friday-recommended-items/",
+        "https://www.gizmodo.jp/article/2612-editors-black-friday-health-and-audio-review/",
         "https://www.gizmodo.jp/article/2612-torras-flexline-packgo-powerbank/",
         "https://www.gizmodo.jp/article/2612-uniqlo-shoes-newbalance-insole-review/",
         "https://www.gizmodo.jp/article/2612-yamazaki-draining-rack/",
@@ -712,9 +714,7 @@
         "https://www.gizmodo.jp/article/2612-apple-pencil-pro-amazon-discount/",
         "https://www.gizmodo.jp/article/2612-kindle-paperwhite-kids-sale/",
         "https://www.gizmodo.jp/article/2612-rinrei-ultra-hard-cleaner-bath-review/",
-        "https://www.gizmodo.jp/article/2612-galaxy-s27-colors-and-specs-leak/",
-        "https://www.gizmodo.jp/article/2612-atlantic-coral-island-discovery/",
-        "https://www.gizmodo.jp/article/2611-switch2-ps5-xbox-diy-console/"
+        "https://www.gizmodo.jp/article/2612-galaxy-s27-colors-and-specs-leak/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
