@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de88033",
         "https://news.web.nhk/newsweb/na/nd-20261208de88075",
         "https://news.web.nhk/newsweb/na/nd-20261208de88069",
         "https://news.web.nhk/newsweb/na/nd-20261207de88041",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86564",
         "https://news.web.nhk/newsweb/na/nd-20261204de86551",
         "https://news.web.nhk/newsweb/na/nd-20261204de86257",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86547",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86556"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86547"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-china-desert-solar-panels-greening/",
