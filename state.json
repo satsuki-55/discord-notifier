@@ -112,6 +112,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo#1",
         "https://www.bbc.co.uk/news/articles/c8e39dwndrelo#0",
         "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#1",
         "https://www.bbc.co.uk/news/articles/cqgm340l8x41o#0",
@@ -310,8 +311,7 @@
         "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o#1",
         "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o#0",
         "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o#1",
-        "https://www.bbc.co.uk/news/articles/ck987p066nllo#0",
-        "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo#0"
+        "https://www.bbc.co.uk/news/articles/ck987p066nllo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261207de88006",
@@ -516,6 +516,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86457"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/ai-deceased-funeral-briquolage/",
+        "https://www.gizmodo.jp/article/buddhism-and-ai-deceased/",
         "https://www.gizmodo.jp/article/2612-anker-power-bank-25000mah-review/",
         "https://www.gizmodo.jp/article/galaxy-s27-price-leak/",
         "https://www.gizmodo.jp/article/2612-anker-soundcore-work-review/",
@@ -713,9 +715,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-insta360goultra/",
         "https://www.gizmodo.jp/article/2612-oldest-mars-meteorite-found-sahara/",
         "https://www.gizmodo.jp/article/2612-tp-link-wifi-router-ai-setup/",
-        "https://www.gizmodo.jp/article/2612-instagram-head-iphone-duo-design-challenge/",
-        "https://www.gizmodo.jp/article/gyakusou_nike_running_collection/",
-        "https://www.gizmodo.jp/article/editors_favorite_games/"
+        "https://www.gizmodo.jp/article/2612-instagram-head-iphone-duo-design-challenge/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
