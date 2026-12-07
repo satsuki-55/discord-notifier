@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/c94gnlype6g8o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87965",
         "https://news.web.nhk/newsweb/na/nd-20261207de87958",
         "https://news.web.nhk/newsweb/na/nd-20261207de87960",
         "https://news.web.nhk/newsweb/na/nd-20261207de87680",
@@ -512,10 +513,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de84952",
         "https://news.web.nhk/newsweb/na/nd-20261111de73963",
         "https://news.web.nhk/newsweb/na/nd-20261204de86386",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86336",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86406"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86336"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-anker-power-bank-25000mah-review/",
         "https://www.gizmodo.jp/article/galaxy-s27-price-leak/",
         "https://www.gizmodo.jp/article/2612-anker-soundcore-work-review/",
         "https://www.gizmodo.jp/article/2612-iphone-17-pro-max-amazon-black-friday/",
@@ -714,8 +715,7 @@
         "https://www.gizmodo.jp/article/2612-tp-link-wifi-router-ai-setup/",
         "https://www.gizmodo.jp/article/2612-instagram-head-iphone-duo-design-challenge/",
         "https://www.gizmodo.jp/article/gyakusou_nike_running_collection/",
-        "https://www.gizmodo.jp/article/editors_favorite_games/",
-        "https://www.gizmodo.jp/article/2612-audio-technica-ath-ckd7nc-review/"
+        "https://www.gizmodo.jp/article/editors_favorite_games/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
