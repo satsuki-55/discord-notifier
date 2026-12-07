@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87496",
         "https://news.web.nhk/newsweb/na/nd-20261207de87469",
         "https://news.web.nhk/newsweb/na/nd-20261207de87466",
         "https://news.web.nhk/newsweb/na/nd-20261207de87467",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86079",
         "https://news.web.nhk/newsweb/na/nd-20261204de86117",
         "https://news.web.nhk/newsweb/na/nd-20261204de86086",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86081",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86078"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86081"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/satellite-remote-surgery-saroa/",
