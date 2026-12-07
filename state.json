@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87582",
         "https://news.web.nhk/newsweb/na/nd-20261207de87505",
         "https://news.web.nhk/newsweb/na/nd-20261207de87496",
         "https://news.web.nhk/newsweb/na/nd-20261207de87469",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261201de84705",
         "https://news.web.nhk/newsweb/na/nd-20261204de86181",
         "https://news.web.nhk/newsweb/na/nd-20261204de86079",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86117",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86086"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86117"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-vixion2-autofocus-glasses/",
         "https://www.gizmodo.jp/article/tapo-c665g-kit-security-camera-sale/",
         "https://www.gizmodo.jp/article/satellite-remote-surgery-saroa/",
         "https://www.gizmodo.jp/article/lego-playstation-brickstation/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-favorite-drinks/",
         "https://www.gizmodo.jp/article/2612-corsair-xeneon-edge/",
         "https://www.gizmodo.jp/article/2612-swafan-ultra-120-game-fan/",
-        "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/",
-        "https://www.gizmodo.jp/article/spacex-starlink-iran-attack/"
+        "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
