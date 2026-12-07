@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88089",
         "https://news.web.nhk/newsweb/na/nd-20261130de83672",
         "https://news.web.nhk/newsweb/na/nd-20261208de88088",
         "https://news.web.nhk/newsweb/na/nd-20261207de88062",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86533",
         "https://news.web.nhk/newsweb/na/nd-20261202de85164",
         "https://news.web.nhk/newsweb/na/nd-20261204de86614",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85168",
-        "https://news.web.nhk/newsweb/na/nd-20261202de85174"
+        "https://news.web.nhk/newsweb/na/nd-20261202de85168"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months/",
