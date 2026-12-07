@@ -111,6 +111,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm7025epy6n3o#0",
+        "https://www.bbc.co.uk/news/articles/c6174zezjlvzo#1",
+        "https://www.bbc.co.uk/news/articles/cm7025epy6n3o#1",
         "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#1",
         "https://www.bbc.co.uk/news/articles/cq39g790rmngo#0",
         "https://www.bbc.co.uk/news/articles/cq39g790rmngo#1",
@@ -307,10 +310,7 @@
         "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo#1",
         "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo#0",
         "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o#0",
-        "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo#0",
-        "https://www.bbc.co.uk/news/articles/cvze7jkgr5l2o#1",
-        "https://www.bbc.co.uk/news/articles/cvze7jj07lexo#1",
-        "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo#1"
+        "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261207de87530",
@@ -515,6 +515,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86079"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-mitsubishi-tokufastbot-guinness-record/",
         "https://www.gizmodo.jp/article/2612-nsa-requests-ai-firms-halt-crypto-research/",
         "https://www.gizmodo.jp/article/2612-vixion2-autofocus-glasses/",
         "https://www.gizmodo.jp/article/tapo-c665g-kit-security-camera-sale/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-yamazaki-hokori/",
         "https://www.gizmodo.jp/article/2612-bondi-blue-spigen-case/",
         "https://www.gizmodo.jp/article/2612-favorite-drinks/",
-        "https://www.gizmodo.jp/article/2612-corsair-xeneon-edge/",
-        "https://www.gizmodo.jp/article/2612-swafan-ultra-120-game-fan/"
+        "https://www.gizmodo.jp/article/2612-corsair-xeneon-edge/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
