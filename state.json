@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87949",
         "https://news.web.nhk/newsweb/na/nd-20261207de87947",
         "https://news.web.nhk/newsweb/na/nd-20261207de87941",
         "https://news.web.nhk/newsweb/na/nd-20261204de86256",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86424",
         "https://news.web.nhk/newsweb/na/nd-20261204de86419",
         "https://news.web.nhk/newsweb/na/nd-20261204de86388",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86374",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86338"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86374"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-sheets-fix-rubber-band-review/",
