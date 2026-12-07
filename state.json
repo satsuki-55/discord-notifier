@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87554",
         "https://news.web.nhk/newsweb/na/nd-20261111de73968",
         "https://news.web.nhk/newsweb/na/nd-20261203de85590",
         "https://news.web.nhk/newsweb/na/nd-20261207de87664",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86073",
         "https://news.web.nhk/newsweb/na/nd-20261204de86232",
         "https://news.web.nhk/newsweb/na/nd-20261204de86225",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86195",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86223"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86195"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-yamazaki-draining-rack/",
         "https://www.gizmodo.jp/article/2612-amazon-blackfriday-m5-macbook-air-13-inch/",
         "https://www.gizmodo.jp/article/2612-meta-scam-ads-eu-investigation/",
         "https://www.gizmodo.jp/article/2612-kokuyo-pen-case-gadget-pouch/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-atlantic-coral-island-discovery/",
         "https://www.gizmodo.jp/article/2611-switch2-ps5-xbox-diy-console/",
         "https://www.gizmodo.jp/article/2612-tokyo-tower-ai-datacenter/",
-        "https://www.gizmodo.jp/article/2612-ugreen-solar-item-tracker-sale/",
-        "https://www.gizmodo.jp/article/2612-mynaportal-app-vulnerability/"
+        "https://www.gizmodo.jp/article/2612-ugreen-solar-item-tracker-sale/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
