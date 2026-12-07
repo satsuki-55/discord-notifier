@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cm702lg869j1o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87650",
         "https://news.web.nhk/newsweb/na/nd-20261207de87642",
         "https://news.web.nhk/newsweb/na/nd-20261207de87632",
         "https://news.web.nhk/newsweb/na/nd-20261207de87546",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86223",
         "https://news.web.nhk/newsweb/na/nd-20261204de86216",
         "https://news.web.nhk/newsweb/na/nd-20261204de86201",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86190",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86184"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86190"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/ecoflow-delta-3800-gen4-size/",
         "https://www.gizmodo.jp/article/2612-anker-nano-charger-neo-65w-review/",
         "https://www.gizmodo.jp/article/2612-hhkb-professional-elite-aluminum-release/",
         "https://www.gizmodo.jp/article/2612-samurai-cloth-amazon-sale/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-claude-apple-watch-app/",
         "https://www.gizmodo.jp/article/2612-airtag-2nd-gen-sale/",
         "https://www.gizmodo.jp/article/2612-claude-next-model-delay-safety/",
-        "https://www.gizmodo.jp/article/2612-ai-life-evolution-generation/",
-        "https://www.gizmodo.jp/article/303820-amazon-anker-power-bank-2612/"
+        "https://www.gizmodo.jp/article/2612-ai-life-evolution-generation/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
