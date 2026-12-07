@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87795",
         "https://news.web.nhk/newsweb/na/nd-20261207de87784",
         "https://news.web.nhk/newsweb/na/nd-20261207de87599",
         "https://news.web.nhk/newsweb/na/nd-20261207de87554",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86243",
         "https://news.web.nhk/newsweb/na/nd-20261204de86253",
         "https://news.web.nhk/newsweb/na/nd-20261204de86240",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86073",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86232"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86073"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-anker-eufycam-c35/",
