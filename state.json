@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87838",
         "https://news.web.nhk/newsweb/na/nd-20261207de87698",
         "https://news.web.nhk/newsweb/na/nd-20261207de87795",
         "https://news.web.nhk/newsweb/na/nd-20261207de87784",
@@ -511,8 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86169",
         "https://news.web.nhk/newsweb/na/nd-20261204de86130",
         "https://news.web.nhk/newsweb/na/nd-20261204de86243",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86253",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86240"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86253"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/",
