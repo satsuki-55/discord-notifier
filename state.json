@@ -313,6 +313,7 @@
         "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87772",
         "https://news.web.nhk/newsweb/na/nd-20261207de87838",
         "https://news.web.nhk/newsweb/na/nd-20261207de87698",
         "https://news.web.nhk/newsweb/na/nd-20261207de87795",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86237",
         "https://news.web.nhk/newsweb/na/nd-20261204de86169",
         "https://news.web.nhk/newsweb/na/nd-20261204de86130",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86243",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86253"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86243"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-iphone-duo-vs-galaxy-z-fold8/",
         "https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/",
         "https://www.gizmodo.jp/article/2612-anker-nano-charger-20w-sale/",
         "https://www.gizmodo.jp/article/2612-galaxy-z-fold8-ultra-bf/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-warren-buffett-obituary/",
         "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review_editor/",
         "https://www.gizmodo.jp/article/2612-hobonichi-pocke-magsafe-battery/",
-        "https://www.gizmodo.jp/article/2612-bose-sale-amazon-black-friday/",
-        "https://www.gizmodo.jp/article/us_datacenter_grid_costs_bill/"
+        "https://www.gizmodo.jp/article/2612-bose-sale-amazon-black-friday/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
