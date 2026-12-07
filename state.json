@@ -112,6 +112,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwm2m90e470zo#1",
         "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o#0",
         "https://www.bbc.co.uk/news/articles/c8e39dwndrelo#1",
         "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo#1",
@@ -310,10 +311,10 @@
         "https://www.bbc.co.uk/news/articles/cw987pe0mj3go#0",
         "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo#1",
         "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o#0",
-        "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o#1",
-        "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o#0"
+        "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de88012",
         "https://news.web.nhk/newsweb/na/nd-20261207de88009",
         "https://news.web.nhk/newsweb/na/nd-20261207de87999",
         "https://news.web.nhk/newsweb/na/nd-20261207de88006",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86465",
         "https://news.web.nhk/newsweb/na/nd-20261204de86447",
         "https://news.web.nhk/newsweb/na/nd-20261204de86536",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86373",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86467"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86373"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ai-deceased-funeral-briquolage/",
