@@ -313,6 +313,8 @@
         "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87546",
+        "https://news.web.nhk/newsweb/na/nd-20261207de87509",
         "https://news.web.nhk/newsweb/na/nd-20261207de87557",
         "https://news.web.nhk/newsweb/na/nd-20261207de87530",
         "https://news.web.nhk/newsweb/na/nd-20261207de87582",
@@ -510,11 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86190",
         "https://news.web.nhk/newsweb/na/nd-20261204de86184",
         "https://news.web.nhk/newsweb/na/nd-20261204de86100",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86165",
-        "https://news.web.nhk/newsweb/na/nd-20261201de84705",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86181"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86165"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-retroline-bluetooth-rotary-phone-adapter/",
         "https://www.gizmodo.jp/article/2612-mitsubishi-tokufastbot-guinness-record/",
         "https://www.gizmodo.jp/article/2612-nsa-requests-ai-firms-halt-crypto-research/",
         "https://www.gizmodo.jp/article/2612-vixion2-autofocus-glasses/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/jumping-jacks-gadget-73/",
         "https://www.gizmodo.jp/article/2612-amazon-yamazaki-hokori/",
         "https://www.gizmodo.jp/article/2612-bondi-blue-spigen-case/",
-        "https://www.gizmodo.jp/article/2612-favorite-drinks/",
-        "https://www.gizmodo.jp/article/2612-corsair-xeneon-edge/"
+        "https://www.gizmodo.jp/article/2612-favorite-drinks/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
