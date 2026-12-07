@@ -313,6 +313,8 @@
         "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de73968",
+        "https://news.web.nhk/newsweb/na/nd-20261203de85590",
         "https://news.web.nhk/newsweb/na/nd-20261207de87664",
         "https://news.web.nhk/newsweb/na/nd-20261207de87650",
         "https://news.web.nhk/newsweb/na/nd-20261207de87642",
@@ -510,9 +512,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86232",
         "https://news.web.nhk/newsweb/na/nd-20261204de86225",
         "https://news.web.nhk/newsweb/na/nd-20261204de86195",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86223",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86216",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86201"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86223"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-blackfriday-m5-macbook-air-13-inch/",
