@@ -112,6 +112,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo#1",
         "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo#1",
         "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o#1",
         "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo#0",
@@ -310,10 +311,10 @@
         "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o#0",
         "https://www.bbc.co.uk/news/articles/cje39g12rprwo#0",
         "https://www.bbc.co.uk/news/articles/cje39g12rprwo#1",
-        "https://www.bbc.co.uk/news/articles/cm894q94xy08o#1",
-        "https://www.bbc.co.uk/news/articles/cw987pe0mj3go#0"
+        "https://www.bbc.co.uk/news/articles/cm894q94xy08o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87992",
         "https://news.web.nhk/newsweb/na/nd-20261207de87991",
         "https://news.web.nhk/newsweb/na/nd-20261207de88021",
         "https://news.web.nhk/newsweb/na/nd-20261207de88018",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86486",
         "https://news.web.nhk/newsweb/na/nd-20261204de86545",
         "https://news.web.nhk/newsweb/na/nd-20261204de86518",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86539",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86509"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86539"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ai-toy-safety-concerns/",
