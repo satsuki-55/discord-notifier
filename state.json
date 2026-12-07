@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87794",
         "https://news.web.nhk/newsweb/na/nd-20261207de87774",
         "https://news.web.nhk/newsweb/na/nd-20261207de87898",
         "https://news.web.nhk/newsweb/na/nd-20261207de87862",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86262",
         "https://news.web.nhk/newsweb/na/nd-20261204de86256",
         "https://news.web.nhk/newsweb/na/nd-20261204de86251",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86229",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86237"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86229"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iwo-to-submarine-volcano-growth/",
