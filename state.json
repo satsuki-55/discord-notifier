@@ -111,6 +111,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#0",
+        "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#1",
         "https://www.bbc.co.uk/news/articles/cje39dnq1lplo#0",
         "https://www.bbc.co.uk/news/videos/cmx2rveez66ko#1",
         "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#0",
@@ -308,9 +310,7 @@
         "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo#1",
         "https://www.bbc.co.uk/news/articles/cq98xjre6jeno#0",
         "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#1",
-        "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#0",
-        "https://www.bbc.co.uk/news/articles/cm868vjl9502o#1",
-        "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo#1"
+        "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261207de87469",
@@ -515,6 +515,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86078"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/satellite-remote-surgery-saroa/",
         "https://www.gizmodo.jp/article/lego-playstation-brickstation/",
         "https://www.gizmodo.jp/article/2610-ugreen-5-port-usb-charger-review-gyo/",
         "https://www.gizmodo.jp/article/lit-toy-camera-retro/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-swafan-ultra-120-game-fan/",
         "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/",
         "https://www.gizmodo.jp/article/spacex-starlink-iran-attack/",
-        "https://www.gizmodo.jp/article/2612-montbell-inner-down-review/",
-        "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/"
+        "https://www.gizmodo.jp/article/2612-montbell-inner-down-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
