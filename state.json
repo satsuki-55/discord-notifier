@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de88006",
         "https://news.web.nhk/newsweb/na/nd-20261207de87998",
         "https://news.web.nhk/newsweb/na/nd-20261207de87995",
         "https://news.web.nhk/newsweb/na/nd-20261207de87986",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86373",
         "https://news.web.nhk/newsweb/na/nd-20261204de86467",
         "https://news.web.nhk/newsweb/na/nd-20261204de86380",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86457",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86492"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86457"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-anker-power-bank-25000mah-review/",
