@@ -111,6 +111,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno#0",
+        "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo#0",
+        "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno#1",
         "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o#0",
         "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o#1",
         "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o#0",
@@ -307,12 +310,10 @@
         "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o#0",
         "https://www.bbc.co.uk/news/articles/cqd01yg10xz0o#1",
         "https://www.bbc.co.uk/news/videos/cm2d975e95wgo#0",
-        "https://www.bbc.co.uk/news/articles/cm98xj189ly3o#1",
-        "https://www.bbc.co.uk/news/videos/cm752x3l25eno#1",
-        "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro#1",
-        "https://www.bbc.co.uk/news/articles/cm5y1526nr29o#1"
+        "https://www.bbc.co.uk/news/articles/cm98xj189ly3o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87469",
         "https://news.web.nhk/newsweb/na/nd-20261207de87466",
         "https://news.web.nhk/newsweb/na/nd-20261207de87467",
         "https://news.web.nhk/newsweb/na/nd-20261207de87463",
@@ -511,10 +512,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86117",
         "https://news.web.nhk/newsweb/na/nd-20261204de86086",
         "https://news.web.nhk/newsweb/na/nd-20261204de86081",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86078",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86026"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86078"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/lego-playstation-brickstation/",
         "https://www.gizmodo.jp/article/2610-ugreen-5-port-usb-charger-review-gyo/",
         "https://www.gizmodo.jp/article/lit-toy-camera-retro/",
         "https://www.gizmodo.jp/article/ecomusa-banana-peel-weed-sheet/",
@@ -713,8 +714,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/",
         "https://www.gizmodo.jp/article/spacex-starlink-iran-attack/",
         "https://www.gizmodo.jp/article/2612-montbell-inner-down-review/",
-        "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/",
-        "https://www.gizmodo.jp/article/switchbot-hub-4/"
+        "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
