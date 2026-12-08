@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/cmg46g5657e6o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88274",
         "https://news.web.nhk/newsweb/na/nd-20261208de88267",
         "https://news.web.nhk/newsweb/na/nd-20261208de88131",
         "https://news.web.nhk/newsweb/na/nd-20261208de88235",
@@ -512,10 +513,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86658",
         "https://news.web.nhk/newsweb/na/nd-20261205de86667",
         "https://news.web.nhk/newsweb/na/nd-20261205de86672",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86663",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86659"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86663"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-gta-6-release-crime-rate-drop/",
         "https://www.gizmodo.jp/article/2612-shimizu-construction-quadruped-robot-robo-buddy-crew/",
         "https://www.gizmodo.jp/article/2612-pause-screen-timer/",
         "https://www.gizmodo.jp/article/2612-line-ai-onegai-feature/",
@@ -714,8 +715,7 @@
         "https://www.gizmodo.jp/article/2611-windows-to-linux-migration/",
         "https://www.gizmodo.jp/article/2612-sourcenext-smartwatch-dgp-bsw02/",
         "https://www.gizmodo.jp/article/2612-loe-keyboard-desk-organizer/",
-        "https://www.gizmodo.jp/article/2612-higuma-forecast-ntt-drone/",
-        "https://www.gizmodo.jp/article/2612-zsa-wireless-voyager/"
+        "https://www.gizmodo.jp/article/2612-higuma-forecast-ntt-drone/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
