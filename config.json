@@ -4,31 +4,31 @@
       "type": "youtube",
       "name": "QuizKnock",
       "channel_id": "UCQ_MqAw18jFTlBB-f8BP7dw",
-      "webhook": "quizknock"
+      "webhook": "youtube"
     },
     {
       "type": "youtube",
       "name": "GameKnack",
       "channel_id": "UCqfyBJL2SvZ_QqqrpCjcwSA",
-      "webhook": "quizknock"
+      "webhook": "youtube"
     },
     {
       "type": "youtube",
       "name": "QuizKnockと学ぼう",
       "channel_id": "UCuG5vlhQYE5VE-pTTxINi3g",
-      "webhook": "quizknock"
+      "webhook": "youtube"
     },
     {
       "type": "youtube",
       "name": "マグロヘッド",
       "channel_id": "UCjJmYy279ehSYSwR1A3fXtA",
-      "webhook": "magurohead"
+      "webhook": "youtube"
     },
     {
       "type": "youtube",
       "name": "NON STYLEチャンネル",
       "channel_id": "UCJcyQ-N0sbvwjYpDNXP9tsw",
-      "webhook": "nonstyle"
+      "webhook": "youtube"
     },
     {
       "type": "youtube",

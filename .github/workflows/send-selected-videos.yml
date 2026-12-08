@@ -27,4 +27,4 @@ jobs:
         run: python3 send_selected_videos.py
         env:
           SELECTED_VIDEO_IDS: ${{ inputs.video_ids }}
-          DISCORD_WEBHOOK_NONSTYLE: ${{ secrets.DISCORD_WEBHOOK_NONSTYLE }}
+          DISCORD_WEBHOOK_YOUTUBE: ${{ secrets.DISCORD_WEBHOOK_YOUTUBE }}

@@ -6,7 +6,7 @@ import time
 import urllib.parse
 import urllib.request
 
-from notify import get_webhook_url, send_discord
+from notify import fetch_youtube_avatar, get_webhook_url, send_discord
 
 
 def main():
@@ -17,9 +17,9 @@ def main():
         raise ValueError("Invalid YouTube video ID")
     if len(set(ids)) != len(ids):
         raise ValueError("Duplicate video IDs")
-    webhook = get_webhook_url("nonstyle")
+    webhook = get_webhook_url("youtube")
     if not webhook:
-        raise RuntimeError("DISCORD_WEBHOOK_NONSTYLE is missing")
+        raise RuntimeError("DISCORD_WEBHOOK_YOUTUBE is missing")
 
     # Validate the entire selection before sending any message.
     videos = []
@@ -41,10 +41,12 @@ def main():
         ) and re.search(r"NON\s*STYLE", data.get("title", ""), re.IGNORECASE)
         if not (nonstyle_channel or yoshimoto_nonstyle_video):
             raise ValueError(f"Video {vid} is not an official NON STYLE video")
-        videos.append((vid, data["title"]))
+        channel_id = "UCJcyQ-N0sbvwjYpDNXP9tsw" if nonstyle_channel else "UCfhfIBo7PhDzpK_Yuyk2OXg"
+        avatar = fetch_youtube_avatar(channel_id)
+        videos.append((vid, data["title"], data["author_name"], avatar))
 
-    for vid, title in videos:
-        send_discord(webhook, f"{title}\nhttps://youtu.be/{vid}")
+    for vid, title, name, avatar in videos:
+        send_discord(webhook, f"{title}\nhttps://youtu.be/{vid}", username=name, avatar_url=avatar)
         print(f"Sent selected video: {vid} {title}", flush=True)
         time.sleep(1)
 

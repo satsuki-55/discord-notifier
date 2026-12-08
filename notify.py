@@ -1,6 +1,7 @@
 import json
 import os
 import html
+from html.parser import HTMLParser
 import re
 import urllib.request
 import urllib.error
@@ -140,6 +141,31 @@ def fetch_youtube_latest_from_page(channel_id):
     raise RuntimeError("YouTube video list contains no readable videos")
 
 
+class ChannelImageParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.avatar_url = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "meta" and attrs.get("property") == "og:image":
+            self.avatar_url = attrs.get("content")
+
+
+def fetch_youtube_avatar(channel_id):
+    request = urllib.request.Request(
+        f"https://www.youtube.com/channel/{channel_id}", headers=REQUEST_HEADERS
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        page = response.read().decode("utf-8")
+    parser = ChannelImageParser()
+    parser.feed(page)
+    avatar_url = parser.avatar_url
+    if not avatar_url or urllib.parse.urlparse(avatar_url).scheme != "https":
+        raise ValueError("YouTube channel icon not found")
+    return avatar_url
+
+
 def strip_html(text):
     if not text:
         return ""
@@ -233,8 +259,13 @@ def fetch_rss_entries(feed_url, limit=10):
     return articles
 
 
-def send_discord(webhook_url, content):
-    data = json.dumps({"content": content}).encode("utf-8")
+def send_discord(webhook_url, content, *, username=None, avatar_url=None):
+    payload = {"content": content}
+    if username:
+        payload["username"] = username[:80]
+    if avatar_url:
+        payload["avatar_url"] = avatar_url
+    data = json.dumps(payload).encode("utf-8")
 
     request = urllib.request.Request(
         webhook_url,
@@ -298,7 +329,9 @@ def handle_youtube_source(source, state):
         f"{latest['link']}"
     )
 
-    send_discord(webhook_url, content)
+    # Fetch only for new videos. On failure leave the history unchanged for retry.
+    avatar_url = fetch_youtube_avatar(channel_id)
+    send_discord(webhook_url, content, username=name, avatar_url=avatar_url)
 
     sent_ids.insert(0, latest["id"])
     state[state_key] = sent_ids[:200]

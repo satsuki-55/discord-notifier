@@ -45,21 +45,16 @@ DISCORD_WEBHOOK_YOUTUBE=...
 DISCORD_WEBHOOK_BBC=...
 DISCORD_WEBHOOK_NHK=...
 DISCORD_WEBHOOK_GIZMODO=...
-DISCORD_WEBHOOK_QUIZKNOCK=...
-DISCORD_WEBHOOK_MAGUROHEAD=...
-DISCORD_WEBHOOK_NONSTYLE=...
 ```
 
 `config.json` で `"webhook": "bbc"` と書いた場合、スクリプトは `DISCORD_WEBHOOK_BBC` を探します。
 
-QuizKnock、GameKnack、QuizKnockと学ぼうの動画は、すべて既存の `DISCORD_WEBHOOK_QUIZKNOCK` の送信先に通知します。
-
-NON STYLEチャンネルの通知先は `DISCORD_WEBHOOK_NONSTYLE` で指定します。GitHub Actionsで実行する場合は、同名のRepository secretにもDiscord webhook URLを設定してください。
-
 ## 共通YouTube通知先
 
-草の人・ゆっくり短足猫・転転飯店・ぼくわたチャンネルは、共通の `youtube` 通知先へ送信します。
-既存5チャンネルの通知先設定はそのままです。すべて同じDiscordチャンネルに集約する場合は、既存Webhookの投稿先もそのチャンネルに変更してください。
+全9チャンネル（QuizKnock、GameKnack、QuizKnockと学ぼう、マグロヘッド、NON STYLEチャンネル、草の人、ゆっくり短足猫、転転飯店、ぼくわたチャンネル）を `DISCORD_WEBHOOK_YOUTUBE` に送信します。旧チャンネル別のWebhook変数は不要です。
+
+投稿名は設定の各チャンネル名、アイコンは各公式チャンネルページの `og:image` から取得し、Discordの `username` / `avatar_url` に指定します。QuizKnock系も3チャンネルそれぞれの名前・アイコンで表示します。新着がある時だけアイコンを取得し、取得に失敗した場合は通知済みにせず次回再試行します。既存の動画ID履歴を維持するため、通知先変更だけで再送されることはありません。
+手動のNON STYLE選択動画送信も共通Webhookを使い、実際の投稿元（NON STYLEまたは吉本興業）の名前・アイコンで送ります。
 
 1. Discordの「youtube」テキストチャンネル用Webhookを作成します。
 2. GitHubリポジトリの Settings → Secrets and variables → Actions に、`DISCORD_WEBHOOK_YOUTUBE` というRepository secretを作り、そのWebhook URLを設定します。
@@ -92,7 +87,7 @@ NON STYLEチャンネルの通知先は `DISCORD_WEBHOOK_NONSTYLE` で指定し�
   "type": "youtube",
   "name": "QuizKnock",
   "channel_id": "UCQ_MqAw18jFTlBB-f8BP7dw",
-  "webhook": "quizknock"
+  "webhook": "youtube"
 }
 ```
 
@@ -109,3 +104,5 @@ python notify.py
 - `.env` にはDiscord webhook URLが入るため、公開しないでください。
 - `state.json` を消すと、過去の記事や動画が再通知される可能性があります。
 - 通信エラーやRSS取得エラーが起きた場合は、対象ソース名とエラー内容を表示して次のソースへ進みます。
+
+表示名・アイコン指定の仕様: https://discord.com/developers/docs/resources/webhook#execute-webhook
