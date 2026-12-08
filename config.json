@@ -31,6 +31,30 @@
       "webhook": "nonstyle"
     },
     {
+      "type": "youtube",
+      "name": "草の人",
+      "channel_id": "UC9WMsQHOevJPa7tAIRAri7g",
+      "webhook": "youtube"
+    },
+    {
+      "type": "youtube",
+      "name": "ゆっくり短足猫",
+      "channel_id": "UCeDSyYlIqtR81YHVwGZ7tww",
+      "webhook": "youtube"
+    },
+    {
+      "type": "youtube",
+      "name": "転転飯店",
+      "channel_id": "UCoUExOZwk3jfwCx2RJO0qzw",
+      "webhook": "youtube"
+    },
+    {
+      "type": "youtube",
+      "name": "ぼくわたチャンネル",
+      "channel_id": "UCC05bq9aihDQQFcw7VpRylA",
+      "webhook": "youtube"
+    },
+    {
       "type": "rss",
       "name": "BBC Top Stories",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",

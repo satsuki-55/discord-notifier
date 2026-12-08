@@ -41,6 +41,7 @@ BBC、NHK、GizmodoなどのニュースRSSや、指定したYouTubeチャンネ
 例:
 
 ```env
+DISCORD_WEBHOOK_YOUTUBE=...
 DISCORD_WEBHOOK_BBC=...
 DISCORD_WEBHOOK_NHK=...
 DISCORD_WEBHOOK_GIZMODO=...
@@ -54,6 +55,26 @@ DISCORD_WEBHOOK_NONSTYLE=...
 QuizKnock、GameKnack、QuizKnockと学ぼうの動画は、すべて既存の `DISCORD_WEBHOOK_QUIZKNOCK` の送信先に通知します。
 
 NON STYLEチャンネルの通知先は `DISCORD_WEBHOOK_NONSTYLE` で指定します。GitHub Actionsで実行する場合は、同名のRepository secretにもDiscord webhook URLを設定してください。
+
+## 共通YouTube通知先
+
+草の人・ゆっくり短足猫・転転飯店・ぼくわたチャンネルは、共通の `youtube` 通知先へ送信します。
+既存5チャンネルの通知先設定はそのままです。すべて同じDiscordチャンネルに集約する場合は、既存Webhookの投稿先もそのチャンネルに変更してください。
+
+1. Discordの「youtube」テキストチャンネル用Webhookを作成します。
+2. GitHubリポジトリの Settings → Secrets and variables → Actions に、`DISCORD_WEBHOOK_YOUTUBE` というRepository secretを作り、そのWebhook URLを設定します。
+3. ローカル実行でも同名の環境変数を `.env` に設定します。
+
+新しく登録したチャンネルは、最初の実行で取得できた最新動画を1件通知します。過去動画の一括送信は行いません。
+現行の取得処理は各実行で最新1件を確認するため、実行の間に複数投稿された場合は途中の動画を取りこぼす可能性があります。RSSの代替取得ではShorts・ライブは対象外です。
+通知本体のGitHub Actionsは現在手動実行のみです。外部の定期実行元を使っている場合は、その実行環境にも同じ環境変数を設定してください。
+
+確認した公式チャンネル:
+
+- [草の人](https://www.youtube.com/channel/UC9WMsQHOevJPa7tAIRAri7g)
+- [ゆっくり短足猫](https://www.youtube.com/channel/UCeDSyYlIqtR81YHVwGZ7tww)（[@tansoku_neko](https://www.youtube.com/@tansoku_neko)）
+- [転転飯店](https://www.youtube.com/channel/UCoUExOZwk3jfwCx2RJO0qzw)
+- [ぼくわたチャンネル](https://www.youtube.com/channel/UCC05bq9aihDQQFcw7VpRylA)
 
 ## 設定例
 
