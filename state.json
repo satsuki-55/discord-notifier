@@ -112,6 +112,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck987mpr504do#0",
         "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo#1",
         "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo#1",
         "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#0",
@@ -310,10 +311,10 @@
         "https://www.bbc.co.uk/news/articles/ckr5g7840j06o#0",
         "https://www.bbc.co.uk/news/articles/cklyezl0e366o#0",
         "https://www.bbc.co.uk/news/articles/cx987p44lrdgo#2",
-        "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o#1",
-        "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#1"
+        "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88082",
         "https://news.web.nhk/newsweb/na/nd-20261208de88105",
         "https://news.web.nhk/newsweb/na/nd-20261208de88104",
         "https://news.web.nhk/newsweb/na/nd-20261207de88005",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86635",
         "https://news.web.nhk/newsweb/na/nd-20261204de86636",
         "https://news.web.nhk/newsweb/na/nd-20261204de86615",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86632",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86628"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86632"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-uber-eats-antimonopoly-investigation/",
