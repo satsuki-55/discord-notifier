@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88477",
         "https://news.web.nhk/newsweb/na/nd-20261208de88515",
         "https://news.web.nhk/newsweb/na/nd-20261208de88529",
         "https://news.web.nhk/newsweb/na/nd-20261208de88390",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86816",
         "https://news.web.nhk/newsweb/na/nd-20261205de86800",
         "https://news.web.nhk/newsweb/na/nd-20261205de86801",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86793",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86774"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86793"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/fosi-audio_dap-neo_hires_player/",
