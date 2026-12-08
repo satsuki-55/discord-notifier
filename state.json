@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/ckr5g7840j06o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88140",
         "https://news.web.nhk/newsweb/na/nd-20261208de88127",
         "https://news.web.nhk/newsweb/na/nd-20261208de88082",
         "https://news.web.nhk/newsweb/na/nd-20261208de88105",
@@ -512,10 +513,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86637",
         "https://news.web.nhk/newsweb/na/nd-20261204de86633",
         "https://news.web.nhk/newsweb/na/nd-20261204de86635",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86636",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86615"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86636"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/apple-mycelium-iphone-case/",
         "https://www.gizmodo.jp/article/lg-lcd-tv-outsourcing-china/",
         "https://www.gizmodo.jp/article/2612-uber-eats-antimonopoly-investigation/",
         "https://www.gizmodo.jp/article/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months/",
@@ -714,8 +715,7 @@
         "https://www.gizmodo.jp/article/33dc3dec-7b96-4e12-b1d5-0f3d75813873/",
         "https://www.gizmodo.jp/article/2612-ai-generated-animated-film-academy-awards/",
         "https://www.gizmodo.jp/article/smartwatch_with_tentacle/",
-        "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-standingdesk100erd055-ksv/",
-        "https://www.gizmodo.jp/article/2612-retro-song-bird-gameboy-speaker/"
+        "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-standingdesk100erd055-ksv/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
