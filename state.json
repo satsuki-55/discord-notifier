@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88330",
         "https://news.web.nhk/newsweb/na/nd-20261111de73969",
         "https://news.web.nhk/newsweb/na/nd-20261208de88340",
         "https://news.web.nhk/newsweb/na/nd-20261208de88332",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261205de86715",
         "https://news.web.nhk/newsweb/na/nd-20261205de86714",
-        "https://news.web.nhk/newsweb/na/nd-20261111de73966",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86704"
+        "https://news.web.nhk/newsweb/na/nd-20261111de73966"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/skki-trikke_3-board_scooter/",
@@ -792,5 +792,17 @@
         "f587U9g0rw4",
         "WGOf-8h4weE",
         "ZGl4ASCLHpM"
+    ],
+    "youtube:UC9WMsQHOevJPa7tAIRAri7g": [
+        "EHcCMs0-SvM"
+    ],
+    "youtube:UCeDSyYlIqtR81YHVwGZ7tww": [
+        "2GSQt2WX1Lc"
+    ],
+    "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "AHfRZr7My5I"
+    ],
+    "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "_1MEnb4L0GA"
     ]
 }
