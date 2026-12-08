@@ -315,6 +315,8 @@
         "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de86929",
+        "https://news.web.nhk/newsweb/na/nd-20261208de88635",
         "https://news.web.nhk/newsweb/na/nd-20261208de88670",
         "https://news.web.nhk/newsweb/na/nd-20261208de88680",
         "https://news.web.nhk/newsweb/na/nd-20261208de88677",
@@ -512,9 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de86918",
         "https://news.web.nhk/newsweb/na/nd-20261206de86942",
         "https://news.web.nhk/newsweb/na/nd-20261206de86934",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86885",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86898",
-        "https://news.web.nhk/newsweb/na/nd-20261206de86929"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86885"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ai-vs-enigma-code/",
