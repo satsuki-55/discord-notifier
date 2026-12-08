@@ -112,6 +112,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo#1",
         "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o#1",
         "https://www.bbc.co.uk/news/articles/ck987mpr504do#0",
         "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo#1",
@@ -310,10 +311,10 @@
         "https://www.bbc.co.uk/news/articles/cv8e0507432jo#0",
         "https://www.bbc.co.uk/news/articles/cv8e0507432jo#1",
         "https://www.bbc.co.uk/news/articles/ckr5g7840j06o#0",
-        "https://www.bbc.co.uk/news/articles/cklyezl0e366o#0",
-        "https://www.bbc.co.uk/news/articles/cx987p44lrdgo#2"
+        "https://www.bbc.co.uk/news/articles/cklyezl0e366o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88127",
         "https://news.web.nhk/newsweb/na/nd-20261208de88082",
         "https://news.web.nhk/newsweb/na/nd-20261208de88105",
         "https://news.web.nhk/newsweb/na/nd-20261208de88104",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261204de86633",
         "https://news.web.nhk/newsweb/na/nd-20261204de86635",
         "https://news.web.nhk/newsweb/na/nd-20261204de86636",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86615",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86632"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86615"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/lg-lcd-tv-outsourcing-china/",
