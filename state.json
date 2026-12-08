@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88414",
         "https://news.web.nhk/newsweb/na/nd-20261208de88415",
         "https://news.web.nhk/newsweb/na/nd-20261208de88330",
         "https://news.web.nhk/newsweb/na/nd-20261111de73969",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86734",
         "https://news.web.nhk/newsweb/na/nd-20261205de86721",
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86715",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86714"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86715"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/tryx_vestra-vision_oled_keyboard/",
