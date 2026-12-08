@@ -113,6 +113,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo#1",
+        "https://www.bbc.co.uk/news/articles/c3n0lpe572geo#1",
         "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo#0",
         "https://www.bbc.co.uk/news/articles/cmkgkpzrkxv5o#1",
         "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo#0",
@@ -310,11 +312,10 @@
         "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o#1",
         "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo#1",
         "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o#2",
-        "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko#0",
-        "https://www.bbc.co.uk/news/articles/cmlywz07290po#0",
-        "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo#2"
+        "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88675",
         "https://news.web.nhk/newsweb/na/nd-20261208de88673",
         "https://news.web.nhk/newsweb/na/nd-20261208de88645",
         "https://news.web.nhk/newsweb/na/nd-20261205de86881",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86900",
         "https://news.web.nhk/newsweb/na/nd-20261206de86923",
         "https://news.web.nhk/newsweb/na/nd-20261206de86910",
-        "https://news.web.nhk/newsweb/na/nd-20261206de86915",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86901"
+        "https://news.web.nhk/newsweb/na/nd-20261206de86915"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/china_foreign-car_share_decline/",
