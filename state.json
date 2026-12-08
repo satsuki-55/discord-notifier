@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cmlywz07290po#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88634",
         "https://news.web.nhk/newsweb/na/nd-20261208de88631",
         "https://news.web.nhk/newsweb/na/nd-20261208de88512",
         "https://news.web.nhk/newsweb/na/nd-20261208de88507",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86833",
         "https://news.web.nhk/newsweb/na/nd-20261205de86860",
         "https://news.web.nhk/newsweb/na/nd-20261205de86794",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86868",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86854"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86868"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/handmade-usb-memory-32-bytes/",
