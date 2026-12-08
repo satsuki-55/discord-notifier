@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88390",
         "https://news.web.nhk/newsweb/na/nd-20261208de88408",
         "https://news.web.nhk/newsweb/na/nd-20261208de88373",
         "https://news.web.nhk/newsweb/na/nd-20261208de88440",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86793",
         "https://news.web.nhk/newsweb/na/nd-20261205de86774",
         "https://news.web.nhk/newsweb/na/nd-20261205de86751",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86752",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86733"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86752"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nakabayashi-kando-wheel-mouse-side-wheel/",
