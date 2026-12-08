@@ -113,6 +113,10 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o#1",
+        "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o#1",
+        "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o#1",
+        "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o#1",
         "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o#0",
         "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo#0",
         "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo#1",
@@ -308,13 +312,10 @@
         "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o#1",
         "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#0",
         "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o#1",
-        "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#1",
-        "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo#0",
-        "https://www.bbc.co.uk/news/articles/c67423j09vwzo#1",
-        "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo#1",
-        "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo#1"
+        "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88415",
         "https://news.web.nhk/newsweb/na/nd-20261208de88330",
         "https://news.web.nhk/newsweb/na/nd-20261111de73969",
         "https://news.web.nhk/newsweb/na/nd-20261208de88340",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86721",
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261205de86715",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86714",
-        "https://news.web.nhk/newsweb/na/nd-20261111de73966"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86714"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/tryx_vestra-vision_oled_keyboard/",
         "https://www.gizmodo.jp/article/skki-trikke_3-board_scooter/",
         "https://www.gizmodo.jp/article/2612-oakley-miu-miu-collaboration-snow-goggles/",
         "https://www.gizmodo.jp/article/2612-gta-6-release-crime-rate-drop/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/ai_student_assessment_reform/",
         "https://www.gizmodo.jp/article/kodak-slidetag-review/",
         "https://www.gizmodo.jp/article/2612-kokuyo-tray-pencil-case/",
-        "https://www.gizmodo.jp/article/2611-windows-to-linux-migration/",
-        "https://www.gizmodo.jp/article/2612-sourcenext-smartwatch-dgp-bsw02/"
+        "https://www.gizmodo.jp/article/2611-windows-to-linux-migration/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
