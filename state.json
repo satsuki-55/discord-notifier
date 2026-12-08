@@ -315,6 +315,10 @@
         "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88680",
+        "https://news.web.nhk/newsweb/na/nd-20261208de88677",
+        "https://news.web.nhk/newsweb/na/nd-20261206de86915",
+        "https://news.web.nhk/newsweb/na/nd-20261208de88678",
         "https://news.web.nhk/newsweb/na/nd-20261208de88675",
         "https://news.web.nhk/newsweb/na/nd-20261208de88673",
         "https://news.web.nhk/newsweb/na/nd-20261208de88645",
@@ -510,11 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86885",
         "https://news.web.nhk/newsweb/na/nd-20261205de86898",
         "https://news.web.nhk/newsweb/na/nd-20261206de86929",
-        "https://news.web.nhk/newsweb/na/nd-20261206de86919",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86900",
-        "https://news.web.nhk/newsweb/na/nd-20261206de86923",
-        "https://news.web.nhk/newsweb/na/nd-20261206de86910",
-        "https://news.web.nhk/newsweb/na/nd-20261206de86915"
+        "https://news.web.nhk/newsweb/na/nd-20261206de86919"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/seabirds_monitoring_hidden_ships_by_sound/",
