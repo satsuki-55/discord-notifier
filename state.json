@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88529",
         "https://news.web.nhk/newsweb/na/nd-20261208de88390",
         "https://news.web.nhk/newsweb/na/nd-20261208de88408",
         "https://news.web.nhk/newsweb/na/nd-20261208de88373",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86801",
         "https://news.web.nhk/newsweb/na/nd-20261205de86793",
         "https://news.web.nhk/newsweb/na/nd-20261205de86774",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86751",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86752"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86751"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/fosi-audio_dap-neo_hires_player/",
         "https://www.gizmodo.jp/article/nakabayashi-kando-wheel-mouse-side-wheel/",
         "https://www.gizmodo.jp/article/cappadocia_5g_turkcell_huawei/",
         "https://www.gizmodo.jp/article/tryx_vestra-vision_oled_keyboard/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/2612-acer-swift-lite-14/",
         "https://www.gizmodo.jp/article/2612-amazon-blackfriday-ankersoundcore-sleepa30/",
         "https://www.gizmodo.jp/article/2612-openai-funding-struggle-ai-investment/",
-        "https://www.gizmodo.jp/article/ai_student_assessment_reform/",
-        "https://www.gizmodo.jp/article/kodak-slidetag-review/"
+        "https://www.gizmodo.jp/article/ai_student_assessment_reform/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
