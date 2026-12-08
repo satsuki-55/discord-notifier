@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/cmg46g5657e6o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88275",
         "https://news.web.nhk/newsweb/na/nd-20261205de86659",
         "https://news.web.nhk/newsweb/na/nd-20261208de88274",
         "https://news.web.nhk/newsweb/na/nd-20261208de88267",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86664",
         "https://news.web.nhk/newsweb/na/nd-20261205de86657",
         "https://news.web.nhk/newsweb/na/nd-20261205de86658",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86667",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86672"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86667"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-gta-6-release-crime-rate-drop/",
