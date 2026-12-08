@@ -113,6 +113,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo#0",
+        "https://www.bbc.co.uk/news/videos/cx24e80149deo#1",
+        "https://www.bbc.co.uk/news/articles/ckregpzn3572o#1",
         "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko#1",
         "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo#0",
         "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo#1",
@@ -309,12 +312,10 @@
         "https://www.bbc.co.uk/news/articles/cmy0e526n42jo#1",
         "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o#0",
         "https://www.bbc.co.uk/news/articles/c893rwdrx26xo#1",
-        "https://www.bbc.co.uk/news/articles/c804w1yykx2ko#0",
-        "https://www.bbc.co.uk/news/articles/cqgm340l8x41o#1",
-        "https://www.bbc.co.uk/news/articles/cwm25d75l8gro#2",
-        "https://www.bbc.co.uk/news/articles/c6x208vg39yvo#0"
+        "https://www.bbc.co.uk/news/articles/c804w1yykx2ko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88308",
         "https://news.web.nhk/newsweb/na/nd-20261208de88627",
         "https://news.web.nhk/newsweb/na/nd-20261208de88634",
         "https://news.web.nhk/newsweb/na/nd-20261208de88631",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86785",
         "https://news.web.nhk/newsweb/na/nd-20261205de86872",
         "https://news.web.nhk/newsweb/na/nd-20261205de86833",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86860",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86794"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86860"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/fangchengbao-ti9_retractable_steering_wheel/",
