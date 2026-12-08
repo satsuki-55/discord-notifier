@@ -314,6 +314,8 @@
         "https://www.bbc.co.uk/news/articles/c615ex72kw9ko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88184",
+        "https://news.web.nhk/newsweb/na/nd-20261208de88207",
         "https://news.web.nhk/newsweb/na/nd-20261208de88202",
         "https://news.web.nhk/newsweb/na/nd-20261208de88146",
         "https://news.web.nhk/newsweb/na/nd-20261208de88140",
@@ -511,9 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261202de85294",
         "https://news.web.nhk/newsweb/na/nd-20261202de85180",
         "https://news.web.nhk/newsweb/na/nd-20261205de86662",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86660",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86637",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86633"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86660"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-what-is-lifi/",
