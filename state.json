@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/c615ex72kw9ko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88193",
         "https://news.web.nhk/newsweb/na/nd-20261208de88184",
         "https://news.web.nhk/newsweb/na/nd-20261208de88207",
         "https://news.web.nhk/newsweb/na/nd-20261208de88202",
@@ -512,10 +513,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86665",
         "https://news.web.nhk/newsweb/na/nd-20261202de85294",
         "https://news.web.nhk/newsweb/na/nd-20261202de85180",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86662",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86660"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86662"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-line-ai-onegai-feature/",
         "https://www.gizmodo.jp/article/2612-what-is-lifi/",
         "https://www.gizmodo.jp/article/2612-google-fitbit-air-screenless-fitness-tracker-growth/",
         "https://www.gizmodo.jp/article/apple-mycelium-iphone-case/",
@@ -714,8 +715,7 @@
         "https://www.gizmodo.jp/article/2612-higuma-forecast-ntt-drone/",
         "https://www.gizmodo.jp/article/2612-zsa-wireless-voyager/",
         "https://www.gizmodo.jp/article/2612-chatgpt-dots-plus-user/",
-        "https://www.gizmodo.jp/article/33dc3dec-7b96-4e12-b1d5-0f3d75813873/",
-        "https://www.gizmodo.jp/article/2612-ai-generated-animated-film-academy-awards/"
+        "https://www.gizmodo.jp/article/33dc3dec-7b96-4e12-b1d5-0f3d75813873/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
