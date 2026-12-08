@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/c615ex72kw9ko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88131",
         "https://news.web.nhk/newsweb/na/nd-20261208de88235",
         "https://news.web.nhk/newsweb/na/nd-20261208de88141",
         "https://news.web.nhk/newsweb/na/nd-20261208de88232",
@@ -512,10 +513,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86672",
         "https://news.web.nhk/newsweb/na/nd-20261205de86663",
         "https://news.web.nhk/newsweb/na/nd-20261205de86659",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86661",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86639"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86661"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-shimizu-construction-quadruped-robot-robo-buddy-crew/",
         "https://www.gizmodo.jp/article/2612-pause-screen-timer/",
         "https://www.gizmodo.jp/article/2612-line-ai-onegai-feature/",
         "https://www.gizmodo.jp/article/2612-what-is-lifi/",
@@ -714,8 +715,7 @@
         "https://www.gizmodo.jp/article/2612-sourcenext-smartwatch-dgp-bsw02/",
         "https://www.gizmodo.jp/article/2612-loe-keyboard-desk-organizer/",
         "https://www.gizmodo.jp/article/2612-higuma-forecast-ntt-drone/",
-        "https://www.gizmodo.jp/article/2612-zsa-wireless-voyager/",
-        "https://www.gizmodo.jp/article/2612-chatgpt-dots-plus-user/"
+        "https://www.gizmodo.jp/article/2612-zsa-wireless-voyager/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
