@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/c3y0x9ely540o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88727",
         "https://news.web.nhk/newsweb/na/nd-20261209de88733",
         "https://news.web.nhk/newsweb/na/nd-20261208de88609",
         "https://news.web.nhk/newsweb/na/nd-20261209de88707",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87118",
         "https://news.web.nhk/newsweb/na/nd-20261206de87062",
         "https://news.web.nhk/newsweb/na/nd-20261206de87071",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87053",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87001"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87053"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/uk_ticket-resale_ban/",
         "https://www.gizmodo.jp/article/2612-ai-vs-enigma-code/",
         "https://www.gizmodo.jp/article/seabirds_monitoring_hidden_ships_by_sound/",
         "https://www.gizmodo.jp/article/china_foreign-car_share_decline/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/shokz_openrun-air-2_review/",
         "https://www.gizmodo.jp/article/2612-gemini-meteorshower-2023-december/",
         "https://www.gizmodo.jp/article/2612-spotify-wrapped-audio-twin/",
-        "https://www.gizmodo.jp/article/2612-gizmodo-editors-favorite-books/",
-        "https://www.gizmodo.jp/article/2612-editorial-recommended-manga-9/"
+        "https://www.gizmodo.jp/article/2612-gizmodo-editors-favorite-books/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
