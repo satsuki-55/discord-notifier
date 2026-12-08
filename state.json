@@ -315,6 +315,9 @@
         "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88373",
+        "https://news.web.nhk/newsweb/na/nd-20261208de88440",
+        "https://news.web.nhk/newsweb/na/nd-20261208de88473",
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261208de88176",
         "https://news.web.nhk/newsweb/na/nd-20261208de88411",
@@ -511,10 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86751",
         "https://news.web.nhk/newsweb/na/nd-20261205de86752",
         "https://news.web.nhk/newsweb/na/nd-20261205de86733",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86746",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86736",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86732",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86734"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86746"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/cappadocia_5g_turkcell_huawei/",
