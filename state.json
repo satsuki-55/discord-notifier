@@ -314,6 +314,7 @@
         "https://www.bbc.co.uk/news/articles/c615ex72kw9ko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88267",
         "https://news.web.nhk/newsweb/na/nd-20261208de88131",
         "https://news.web.nhk/newsweb/na/nd-20261208de88235",
         "https://news.web.nhk/newsweb/na/nd-20261208de88141",
@@ -512,8 +513,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86667",
         "https://news.web.nhk/newsweb/na/nd-20261205de86672",
         "https://news.web.nhk/newsweb/na/nd-20261205de86663",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86659",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86661"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86659"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-shimizu-construction-quadruped-robot-robo-buddy-crew/",
