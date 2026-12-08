@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cmlywz07290po#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88507",
         "https://news.web.nhk/newsweb/na/nd-20261208de88616",
         "https://news.web.nhk/newsweb/na/nd-20261208de88599",
         "https://news.web.nhk/newsweb/na/nd-20261208de88572",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86868",
         "https://news.web.nhk/newsweb/na/nd-20261205de86854",
         "https://news.web.nhk/newsweb/na/nd-20261205de86805",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86847",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86839"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86847"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-samsung-dynamic-island/",
