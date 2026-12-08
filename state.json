@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/c893rwdrx26xo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88619",
         "https://news.web.nhk/newsweb/na/nd-20261208de88308",
         "https://news.web.nhk/newsweb/na/nd-20261208de88627",
         "https://news.web.nhk/newsweb/na/nd-20261208de88634",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86881",
         "https://news.web.nhk/newsweb/na/nd-20261205de86785",
         "https://news.web.nhk/newsweb/na/nd-20261205de86872",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86833",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86860"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86833"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/fangchengbao-ti9_retractable_steering_wheel/",
