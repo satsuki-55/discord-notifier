@@ -12,7 +12,7 @@ class YouTubeFallbackTests(unittest.TestCase):
           xmlns:yt="http://www.youtube.com/xml/schemas/2015">
           <entry><yt:videoId>video</yt:videoId><title>Title</title></entry></feed>'''
         with patch("notify.urllib.request.urlopen", return_value=io.BytesIO(xml)), patch(
-            "notify.fetch_youtube_latest_from_page"
+            "notify.fetch_youtube_recent_from_page"
         ) as page:
             self.assertEqual(notify.fetch_youtube_latest("channel")["id"], "video")
             page.assert_not_called()
@@ -25,18 +25,18 @@ class YouTubeFallbackTests(unittest.TestCase):
         for failure in failures:
             with self.subTest(failure=failure), patch(
                 "notify.urllib.request.urlopen", side_effect=failure
-            ), patch("notify.fetch_youtube_latest_from_page", return_value={"id": "fallback"}):
+            ), patch("notify.fetch_youtube_recent_from_page", return_value=[{"id": "fallback"}]):
                 self.assertEqual(notify.fetch_youtube_latest("channel")["id"], "fallback")
         for xml in (b"not XML", b'<feed xmlns="http://www.w3.org/2005/Atom"><entry/></feed>'):
             with self.subTest(xml=xml), patch(
                 "notify.urllib.request.urlopen", return_value=io.BytesIO(xml)
-            ), patch("notify.fetch_youtube_latest_from_page", return_value={"id": "fallback"}):
+            ), patch("notify.fetch_youtube_recent_from_page", return_value=[{"id": "fallback"}]):
                 self.assertEqual(notify.fetch_youtube_latest("channel")["id"], "fallback")
 
     def test_both_fail_preserves_state_and_does_not_send(self):
         state = {"youtube:channel": "old-video"}
-        with patch("notify.fetch_youtube_latest_from_rss", side_effect=TimeoutError("timeout")), patch(
-            "notify.fetch_youtube_latest_from_page", side_effect=RuntimeError("no data")
+        with patch("notify.fetch_youtube_recent_from_rss", side_effect=TimeoutError("timeout")), patch(
+            "notify.fetch_youtube_recent_from_page", side_effect=RuntimeError("no data")
         ), patch("notify.send_discord") as send:
             with self.assertRaisesRegex(RuntimeError, "official video list also failed"):
                 notify.handle_youtube_source(
@@ -50,9 +50,9 @@ class YouTubeHistoryTests(unittest.TestCase):
     source = {"name": "Test", "channel_id": "channel", "webhook": "test"}
 
     def handle(self, state, video_id, failure=None):
-        with patch("notify.fetch_youtube_latest", return_value={
+        with patch("notify.fetch_youtube_recent", return_value=[{
             "id": video_id, "title": "Title", "link": "mock"
-        }), patch("notify.fetch_youtube_avatar", return_value="https://example.com/icon.jpg"), patch("notify.get_webhook_url", return_value="mock"), patch(
+        }]), patch("notify.fetch_youtube_avatar", return_value="https://example.com/icon.jpg"), patch("notify.get_webhook_url", return_value="mock"), patch(
             "notify.send_discord", side_effect=failure
         ) as send:
             notify.handle_youtube_source(self.source, state)
@@ -100,7 +100,7 @@ class ChannelIdentityTests(unittest.TestCase):
     def test_missing_image_does_not_mark_video_sent(self):
         state = {"youtube:channel": ["old"]}
         source = {"name": "Test", "channel_id": "channel", "webhook": "youtube"}
-        with patch("notify.fetch_youtube_latest", return_value={"id": "new", "title": "Title", "link": "mock"}), patch("notify.get_webhook_url", return_value="mock"), patch("notify.fetch_youtube_avatar", side_effect=ValueError("missing image")), patch("notify.send_discord") as send:
+        with patch("notify.fetch_youtube_recent", return_value=[{"id": "new", "title": "Title", "link": "mock"}]), patch("notify.get_webhook_url", return_value="mock"), patch("notify.fetch_youtube_avatar", side_effect=ValueError("missing image")), patch("notify.send_discord") as send:
             with self.assertRaises(ValueError):
                 notify.handle_youtube_source(source, state)
             self.assertEqual(state, {"youtube:channel": ["old"]})
@@ -111,7 +111,7 @@ class ChannelIdentityTests(unittest.TestCase):
             sources = [s for s in notify.json.load(file)["sources"] if s["type"] == "youtube"]
         self.assertEqual(len(sources), 9)
         state = {}
-        with patch("notify.fetch_youtube_latest", return_value={"id": "new", "title": "Title", "link": "mock"}), patch("notify.get_webhook_url", return_value="mock") as webhook, patch("notify.fetch_youtube_avatar", side_effect=lambda cid: "https://example.com/" + cid), patch("notify.send_discord") as send:
+        with patch("notify.fetch_youtube_recent", return_value=[{"id": "new", "title": "Title", "link": "mock"}]), patch("notify.get_webhook_url", return_value="mock") as webhook, patch("notify.fetch_youtube_avatar", side_effect=lambda cid: "https://example.com/" + cid), patch("notify.send_discord") as send:
             for source in sources:
                 self.assertEqual(source["webhook"], "youtube")
                 notify.handle_youtube_source(source, state)
@@ -127,6 +127,36 @@ class ChannelIdentityTests(unittest.TestCase):
                 notify.send_discord("https://example.com/webhook", "Video", **overrides)
                 payload = notify.json.loads(request.call_args.args[0].data)
                 self.assertEqual(payload, dict(content="Video", **overrides))
+
+
+class RecentVideoTests(unittest.TestCase):
+    def test_rss_sorts_dates_deduplicates_and_limits_to_five(self):
+        entries = ''.join(f'<entry><yt:videoId>{n}</yt:videoId><title>T{n}</title><published>2026-12-08T00:0{n}:00Z</published></entry>' for n in [1, 4, 2, 6, 3, 5, 6])
+        xml = ('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015">' + entries + '</feed>').encode()
+        with patch("notify.urllib.request.urlopen", return_value=io.BytesIO(xml)):
+            self.assertEqual([v["id"] for v in notify.fetch_youtube_recent_from_rss("channel")], ['6', '5', '4', '3', '2'])
+
+    def test_partial_failure_retries_only_remaining_videos(self):
+        videos = [{"id": v, "title": v, "link": v} for v in ['D', 'C', 'B', 'A']]
+        state = {"youtube:channel": ['A']}
+        source = {"name": "Test", "channel_id": "channel", "webhook": "youtube"}
+        with patch("notify.fetch_youtube_recent", return_value=videos), patch("notify.fetch_youtube_avatar", return_value="https://example.com/icon"), patch("notify.get_webhook_url", return_value="mock"), patch("notify.time.sleep"), patch("notify.send_discord", side_effect=[None, RuntimeError('failed')]) as send:
+            with self.assertRaises(RuntimeError):
+                notify.handle_youtube_source(source, state)
+            self.assertEqual([c.args[1] for c in send.call_args_list], ['B\nB', 'C\nC'])
+            self.assertEqual(state['youtube:channel'], ['B', 'A'])
+        state = notify.json.loads(notify.json.dumps(state))
+        with patch("notify.fetch_youtube_recent", return_value=videos), patch("notify.fetch_youtube_avatar", return_value="https://example.com/icon"), patch("notify.get_webhook_url", return_value="mock"), patch("notify.time.sleep"), patch("notify.send_discord") as send:
+            notify.handle_youtube_source(source, state)
+            self.assertEqual([c.args[1] for c in send.call_args_list], ['C\nC', 'D\nD'])
+            self.assertEqual(state['youtube:channel'], ['D', 'C', 'B', 'A'])
+
+    def test_page_fallback_collects_five_unique_videos(self):
+        items = [{"richItemRenderer": {"content": {"videoRenderer": {"videoId": str(n), "title": {"simpleText": str(n)}}}}} for n in [6, 5, 5, 4, 3, 2, 1]]
+        data = {"contents": {"twoColumnBrowseResultsRenderer": {"tabs": [{"tabRenderer": {"selected": True, "content": {"richGridRenderer": {"contents": items}}}}]}}}
+        page = ('var ytInitialData = ' + notify.json.dumps(data) + ';').encode()
+        with patch("notify.urllib.request.urlopen", return_value=io.BytesIO(page)):
+            self.assertEqual([v['id'] for v in notify.fetch_youtube_recent_from_page('channel')], ['6', '5', '4', '3', '2'])
 
 
 if __name__ == "__main__":

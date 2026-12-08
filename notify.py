@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timezone
 import os
 import html
 from html.parser import HTMLParser
@@ -55,8 +56,13 @@ def save_json(path, data):
 
 
 def fetch_youtube_latest(channel_id):
+    videos = fetch_youtube_recent(channel_id, limit=1)
+    return videos[0] if videos else None
+
+
+def fetch_youtube_recent(channel_id, limit=5):
     try:
-        return fetch_youtube_latest_from_rss(channel_id)
+        return fetch_youtube_recent_from_rss(channel_id, limit)
     except (urllib.error.URLError, TimeoutError, OSError, ET.ParseError, ValueError) as error:
         if isinstance(error, urllib.error.HTTPError):
             reason = f"HTTP {error.code} {error.reason}"
@@ -64,7 +70,7 @@ def fetch_youtube_latest(channel_id):
             reason = f"{type(error).__name__}: {error}"
         print(f"[YouTube:{channel_id}] RSS failed ({reason}); trying official video list.")
         try:
-            latest = fetch_youtube_latest_from_page(channel_id)
+            latest = fetch_youtube_recent_from_page(channel_id, limit)
         except (urllib.error.URLError, TimeoutError, OSError, ValueError, RuntimeError) as page_error:
             raise RuntimeError(
                 f"YouTube RSS failed ({reason}); official video list also failed: {page_error}"
@@ -74,6 +80,11 @@ def fetch_youtube_latest(channel_id):
 
 
 def fetch_youtube_latest_from_rss(channel_id):
+    videos = fetch_youtube_recent_from_rss(channel_id, limit=1)
+    return videos[0] if videos else None
+
+
+def fetch_youtube_recent_from_rss(channel_id, limit=5):
     rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
 
     request = urllib.request.Request(
@@ -91,25 +102,36 @@ def fetch_youtube_latest_from_rss(channel_id):
         "yt": "http://www.youtube.com/xml/schemas/2015",
     }
 
-    entry = root.find("atom:entry", ns)
+    entries = root.findall("atom:entry", ns)
+    # Atom entry order is not assumed to be chronological.
+    def published(entry):
+        value = entry.findtext("atom:published", namespaces=ns)
+        if not value:
+            return datetime.min.replace(tzinfo=timezone.utc)
+        return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc)
 
-    if entry is None:
-        return None
-
-    video_id = entry.findtext("yt:videoId", namespaces=ns)
-    title = entry.findtext("atom:title", namespaces=ns)
-    if not video_id or not title:
-        raise ValueError("YouTube RSS entry is missing video ID or title")
-    link = f"https://youtu.be/{video_id}"
-
-    return {
-        "id": video_id,
-        "title": title,
-        "link": link,
-    }
+    videos = []
+    seen = set()
+    for entry in sorted(entries, key=published, reverse=True):
+        video_id = entry.findtext("yt:videoId", namespaces=ns)
+        title = entry.findtext("atom:title", namespaces=ns)
+        if not video_id or not title:
+            raise ValueError("YouTube RSS entry is missing video ID or title")
+        if video_id in seen:
+            continue
+        seen.add(video_id)
+        videos.append({"id": video_id, "title": title, "link": f"https://youtu.be/{video_id}"})
+        if len(videos) >= limit:
+            break
+    return videos
 
 
 def fetch_youtube_latest_from_page(channel_id):
+    videos = fetch_youtube_recent_from_page(channel_id, limit=1)
+    return videos[0] if videos else None
+
+
+def fetch_youtube_recent_from_page(channel_id, limit=5):
     url = f"https://www.youtube.com/channel/{channel_id}/videos"
     request = urllib.request.Request(url, headers=REQUEST_HEADERS)
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -119,6 +141,8 @@ def fetch_youtube_latest_from_page(channel_id):
         raise RuntimeError("YouTube video list data not found")
     data, _ = json.JSONDecoder().raw_decode(page[match.end():])
     tabs = data.get("contents", {}).get("twoColumnBrowseResultsRenderer", {}).get("tabs", [])
+    videos = []
+    seen = set()
     for tab in tabs:
         renderer = tab.get("tabRenderer", {})
         if not renderer.get("selected"):
@@ -136,8 +160,13 @@ def fetch_youtube_latest_from_page(channel_id):
             if lockup.get("contentType") == "LOCKUP_CONTENT_TYPE_VIDEO":
                 video_id = lockup.get("contentId")
                 title = lockup.get("metadata", {}).get("lockupMetadataViewModel", {}).get("title", {}).get("content")
-            if video_id and title:
-                return {"id": video_id, "title": title, "link": f"https://youtu.be/{video_id}"}
+            if video_id and title and video_id not in seen:
+                seen.add(video_id)
+                videos.append({"id": video_id, "title": title, "link": f"https://youtu.be/{video_id}"})
+                if len(videos) >= limit:
+                    return videos
+    if videos:
+        return videos
     raise RuntimeError("YouTube video list contains no readable videos")
 
 
@@ -292,9 +321,9 @@ def handle_youtube_source(source, state):
     webhook_name = source["webhook"]
     start_time = time.perf_counter()
 
-    latest = fetch_youtube_latest(channel_id)
+    videos = fetch_youtube_recent(channel_id, limit=5)
 
-    if latest is None:
+    if not videos:
         print(f"[{name}] No videos found.")
         print(f"[{name}] Took {time.perf_counter() - start_time:.2f}s")
         return
@@ -310,7 +339,14 @@ def handle_youtube_source(source, state):
         sent_ids = [sent_ids]
     sent_ids = list(sent_ids)
 
-    if latest["id"] in sent_ids:
+    # Retrieval returns newest first; send unseen entries oldest first.
+    new_videos = []
+    seen = set(sent_ids)
+    for video in reversed(videos):
+        if video["id"] not in seen:
+            new_videos.append(video)
+            seen.add(video["id"])
+    if not new_videos:
         state[state_key] = sent_ids[:200]
         state.pop(old_state_key, None)
         print(f"[{name}] No new video.")
@@ -324,20 +360,17 @@ def handle_youtube_source(source, state):
             f"Webhook secret not found: DISCORD_WEBHOOK_{webhook_name.upper()}"
         )
 
-    content = (
-        f"{latest['title']}\n"
-        f"{latest['link']}"
-    )
-
-    # Fetch only for new videos. On failure leave the history unchanged for retry.
     avatar_url = fetch_youtube_avatar(channel_id)
-    send_discord(webhook_url, content, username=name, avatar_url=avatar_url)
+    for latest in new_videos:
+        content = f"{latest['title']}\n{latest['link']}"
+        send_discord(webhook_url, content, username=name, avatar_url=avatar_url)
+        sent_ids.insert(0, latest["id"])
+        # Retain successful sends even if a later send fails in this batch.
+        state[state_key] = sent_ids[:200]
+        state.pop(old_state_key, None)
+        print(f"[{name}] Sent: {latest['title']}")
+        time.sleep(1)
 
-    sent_ids.insert(0, latest["id"])
-    state[state_key] = sent_ids[:200]
-    state.pop(old_state_key, None)
-
-    print(f"[{name}] Sent: {latest['title']}")
     print(f"[{name}] Took {time.perf_counter() - start_time:.2f}s")
 
 
