@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88599",
         "https://news.web.nhk/newsweb/na/nd-20261208de88572",
         "https://news.web.nhk/newsweb/na/nd-20261208de88575",
         "https://news.web.nhk/newsweb/na/nd-20261208de88579",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86805",
         "https://news.web.nhk/newsweb/na/nd-20261205de86847",
         "https://news.web.nhk/newsweb/na/nd-20261205de86839",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86806",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86802"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86806"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-parents-sue-google-gemini-in-schools/",
@@ -818,6 +818,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "c1QwfCDvRfk",
         "DL9DR2JT5VM",
         "ITL4kIUeHRY",
         "7F3cNVWwmI8",
