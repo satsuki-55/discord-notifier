@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cm702lg869j1o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88736",
         "https://news.web.nhk/newsweb/na/nd-20261209de88734",
         "https://news.web.nhk/newsweb/na/nd-20261209de88728",
         "https://news.web.nhk/newsweb/na/nd-20261209de88729",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87232",
         "https://news.web.nhk/newsweb/na/nd-20261206de87188",
         "https://news.web.nhk/newsweb/na/nd-20261206de87184",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87190",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87224"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87190"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-google-ai-personalized-tv-show-patent/",
         "https://www.gizmodo.jp/article/2612-spacex-ai-data-center-hokkaido-power/",
         "https://www.gizmodo.jp/article/uk_ticket-resale_ban/",
         "https://www.gizmodo.jp/article/2612-ai-vs-enigma-code/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-nonojicabbagepmax-qjj/",
         "https://www.gizmodo.jp/article/2612-cio-retractable-usb-c-cable-cerberus/",
         "https://www.gizmodo.jp/article/shokz_openrun-air-2_review/",
-        "https://www.gizmodo.jp/article/2612-gemini-meteorshower-2023-december/",
-        "https://www.gizmodo.jp/article/2612-spotify-wrapped-audio-twin/"
+        "https://www.gizmodo.jp/article/2612-gemini-meteorshower-2023-december/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
