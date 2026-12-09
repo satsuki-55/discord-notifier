@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/c6174zezjlvzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88913",
         "https://news.web.nhk/newsweb/na/nd-20261209de88934",
         "https://news.web.nhk/newsweb/na/nd-20261209de88931",
         "https://news.web.nhk/newsweb/na/nd-20261209de88929",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87320",
         "https://news.web.nhk/newsweb/na/nd-20261206de87275",
         "https://news.web.nhk/newsweb/na/nd-20261207de87443",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87388",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87278"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87388"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-galaxy-s27-privacy-display/",
