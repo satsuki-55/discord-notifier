@@ -115,6 +115,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmz742w13v29o#0",
+        "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#0",
+        "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#1",
         "https://www.bbc.co.uk/news/articles/cmx201pdjvevo#1",
         "https://www.bbc.co.uk/news/videos/c6x294k2jp8do#1",
         "https://www.bbc.co.uk/news/articles/c962prvj77pmo#0",
@@ -311,10 +314,7 @@
         "https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo#1",
         "https://www.bbc.co.uk/news/videos/cwx2e37m525lo#0",
         "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#0",
-        "https://www.bbc.co.uk/news/articles/ckn801pp80g4o#1",
-        "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo#0",
-        "https://www.bbc.co.uk/news/articles/ckn801pp80g4o#0",
-        "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go#1"
+        "https://www.bbc.co.uk/news/articles/ckn801pp80g4o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261209de89256",
@@ -519,6 +519,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87898"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-arm-touchpad-smartwatch-control/",
         "https://www.gizmodo.jp/article/2612-netflix-ftx-drama-cz-legal-action/",
         "https://www.gizmodo.jp/article/insta360-snap-selfie-kit/",
         "https://www.gizmodo.jp/article/nike_alphafly-4_review/",
@@ -717,8 +718,7 @@
         "https://www.gizmodo.jp/article/2612-sony-uab-c200-usb-dac/",
         "https://www.gizmodo.jp/article/2612-autonomous-ai-hacker-attacks-perplexity/",
         "https://www.gizmodo.jp/article/2611-ai-tech-stocks-rout-walmart-berkshire-buffett-defensive-investing-consumer-ety/",
-        "https://www.gizmodo.jp/article/2612-layton-professor-new-world-of-steam-sale/",
-        "https://www.gizmodo.jp/article/2612-keychron-orca-echo-thick-version/"
+        "https://www.gizmodo.jp/article/2612-layton-professor-new-world-of-steam-sale/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
