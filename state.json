@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/c6174zezjlvzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88934",
         "https://news.web.nhk/newsweb/na/nd-20261209de88931",
         "https://news.web.nhk/newsweb/na/nd-20261209de88929",
         "https://news.web.nhk/newsweb/na/nd-20261207de87413",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87275",
         "https://news.web.nhk/newsweb/na/nd-20261207de87443",
         "https://news.web.nhk/newsweb/na/nd-20261206de87388",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87278",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87168"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87278"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-galaxy-s27-privacy-display/",
         "https://www.gizmodo.jp/article/nothing-ear-note-ai-recorder/",
         "https://www.gizmodo.jp/article/2612-titan-2-elite-physical-keyboard-smartphone/",
         "https://www.gizmodo.jp/article/lunar-cruiser_toyota_jaxa_moon-camping/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/2612-cio-10000mah-built-in-cable-battery/",
         "https://www.gizmodo.jp/article/2612-toshiba-pocket-radio-ax-pr40/",
         "https://www.gizmodo.jp/article/2612-karcher-oc-handy-compact/",
-        "https://www.gizmodo.jp/article/2612-iphone-duo-screen-repair-replacement/",
-        "https://www.gizmodo.jp/article/64ab03de-94bb-4d64-8b78-99b994273eab/"
+        "https://www.gizmodo.jp/article/2612-iphone-duo-screen-repair-replacement/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
