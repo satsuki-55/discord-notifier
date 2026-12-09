@@ -316,6 +316,7 @@
         "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89042",
         "https://news.web.nhk/newsweb/na/nd-20261209de89102",
         "https://news.web.nhk/newsweb/na/nd-20261209de88970",
         "https://news.web.nhk/newsweb/na/nd-20261209de89091",
@@ -514,10 +515,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87795",
         "https://news.web.nhk/newsweb/na/nd-20261207de87784",
         "https://news.web.nhk/newsweb/na/nd-20261207de87599",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87554",
-        "https://news.web.nhk/newsweb/na/nd-20261111de73968"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87554"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/",
         "https://www.gizmodo.jp/article/lenovo-yoga-slim-7i-ultra/",
         "https://www.gizmodo.jp/article/lego_star-wars_50th-anniversary_new-sets/",
         "https://www.gizmodo.jp/article/2612-elecom-usb-c-audio-adapter-charging/",
@@ -716,8 +717,7 @@
         "https://www.gizmodo.jp/article/2612-keychron-orca-echo-thick-version/",
         "https://www.gizmodo.jp/article/2612-olight-oclip-pro/",
         "https://www.gizmodo.jp/article/2612-iphone-20th-anniversary-design/",
-        "https://www.gizmodo.jp/article/2612-instagram-ai-image-label-rule/",
-        "https://www.gizmodo.jp/article/2612-iphone-18-vs-iphone-18e/"
+        "https://www.gizmodo.jp/article/2612-instagram-ai-image-label-rule/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
