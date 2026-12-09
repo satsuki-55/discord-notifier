@@ -315,6 +315,8 @@
         "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89022",
+        "https://news.web.nhk/newsweb/na/nd-20261209de89031",
         "https://news.web.nhk/newsweb/na/nd-20261209de89015",
         "https://news.web.nhk/newsweb/na/nd-20261209de89000",
         "https://news.web.nhk/newsweb/na/nd-20261209de88985",
@@ -512,9 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87530",
         "https://news.web.nhk/newsweb/na/nd-20261207de87582",
         "https://news.web.nhk/newsweb/na/nd-20261207de87505",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87496",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87469",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87466"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87496"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/lego_star-wars_50th-anniversary_new-sets/",
