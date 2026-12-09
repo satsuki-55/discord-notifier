@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/c6174zezjlvzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88947",
         "https://news.web.nhk/newsweb/na/nd-20261209de88913",
         "https://news.web.nhk/newsweb/na/nd-20261209de88934",
         "https://news.web.nhk/newsweb/na/nd-20261209de88931",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87454",
         "https://news.web.nhk/newsweb/na/nd-20261206de87320",
         "https://news.web.nhk/newsweb/na/nd-20261206de87275",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87443",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87388"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87443"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-alexa-plus-review/",
         "https://www.gizmodo.jp/article/2612-galaxy-s27-privacy-display/",
         "https://www.gizmodo.jp/article/nothing-ear-note-ai-recorder/",
         "https://www.gizmodo.jp/article/2612-titan-2-elite-physical-keyboard-smartphone/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/2612-iphone-18-vs-iphone-18e/",
         "https://www.gizmodo.jp/article/2612-cio-10000mah-built-in-cable-battery/",
         "https://www.gizmodo.jp/article/2612-toshiba-pocket-radio-ax-pr40/",
-        "https://www.gizmodo.jp/article/2612-karcher-oc-handy-compact/",
-        "https://www.gizmodo.jp/article/2612-iphone-duo-screen-repair-replacement/"
+        "https://www.gizmodo.jp/article/2612-karcher-oc-handy-compact/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
@@ -811,6 +811,9 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "RbOb50jXugc",
+        "ryf41HXbkdo",
+        "j-Vhz2dNqz4",
         "e6srZg2qFhY",
         "-4rIMz1V4to",
         "vHgx6opkMJM",
@@ -819,6 +822,8 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "QfBFC5fopOU",
+        "Mvjki7VRWRE",
         "c1QwfCDvRfk",
         "DL9DR2JT5VM",
         "ITL4kIUeHRY",
