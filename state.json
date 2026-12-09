@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/cklyew7pg22go#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88752",
         "https://news.web.nhk/newsweb/na/nd-20261209de88750",
         "https://news.web.nhk/newsweb/na/nd-20261209de88736",
         "https://news.web.nhk/newsweb/na/nd-20261209de88734",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87265",
         "https://news.web.nhk/newsweb/na/nd-20261206de87240",
         "https://news.web.nhk/newsweb/na/nd-20261206de87232",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87188",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87184"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87188"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-typixdeck-pro-handheld-pc/",
         "https://www.gizmodo.jp/article/2612-bitcoin-quantum-panic-countermeasures/",
         "https://www.gizmodo.jp/article/insta360-ace-pro-3_mirrorless_action_cam/",
         "https://www.gizmodo.jp/article/2612-google-ai-personalized-tv-show-patent/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/2611-apple-watch-se-3-discount/",
         "https://www.gizmodo.jp/article/2612-epilogue-sn-operator-snes-cartridge-reader/",
         "https://www.gizmodo.jp/article/supermassive_black-hole_6-5-billion_solar_masses/",
-        "https://www.gizmodo.jp/article/2612-amazon-nonojicabbagepmax-qjj/",
-        "https://www.gizmodo.jp/article/2612-cio-retractable-usb-c-cable-cerberus/"
+        "https://www.gizmodo.jp/article/2612-amazon-nonojicabbagepmax-qjj/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
