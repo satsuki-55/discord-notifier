@@ -115,6 +115,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o#0",
         "https://www.bbc.co.uk/news/articles/cmz742w13v29o#0",
         "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#0",
         "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#1",
@@ -313,10 +314,10 @@
         "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#1",
         "https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo#1",
         "https://www.bbc.co.uk/news/videos/cwx2e37m525lo#0",
-        "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#0",
-        "https://www.bbc.co.uk/news/articles/ckn801pp80g4o#1"
+        "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89257",
         "https://news.web.nhk/newsweb/na/nd-20261209de89260",
         "https://news.web.nhk/newsweb/na/nd-20261209de89246",
         "https://news.web.nhk/newsweb/na/nd-20261209de89244",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87941",
         "https://news.web.nhk/newsweb/na/nd-20261204de86256",
         "https://news.web.nhk/newsweb/na/nd-20261207de87934",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87915",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87865"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87915"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nashville-zoo-datacentar-clouded-leopard/",
