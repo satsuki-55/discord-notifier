@@ -317,6 +317,7 @@
         "https://www.bbc.co.uk/news/articles/ckn801pp80g4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89246",
         "https://news.web.nhk/newsweb/na/nd-20261209de89244",
         "https://news.web.nhk/newsweb/na/nd-20261209de89254",
         "https://news.web.nhk/newsweb/na/nd-20261209de89256",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87934",
         "https://news.web.nhk/newsweb/na/nd-20261207de87915",
         "https://news.web.nhk/newsweb/na/nd-20261207de87865",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87886",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87794"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87886"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-arm-touchpad-smartwatch-control/",
