@@ -315,6 +315,9 @@
         "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88834",
+        "https://news.web.nhk/newsweb/na/nd-20261209de88769",
+        "https://news.web.nhk/newsweb/na/nd-20261209de88772",
         "https://news.web.nhk/newsweb/na/nd-20261209de88816",
         "https://news.web.nhk/newsweb/na/nd-20261209de88841",
         "https://news.web.nhk/newsweb/na/nd-20261209de88762",
@@ -511,10 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87329",
         "https://news.web.nhk/newsweb/na/nd-20261206de87372",
         "https://news.web.nhk/newsweb/na/nd-20261207de87403",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87431",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87328",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87368",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87166"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87431"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-muse-free-1-billion-tokens/",
