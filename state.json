@@ -317,6 +317,7 @@
         "https://www.bbc.co.uk/news/videos/cw20x41m4n82o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89353",
         "https://news.web.nhk/newsweb/na/nd-20261210de89351",
         "https://news.web.nhk/newsweb/na/nd-20261210de89350",
         "https://news.web.nhk/newsweb/na/nd-20261209de89108",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de88024",
         "https://news.web.nhk/newsweb/na/nd-20261207de88023",
         "https://news.web.nhk/newsweb/na/nd-20261207de88022",
-        "https://news.web.nhk/newsweb/na/nd-20261207de88033",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88075"
+        "https://news.web.nhk/newsweb/na/nd-20261207de88033"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/anime-hairstyle-ai-jaist-utokyo/",
