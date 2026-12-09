@@ -113,6 +113,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#1",
         "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po#1",
         "https://www.bbc.co.uk/news/articles/c623j28p8zlko#1",
         "https://www.bbc.co.uk/news/articles/cmg46px4gee7o#0",
@@ -311,8 +312,7 @@
         "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#1",
         "https://www.bbc.co.uk/news/articles/cq39g790rmngo#0",
         "https://www.bbc.co.uk/news/articles/cq39g790rmngo#1",
-        "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#0",
-        "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#1"
+        "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261209de88816",
@@ -517,6 +517,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87166"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-muse-free-1-billion-tokens/",
         "https://www.gizmodo.jp/article/scientific-sugoi-stories-kzr/",
         "https://www.gizmodo.jp/article/2612-oled-macbook-pro-pwm-flicker-investigation/",
         "https://www.gizmodo.jp/article/intel-arc-pro-b65-super_new-gpu/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/2611-amazon-laptop-cooling-stand-review/",
         "https://www.gizmodo.jp/article/2612-gundam-haro-iss-space/",
         "https://www.gizmodo.jp/article/2612-artificial-muscle-robot-movement/",
-        "https://www.gizmodo.jp/article/2612-protein-karaage-review/",
-        "https://www.gizmodo.jp/article/2611-amazon-sanwadirect-carcharger2port-dhx/"
+        "https://www.gizmodo.jp/article/2612-protein-karaage-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
