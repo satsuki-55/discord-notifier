@@ -316,6 +316,7 @@
         "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89032",
         "https://news.web.nhk/newsweb/na/nd-20261209de88967",
         "https://news.web.nhk/newsweb/na/nd-20261209de89086",
         "https://news.web.nhk/newsweb/na/nd-20261209de89085",
@@ -514,8 +515,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261111de73968",
         "https://news.web.nhk/newsweb/na/nd-20261203de85590",
         "https://news.web.nhk/newsweb/na/nd-20261207de87664",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87650",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87642"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87650"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/lenovo-yoga-slim-7i-ultra/",
