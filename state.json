@@ -115,6 +115,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwlympel47pjo#0",
         "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o#1",
         "https://www.bbc.co.uk/news/videos/cwx2e37m525lo#0",
         "https://www.bbc.co.uk/news/articles/cqly4prvdv36o#1",
@@ -313,10 +314,10 @@
         "https://www.bbc.co.uk/news/articles/cqgm340l8x41o#0",
         "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#0",
         "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o#1",
-        "https://www.bbc.co.uk/news/articles/cm9d74128nzpo#1",
-        "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o#0"
+        "https://www.bbc.co.uk/news/articles/cm9d74128nzpo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89296",
         "https://news.web.nhk/newsweb/na/nd-20261209de89293",
         "https://news.web.nhk/newsweb/na/nd-20261209de89291",
         "https://news.web.nhk/newsweb/na/nd-20261209de89290",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87958",
         "https://news.web.nhk/newsweb/na/nd-20261207de87960",
         "https://news.web.nhk/newsweb/na/nd-20261207de87680",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87951",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87972"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87951"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-epson-tcform-small-injection-molding/",
