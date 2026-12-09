@@ -315,6 +315,8 @@
         "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88969",
+        "https://news.web.nhk/newsweb/na/nd-20261209de88952",
         "https://news.web.nhk/newsweb/na/nd-20261209de88947",
         "https://news.web.nhk/newsweb/na/nd-20261209de88913",
         "https://news.web.nhk/newsweb/na/nd-20261209de88934",
@@ -512,9 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87467",
         "https://news.web.nhk/newsweb/na/nd-20261207de87463",
         "https://news.web.nhk/newsweb/na/nd-20261207de87454",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87320",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87275",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87443"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87320"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-elecom-usb-c-audio-adapter-charging/",
