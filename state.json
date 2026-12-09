@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88808",
         "https://news.web.nhk/newsweb/na/nd-20261209de88790",
         "https://news.web.nhk/newsweb/na/nd-20261209de88760",
         "https://news.web.nhk/newsweb/na/nd-20261209de88753",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87166",
         "https://news.web.nhk/newsweb/na/nd-20261206de87322",
         "https://news.web.nhk/newsweb/na/nd-20261206de87319",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87335",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87325"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87335"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-oled-macbook-pro-pwm-flicker-investigation/",
