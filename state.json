@@ -115,6 +115,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq782zn2p104o#0",
         "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o#0",
         "https://www.bbc.co.uk/news/articles/cq0l32d8d664o#0",
         "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o#1",
@@ -313,10 +314,10 @@
         "https://www.bbc.co.uk/news/videos/cm7427nlk0yko#0",
         "https://www.bbc.co.uk/news/articles/c6ly59eq830po#1",
         "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o#1",
-        "https://www.bbc.co.uk/news/articles/c6ly59eq830po#0",
-        "https://www.bbc.co.uk/news/articles/cq782zn2p104o#1"
+        "https://www.bbc.co.uk/news/articles/c6ly59eq830po#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89350",
         "https://news.web.nhk/newsweb/na/nd-20261209de89108",
         "https://news.web.nhk/newsweb/na/nd-20261209de89321",
         "https://news.web.nhk/newsweb/na/nd-20261210de89334",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de88022",
         "https://news.web.nhk/newsweb/na/nd-20261207de88033",
         "https://news.web.nhk/newsweb/na/nd-20261208de88075",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88069",
-        "https://news.web.nhk/newsweb/na/nd-20261207de88041"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88069"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-netherlands-bone-floor-discovery/",
