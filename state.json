@@ -317,6 +317,7 @@
         "https://www.bbc.co.uk/news/articles/cm9d74128nzpo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89297",
         "https://news.web.nhk/newsweb/na/nd-20261209de89296",
         "https://news.web.nhk/newsweb/na/nd-20261209de89293",
         "https://news.web.nhk/newsweb/na/nd-20261209de89291",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87965",
         "https://news.web.nhk/newsweb/na/nd-20261207de87958",
         "https://news.web.nhk/newsweb/na/nd-20261207de87960",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87680",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87951"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87680"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-epson-tcform-small-injection-molding/",
