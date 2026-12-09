@@ -113,6 +113,13 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo#0",
+        "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo#1",
+        "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o#0",
+        "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#0",
+        "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o#0",
+        "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#1",
+        "https://www.bbc.co.uk/news/articles/cr930x87qz7go#1",
         "https://www.bbc.co.uk/news/articles/crn80p69py9no#0",
         "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o#0",
         "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o#1",
@@ -305,16 +312,10 @@
         "https://www.bbc.co.uk/news/articles/crwy40pn78y1o#1",
         "https://www.bbc.co.uk/news/videos/cve87jz4e2d8o#1",
         "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo#1",
-        "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo#0",
-        "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do#1",
-        "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do#0",
-        "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo#0",
-        "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o#1",
-        "https://www.bbc.co.uk/news/articles/cje39dnq1lplo#1",
-        "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo#0",
-        "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o#0"
+        "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89050",
         "https://news.web.nhk/newsweb/na/nd-20261209de89022",
         "https://news.web.nhk/newsweb/na/nd-20261209de89031",
         "https://news.web.nhk/newsweb/na/nd-20261209de89015",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87557",
         "https://news.web.nhk/newsweb/na/nd-20261207de87530",
         "https://news.web.nhk/newsweb/na/nd-20261207de87582",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87505",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87496"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87505"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/lego_star-wars_50th-anniversary_new-sets/",
