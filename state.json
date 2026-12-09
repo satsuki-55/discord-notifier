@@ -317,6 +317,7 @@
         "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89279",
         "https://news.web.nhk/newsweb/na/nd-20261209de89274",
         "https://news.web.nhk/newsweb/na/nd-20261209de89249",
         "https://news.web.nhk/newsweb/na/nd-20261209de89273",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87972",
         "https://news.web.nhk/newsweb/na/nd-20261207de87948",
         "https://news.web.nhk/newsweb/na/nd-20261207de87949",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87947",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87941"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87947"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/msi-stealth-16-ai-plus-2026-review/",
