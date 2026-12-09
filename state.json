@@ -317,6 +317,7 @@
         "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89249",
         "https://news.web.nhk/newsweb/na/nd-20261209de89273",
         "https://news.web.nhk/newsweb/na/nd-20261209de89257",
         "https://news.web.nhk/newsweb/na/nd-20261209de89260",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de87949",
         "https://news.web.nhk/newsweb/na/nd-20261207de87947",
         "https://news.web.nhk/newsweb/na/nd-20261207de87941",
-        "https://news.web.nhk/newsweb/na/nd-20261204de86256",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87934"
+        "https://news.web.nhk/newsweb/na/nd-20261204de86256"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/hp_elitebook-x-flip-g2i_review/",
