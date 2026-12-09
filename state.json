@@ -113,6 +113,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmg46px4gee7o#1",
+        "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo#1",
         "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo#0",
         "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#0",
         "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o#0",
@@ -310,11 +312,10 @@
         "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo#0",
         "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo#0",
         "https://www.bbc.co.uk/news/articles/cm7025epy6n3o#0",
-        "https://www.bbc.co.uk/news/articles/c6174zezjlvzo#1",
-        "https://www.bbc.co.uk/news/articles/cm7025epy6n3o#1",
-        "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o#1"
+        "https://www.bbc.co.uk/news/articles/c6174zezjlvzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88929",
         "https://news.web.nhk/newsweb/na/nd-20261207de87413",
         "https://news.web.nhk/newsweb/na/nd-20261209de88919",
         "https://news.web.nhk/newsweb/na/nd-20261209de88908",
@@ -513,8 +514,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87388",
         "https://news.web.nhk/newsweb/na/nd-20261206de87278",
         "https://news.web.nhk/newsweb/na/nd-20261206de87168",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87406",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87433"
+        "https://news.web.nhk/newsweb/na/nd-20261207de87406"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nothing-ear-note-ai-recorder/",
