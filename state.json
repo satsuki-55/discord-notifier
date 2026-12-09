@@ -315,6 +315,7 @@
         "https://www.bbc.co.uk/news/articles/c6808m5exr8eo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88790",
         "https://news.web.nhk/newsweb/na/nd-20261209de88760",
         "https://news.web.nhk/newsweb/na/nd-20261209de88753",
         "https://news.web.nhk/newsweb/na/nd-20261209de88749",
@@ -513,10 +514,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261206de87322",
         "https://news.web.nhk/newsweb/na/nd-20261206de87319",
         "https://news.web.nhk/newsweb/na/nd-20261206de87335",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87325",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87265"
+        "https://news.web.nhk/newsweb/na/nd-20261206de87325"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/intel-arc-pro-b65-super_new-gpu/",
         "https://www.gizmodo.jp/article/2612-nano-banana-3-image-generation/",
         "https://www.gizmodo.jp/article/final-e1000-usb-c/",
         "https://www.gizmodo.jp/article/2612-typixdeck-pro-handheld-pc/",
@@ -715,8 +716,7 @@
         "https://www.gizmodo.jp/article/2612-protein-karaage-review/",
         "https://www.gizmodo.jp/article/2611-amazon-sanwadirect-carcharger2port-dhx/",
         "https://www.gizmodo.jp/article/3coins-smart-power-tap/",
-        "https://www.gizmodo.jp/article/2611-apple-watch-se-3-discount/",
-        "https://www.gizmodo.jp/article/2612-epilogue-sn-operator-snes-cartridge-reader/"
+        "https://www.gizmodo.jp/article/2611-apple-watch-se-3-discount/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
