@@ -319,6 +319,7 @@
         "https://www.bbc.co.uk/news/videos/cx24e80149deo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89540",
         "https://news.web.nhk/newsweb/na/nd-20261210de89371",
         "https://news.web.nhk/newsweb/na/nd-20261210de89402",
         "https://news.web.nhk/newsweb/na/nd-20261210de89523",
@@ -517,10 +518,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88146",
         "https://news.web.nhk/newsweb/na/nd-20261208de88140",
         "https://news.web.nhk/newsweb/na/nd-20261208de88127",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88082",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88105"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88082"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-moon-soil-potato-farming/",
         "https://www.gizmodo.jp/article/2612-nyt-sues-spacexsi-copyright-infringement/",
         "https://www.gizmodo.jp/article/2612-self-charging-drone/",
         "https://www.gizmodo.jp/article/2612-macbook-neo-review/",
@@ -719,8 +720,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-price-history-feature/",
         "https://www.gizmodo.jp/article/business-semi-order-backpack-review/",
         "https://www.gizmodo.jp/article/2612-mercedes-benz-meta-smart-glasses/",
-        "https://www.gizmodo.jp/article/2611-apple-watch-series-12-amazon-sale/",
-        "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/"
+        "https://www.gizmodo.jp/article/2611-apple-watch-series-12-amazon-sale/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
