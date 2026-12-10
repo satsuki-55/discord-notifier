@@ -317,6 +317,7 @@
         "https://www.bbc.co.uk/news/articles/ck987mpr504do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89377",
         "https://news.web.nhk/newsweb/na/nd-20261210de89367",
         "https://news.web.nhk/newsweb/na/nd-20261210de89362",
         "https://news.web.nhk/newsweb/na/nd-20261210de89360",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de88062",
         "https://news.web.nhk/newsweb/na/nd-20261208de88090",
         "https://news.web.nhk/newsweb/na/nd-20261207de87803",
-        "https://news.web.nhk/newsweb/na/nd-20261207de88031",
-        "https://news.web.nhk/newsweb/na/nd-20261207de88026"
+        "https://news.web.nhk/newsweb/na/nd-20261207de88031"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-realforce-rs1-atok45th-split-keyboard/",
