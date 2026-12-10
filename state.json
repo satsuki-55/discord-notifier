@@ -117,6 +117,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#1",
+        "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o#1",
         "https://www.bbc.co.uk/news/articles/c84gnypv12qxo#1",
         "https://www.bbc.co.uk/news/articles/c84gnypv12qxo#0",
         "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo#0",
@@ -314,9 +316,7 @@
         "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo#1",
         "https://www.bbc.co.uk/news/articles/cqy4j193jz18o#0",
         "https://www.bbc.co.uk/news/articles/cm174v8q74dqo#0",
-        "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#0",
-        "https://www.bbc.co.uk/news/articles/cwm25d75l8gro#0",
-        "https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o#1"
+        "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261210de89666",
@@ -521,6 +521,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86659"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-ugreen-160w-5port-charger/",
         "https://www.gizmodo.jp/article/2612-retro-combo-yellow/",
         "https://www.gizmodo.jp/article/2612-speaker-cassette/",
         "https://www.gizmodo.jp/article/2612-monitor-with-npu/",
@@ -719,8 +720,7 @@
         "https://www.gizmodo.jp/article/2612-uniball-zento-3color-pen-review/",
         "https://www.gizmodo.jp/article/microsoft-ugly-christmas-sweater-2026/",
         "https://www.gizmodo.jp/article/mountain-martial-arts_running_racing-wear/",
-        "https://www.gizmodo.jp/article/iphone-duo-apple-case-review/",
-        "https://www.gizmodo.jp/article/kela-icu-phishing-operator-infostealer/"
+        "https://www.gizmodo.jp/article/iphone-duo-apple-case-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
@@ -783,6 +783,7 @@
         "Xs-QVGNrKXI"
     ],
     "youtube:UCqfyBJL2SvZ_QqqrpCjcwSA": [
+        "7FiUKHJe6zk",
         "JGvPftO0GKc",
         "8sX4z1wMjFc",
         "vFrVwZmjHck",
