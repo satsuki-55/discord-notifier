@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89829",
         "https://news.web.nhk/newsweb/na/nd-20261210de89842",
         "https://news.web.nhk/newsweb/na/nd-20261210de89824",
         "https://news.web.nhk/newsweb/na/nd-20261210de89822",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88390",
         "https://news.web.nhk/newsweb/na/nd-20261208de88408",
         "https://news.web.nhk/newsweb/na/nd-20261208de88373",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88440",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88473"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88440"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-garmin-fenix-9-review/",
