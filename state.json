@@ -115,6 +115,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo#0",
+        "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo#1",
         "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo#0",
         "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#0",
         "https://www.bbc.co.uk/news/articles/crx20e1vw5gno#0",
@@ -312,9 +314,7 @@
         "https://www.bbc.co.uk/news/articles/ck987mpr504do#0",
         "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo#1",
         "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo#1",
-        "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#0",
-        "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo#0",
-        "https://www.bbc.co.uk/news/articles/cqy4j193jz18o#1"
+        "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261210de89362",
@@ -519,6 +519,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261207de88024"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-spacex-tesla-merger-canceled/",
         "https://www.gizmodo.jp/article/2612-korea-free-ai-public-service/",
         "https://www.gizmodo.jp/article/anime-hairstyle-ai-jaist-utokyo/",
         "https://www.gizmodo.jp/article/2612-kakuhan-monitoring-technology/",
@@ -717,8 +718,7 @@
         "https://www.gizmodo.jp/article/ulanzi-d100h-dial-review/",
         "https://www.gizmodo.jp/article/2612-kodak-pixpro-c1-review/",
         "https://www.gizmodo.jp/article/2612-amazon-nitrile-gloves-review/",
-        "https://www.gizmodo.jp/article/2612-bitplay-review/",
-        "https://www.gizmodo.jp/article/2612-creative-cloud-pro-sale-58-off/"
+        "https://www.gizmodo.jp/article/2612-bitplay-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
