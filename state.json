@@ -119,6 +119,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq33gp6jex61o#0",
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
+        "https://www.bbc.co.uk/news/articles/cmregl3w379wo#1",
         "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo#0",
         "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#0",
         "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#1",
@@ -315,12 +318,10 @@
         "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo#0",
         "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo#1",
         "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo#1",
-        "https://www.bbc.co.uk/news/articles/cmx29j2918xro#0",
-        "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo#1",
-        "https://www.bbc.co.uk/news/articles/cq33gp6jex61o#0",
-        "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo#0"
+        "https://www.bbc.co.uk/news/articles/cmx29j2918xro#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89924",
         "https://news.web.nhk/newsweb/na/nd-20261210de89782",
         "https://news.web.nhk/newsweb/na/nd-20261211de89920",
         "https://news.web.nhk/newsweb/na/nd-20261210de89872",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88707",
         "https://news.web.nhk/newsweb/na/nd-20261209de88742",
         "https://news.web.nhk/newsweb/na/nd-20261208de88698",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88701",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88722"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88701"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-gemini-ai-glasses-released/",
