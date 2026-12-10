@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89798",
         "https://news.web.nhk/newsweb/na/nd-20261210de89794",
         "https://news.web.nhk/newsweb/na/nd-20261210de89786",
         "https://news.web.nhk/newsweb/na/nd-20261210de89722",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88414",
         "https://news.web.nhk/newsweb/na/nd-20261208de88415",
         "https://news.web.nhk/newsweb/na/nd-20261208de88330",
-        "https://news.web.nhk/newsweb/na/nd-20261111de73969",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88340"
+        "https://news.web.nhk/newsweb/na/nd-20261111de73969"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-chatgpt-web-outage-loading-error/",
