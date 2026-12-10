@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88326",
         "https://news.web.nhk/newsweb/na/nd-20261210de89807",
         "https://news.web.nhk/newsweb/na/nd-20261210de89847",
         "https://news.web.nhk/newsweb/na/nd-20261210de89861",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88616",
         "https://news.web.nhk/newsweb/na/nd-20261208de88599",
         "https://news.web.nhk/newsweb/na/nd-20261208de88572",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88575",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88579"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88575"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-marvel-ai-future-kevin-feige/",
