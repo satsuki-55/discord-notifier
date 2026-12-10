@@ -319,6 +319,7 @@
         "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89651",
         "https://news.web.nhk/newsweb/na/nd-20261210de89646",
         "https://news.web.nhk/newsweb/na/nd-20261210de89618",
         "https://news.web.nhk/newsweb/na/nd-20261210de89619",
@@ -517,10 +518,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88274",
         "https://news.web.nhk/newsweb/na/nd-20261208de88267",
         "https://news.web.nhk/newsweb/na/nd-20261208de88131",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88235",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88141"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88235"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-speaker-cassette/",
         "https://www.gizmodo.jp/article/2612-monitor-with-npu/",
         "https://www.gizmodo.jp/article/skydrive-sd05-window-seat/",
         "https://www.gizmodo.jp/article/glydcar-abandoned-rail-ev/",
@@ -719,8 +720,7 @@
         "https://www.gizmodo.jp/article/mountain-martial-arts_running_racing-wear/",
         "https://www.gizmodo.jp/article/iphone-duo-apple-case-review/",
         "https://www.gizmodo.jp/article/kela-icu-phishing-operator-infostealer/",
-        "https://www.gizmodo.jp/article/2611-amazon-anker-100w-universalcharger/",
-        "https://www.gizmodo.jp/article/2612-amazon-price-history-feature/"
+        "https://www.gizmodo.jp/article/2611-amazon-anker-100w-universalcharger/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
