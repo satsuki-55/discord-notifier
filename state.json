@@ -119,6 +119,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#1",
         "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#1",
         "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#0",
         "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#0",
@@ -317,10 +318,10 @@
         "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo#1",
         "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo#0",
         "https://www.bbc.co.uk/news/videos/cx24e80149deo#1",
-        "https://www.bbc.co.uk/news/articles/ckregpzn3572o#1",
-        "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko#1"
+        "https://www.bbc.co.uk/news/articles/ckregpzn3572o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89846",
         "https://news.web.nhk/newsweb/na/nd-20261210de89829",
         "https://news.web.nhk/newsweb/na/nd-20261210de89842",
         "https://news.web.nhk/newsweb/na/nd-20261210de89824",
@@ -519,10 +520,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88529",
         "https://news.web.nhk/newsweb/na/nd-20261208de88390",
         "https://news.web.nhk/newsweb/na/nd-20261208de88408",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88373",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88440"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88373"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-fujifilm-x-t6-release-date/",
         "https://www.gizmodo.jp/article/2612-garmin-fenix-9-review/",
         "https://www.gizmodo.jp/article/keychron-c3-pro-trackball-impression/",
         "https://www.gizmodo.jp/article/2612-neuralink-gta6-brain-chip-play/",
@@ -721,8 +722,7 @@
         "https://www.gizmodo.jp/article/kokuyo_campus-note_artists_collaboration/",
         "https://www.gizmodo.jp/article/2612-muji-bento-box-review/",
         "https://www.gizmodo.jp/article/2612-fire-tv-stick-sale-3980/",
-        "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
-        "https://www.gizmodo.jp/article/2612-persona-4-revival-ps5-discount/"
+        "https://www.gizmodo.jp/article/2612-muse-spaces-guide/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
