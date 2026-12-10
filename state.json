@@ -319,6 +319,8 @@
         "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89371",
+        "https://news.web.nhk/newsweb/na/nd-20261210de89402",
         "https://news.web.nhk/newsweb/na/nd-20261210de89523",
         "https://news.web.nhk/newsweb/na/nd-20261210de89522",
         "https://news.web.nhk/newsweb/na/nd-20261210de89506",
@@ -516,11 +518,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88140",
         "https://news.web.nhk/newsweb/na/nd-20261208de88127",
         "https://news.web.nhk/newsweb/na/nd-20261208de88082",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88105",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88104",
-        "https://news.web.nhk/newsweb/na/nd-20261207de88005"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88105"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-realbotix-series-1-humanoid-ai-robot/",
         "https://www.gizmodo.jp/article/2612-instagram-tv-app-japan/",
         "https://www.gizmodo.jp/article/2612-nvidia-ceo-jensen-huang-salary-1-dollar/",
         "https://www.gizmodo.jp/article/2612-suzuki-flying-car-ev-2040/",
@@ -719,8 +720,7 @@
         "https://www.gizmodo.jp/article/2612-daiso-hook-belt-carabiner/",
         "https://www.gizmodo.jp/article/2612-super-el-nino-atmospheric-river-california/",
         "https://www.gizmodo.jp/article/ecoflow-rapid5000-power-bank/",
-        "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone/",
-        "https://www.gizmodo.jp/article/skylrk-justin-bieber-wired-earphones/"
+        "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
