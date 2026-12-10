@@ -117,6 +117,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo#1",
         "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#0",
         "https://www.bbc.co.uk/news/videos/c6x201w832edo#0",
         "https://www.bbc.co.uk/news/articles/ck987mpr504do#0",
@@ -315,8 +316,7 @@
         "https://www.bbc.co.uk/news/articles/cj5y177legd0o#1",
         "https://www.bbc.co.uk/news/articles/cmn503dlkgezo#1",
         "https://www.bbc.co.uk/news/articles/ck987mpr504do#1",
-        "https://www.bbc.co.uk/news/videos/cx24e80149deo#0",
-        "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#1"
+        "https://www.bbc.co.uk/news/videos/cx24e80149deo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261210de89371",
@@ -521,6 +521,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88105"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-nyt-sues-spacexsi-copyright-infringement/",
+        "https://www.gizmodo.jp/article/2612-self-charging-drone/",
         "https://www.gizmodo.jp/article/2612-macbook-neo-review/",
         "https://www.gizmodo.jp/article/2612-xiaomi-ai-glasses-pro-smart-glasses/",
         "https://www.gizmodo.jp/article/2612-realbotix-series-1-humanoid-ai-robot/",
@@ -718,9 +720,7 @@
         "https://www.gizmodo.jp/article/business-semi-order-backpack-review/",
         "https://www.gizmodo.jp/article/2612-mercedes-benz-meta-smart-glasses/",
         "https://www.gizmodo.jp/article/2611-apple-watch-series-12-amazon-sale/",
-        "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/",
-        "https://www.gizmodo.jp/article/2612-daiso-hook-belt-carabiner/",
-        "https://www.gizmodo.jp/article/2612-super-el-nino-atmospheric-river-california/"
+        "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
