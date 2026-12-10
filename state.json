@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89826",
         "https://news.web.nhk/newsweb/na/nd-20261210de89816",
         "https://news.web.nhk/newsweb/na/nd-20261210de89415",
         "https://news.web.nhk/newsweb/na/nd-20261210de89811",
@@ -519,10 +520,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88473",
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261208de88176",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88411",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88414"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88411"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/keychron-c3-pro-trackball-impression/",
         "https://www.gizmodo.jp/article/2612-neuralink-gta6-brain-chip-play/",
         "https://www.gizmodo.jp/article/2612-roman-space-telescope-first-images/",
         "https://www.gizmodo.jp/article/2612-nothing-ear-note-ai-device/",
@@ -721,8 +722,7 @@
         "https://www.gizmodo.jp/article/2612-fire-tv-stick-sale-3980/",
         "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
         "https://www.gizmodo.jp/article/2612-persona-4-revival-ps5-discount/",
-        "https://www.gizmodo.jp/article/2612-ugreen-finetrack-mini-duo-2/",
-        "https://www.gizmodo.jp/article/2612-keychron-orca-echo-normal-profile/"
+        "https://www.gizmodo.jp/article/2612-ugreen-finetrack-mini-duo-2/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
