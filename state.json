@@ -119,6 +119,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o#1",
         "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#0",
         "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo#0",
         "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo#0",
@@ -317,10 +318,12 @@
         "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo#1",
         "https://www.bbc.co.uk/news/articles/c3n0lpe572geo#1",
         "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo#0",
-        "https://www.bbc.co.uk/news/articles/cmkgkpzrkxv5o#1",
-        "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo#0"
+        "https://www.bbc.co.uk/news/articles/cmkgkpzrkxv5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89869",
+        "https://news.web.nhk/newsweb/na/nd-20261208de88599",
+        "https://news.web.nhk/newsweb/na/nd-20261210de89860",
         "https://news.web.nhk/newsweb/na/nd-20261210de89867",
         "https://news.web.nhk/newsweb/na/nd-20261210de89854",
         "https://news.web.nhk/newsweb/na/nd-20261208de88326",
@@ -517,10 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88627",
         "https://news.web.nhk/newsweb/na/nd-20261208de88634",
         "https://news.web.nhk/newsweb/na/nd-20261208de88631",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88512",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88507",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88616",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88599"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88512"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-marvel-ai-future-kevin-feige/",
