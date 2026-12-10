@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cqy4j193jz18o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89784",
         "https://news.web.nhk/newsweb/na/nd-20261210de89724",
         "https://news.web.nhk/newsweb/na/nd-20261210de89778",
         "https://news.web.nhk/newsweb/na/nd-20261210de89745",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88340",
         "https://news.web.nhk/newsweb/na/nd-20261208de88332",
         "https://news.web.nhk/newsweb/na/nd-20261208de88297",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88292",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88306"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88292"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/torras-flasheye-dot-new-colors/",
