@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89794",
         "https://news.web.nhk/newsweb/na/nd-20261210de89786",
         "https://news.web.nhk/newsweb/na/nd-20261210de89722",
         "https://news.web.nhk/newsweb/na/nd-20261210de89784",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88415",
         "https://news.web.nhk/newsweb/na/nd-20261208de88330",
         "https://news.web.nhk/newsweb/na/nd-20261111de73969",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88340",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88332"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88340"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/hybex_hx-lends-v2_review/",
