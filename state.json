@@ -119,6 +119,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#1",
         "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo#1",
         "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o#1",
         "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo#0",
@@ -317,10 +318,10 @@
         "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo#0",
         "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo#1",
         "https://www.bbc.co.uk/news/videos/cm1742ewy0x0o#1",
-        "https://www.bbc.co.uk/news/articles/cq0742k85kz9o#1",
-        "https://www.bbc.co.uk/news/articles/cq0742k85kz9o#0"
+        "https://www.bbc.co.uk/news/articles/cq0742k85kz9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89881",
         "https://news.web.nhk/newsweb/na/nd-20261210de89884",
         "https://news.web.nhk/newsweb/na/nd-20261210de89869",
         "https://news.web.nhk/newsweb/na/nd-20261208de88599",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88619",
         "https://news.web.nhk/newsweb/na/nd-20261208de88308",
         "https://news.web.nhk/newsweb/na/nd-20261208de88627",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88634",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88631"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88634"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-dont-take-seashells-from-beach/",
