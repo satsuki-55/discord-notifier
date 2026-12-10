@@ -319,6 +319,7 @@
         "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89619",
         "https://news.web.nhk/newsweb/na/nd-20261210de89623",
         "https://news.web.nhk/newsweb/na/nd-20261210de89606",
         "https://news.web.nhk/newsweb/na/nd-20261210de89442",
@@ -517,8 +518,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88235",
         "https://news.web.nhk/newsweb/na/nd-20261208de88141",
         "https://news.web.nhk/newsweb/na/nd-20261208de88232",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88142",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88226"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88142"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-monitor-with-npu/",
