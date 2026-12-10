@@ -117,6 +117,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c84gnypv12qxo#0",
         "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo#0",
         "https://www.bbc.co.uk/news/articles/cvlyjxkx377go#0",
         "https://www.bbc.co.uk/news/videos/c6x201w832edo#1",
@@ -315,10 +316,10 @@
         "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#0",
         "https://www.bbc.co.uk/news/articles/cwm25d75l8gro#0",
         "https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o#1",
-        "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o#0",
-        "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo#0"
+        "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89675",
         "https://news.web.nhk/newsweb/na/nd-20261210de89651",
         "https://news.web.nhk/newsweb/na/nd-20261210de89646",
         "https://news.web.nhk/newsweb/na/nd-20261210de89618",
@@ -517,8 +518,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86659",
         "https://news.web.nhk/newsweb/na/nd-20261208de88274",
         "https://news.web.nhk/newsweb/na/nd-20261208de88267",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88131",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88235"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88131"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-speaker-cassette/",
