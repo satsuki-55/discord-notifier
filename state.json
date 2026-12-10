@@ -319,6 +319,8 @@
         "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89666",
+        "https://news.web.nhk/newsweb/na/nd-20261210de89650",
         "https://news.web.nhk/newsweb/na/nd-20261210de89435",
         "https://news.web.nhk/newsweb/na/nd-20261210de89675",
         "https://news.web.nhk/newsweb/na/nd-20261210de89651",
@@ -516,9 +518,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88280",
         "https://news.web.nhk/newsweb/na/nd-20261208de88293",
         "https://news.web.nhk/newsweb/na/nd-20261208de88275",
-        "https://news.web.nhk/newsweb/na/nd-20261205de86659",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88274",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88267"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86659"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-retro-combo-yellow/",
