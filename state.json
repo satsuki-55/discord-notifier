@@ -119,6 +119,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0",
         "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo#0",
         "https://www.bbc.co.uk/news/articles/c5m2lppz194no#1",
         "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#1",
@@ -317,10 +318,11 @@
         "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o#1",
         "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o#0",
         "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo#0",
-        "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo#1",
-        "https://www.bbc.co.uk/news/articles/cqy4j193jz18o#0"
+        "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89786",
+        "https://news.web.nhk/newsweb/na/nd-20261210de89722",
         "https://news.web.nhk/newsweb/na/nd-20261210de89784",
         "https://news.web.nhk/newsweb/na/nd-20261210de89724",
         "https://news.web.nhk/newsweb/na/nd-20261210de89778",
@@ -518,11 +520,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88330",
         "https://news.web.nhk/newsweb/na/nd-20261111de73969",
         "https://news.web.nhk/newsweb/na/nd-20261208de88340",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88332",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88297",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88292"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88332"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/hybex_hx-lends-v2_review/",
         "https://www.gizmodo.jp/article/torras-flasheye-dot-new-colors/",
         "https://www.gizmodo.jp/article/3coins_gaming-gear_infinity-mirror_headphone/",
         "https://www.gizmodo.jp/article/2612-ugreen-160w-5port-charger/",
@@ -721,8 +722,7 @@
         "https://www.gizmodo.jp/article/2612-keys-to-go-2-review/",
         "https://www.gizmodo.jp/article/2612-amazon-salad-spinner-review/",
         "https://www.gizmodo.jp/article/2612-redox-flow-battery-switzerland/",
-        "https://www.gizmodo.jp/article/2612-uniball-zento-3color-pen-review/",
-        "https://www.gizmodo.jp/article/microsoft-ugly-christmas-sweater-2026/"
+        "https://www.gizmodo.jp/article/2612-uniball-zento-3color-pen-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
@@ -833,6 +833,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "mll145Go4qU",
         "UpHcrbcWR3Q",
         "NRkg0rmkQck",
         "nKPf218Cx2o",
