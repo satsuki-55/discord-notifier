@@ -119,6 +119,11 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#0",
+        "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#0",
+        "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#0",
+        "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#1",
+        "https://www.bbc.co.uk/news/articles/cvlyjxkx377go#1",
         "https://www.bbc.co.uk/news/articles/c69vw2ek217do#0",
         "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#0",
         "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#1",
@@ -313,12 +318,7 @@
         "https://www.bbc.co.uk/news/videos/cx24e80149deo#1",
         "https://www.bbc.co.uk/news/articles/ckregpzn3572o#1",
         "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko#1",
-        "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo#0",
-        "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo#1",
-        "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo#1",
-        "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo#1",
-        "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo#1",
-        "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko#1"
+        "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261210de89824",
@@ -523,6 +523,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86700"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-garmin-fenix-9-review/",
         "https://www.gizmodo.jp/article/keychron-c3-pro-trackball-impression/",
         "https://www.gizmodo.jp/article/2612-neuralink-gta6-brain-chip-play/",
         "https://www.gizmodo.jp/article/2612-roman-space-telescope-first-images/",
@@ -721,8 +722,7 @@
         "https://www.gizmodo.jp/article/2612-muji-bento-box-review/",
         "https://www.gizmodo.jp/article/2612-fire-tv-stick-sale-3980/",
         "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
-        "https://www.gizmodo.jp/article/2612-persona-4-revival-ps5-discount/",
-        "https://www.gizmodo.jp/article/2612-ugreen-finetrack-mini-duo-2/"
+        "https://www.gizmodo.jp/article/2612-persona-4-revival-ps5-discount/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
