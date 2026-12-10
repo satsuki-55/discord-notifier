@@ -119,6 +119,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#0",
+        "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o#1",
+        "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#1",
         "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#0",
         "https://www.bbc.co.uk/news/articles/cw772ynrdl03o#1",
         "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0",
@@ -315,12 +318,10 @@
         "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o#0",
         "https://www.bbc.co.uk/news/articles/cm98xr4gp332o#0",
         "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o#1",
-        "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o#0",
-        "https://www.bbc.co.uk/news/articles/cj5y177legd0o#0",
-        "https://www.bbc.co.uk/news/articles/cw23j99l87y8o#1",
-        "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o#1"
+        "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89816",
         "https://news.web.nhk/newsweb/na/nd-20261210de89415",
         "https://news.web.nhk/newsweb/na/nd-20261210de89811",
         "https://news.web.nhk/newsweb/na/nd-20261210de89798",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261205de86700",
         "https://news.web.nhk/newsweb/na/nd-20261208de88176",
         "https://news.web.nhk/newsweb/na/nd-20261208de88411",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88414",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88415"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88414"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-neuralink-gta6-brain-chip-play/",
