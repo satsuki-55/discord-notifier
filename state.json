@@ -119,6 +119,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cxvg2mq375leo#1",
         "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o#0",
         "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#1",
         "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#1",
@@ -317,10 +318,10 @@
         "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo#0",
         "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo#1",
         "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo#1",
-        "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo#0",
-        "https://www.bbc.co.uk/news/videos/cx24e80149deo#1"
+        "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89849",
         "https://news.web.nhk/newsweb/na/nd-20261208de88371",
         "https://news.web.nhk/newsweb/na/nd-20261210de89846",
         "https://news.web.nhk/newsweb/na/nd-20261210de89829",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88477",
         "https://news.web.nhk/newsweb/na/nd-20261208de88515",
         "https://news.web.nhk/newsweb/na/nd-20261208de88529",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88390",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88408"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88390"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-fujifilm-x-t6-release-date/",
