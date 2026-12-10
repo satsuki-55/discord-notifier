@@ -317,6 +317,7 @@
         "https://www.bbc.co.uk/news/articles/ck987mpr504do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89448",
         "https://news.web.nhk/newsweb/na/nd-20261210de89460",
         "https://news.web.nhk/newsweb/na/nd-20261210de89457",
         "https://news.web.nhk/newsweb/na/nd-20261210de89395",
@@ -515,8 +516,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88072",
         "https://news.web.nhk/newsweb/na/nd-20261208de88089",
         "https://news.web.nhk/newsweb/na/nd-20261130de83672",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88088",
-        "https://news.web.nhk/newsweb/na/nd-20261207de88062"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88088"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-artificial-muscle-earthworm-robot/",
