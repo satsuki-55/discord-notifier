@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89925",
         "https://news.web.nhk/newsweb/na/nd-20261211de89924",
         "https://news.web.nhk/newsweb/na/nd-20261210de89782",
         "https://news.web.nhk/newsweb/na/nd-20261211de89920",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88609",
         "https://news.web.nhk/newsweb/na/nd-20261209de88707",
         "https://news.web.nhk/newsweb/na/nd-20261209de88742",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88698",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88701"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88698"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-kodak-microfilm-500-years-preservation/",
