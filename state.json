@@ -321,6 +321,8 @@
         "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89964",
+        "https://news.web.nhk/newsweb/na/nd-20261211de89968",
         "https://news.web.nhk/newsweb/na/nd-20261211de89933",
         "https://news.web.nhk/newsweb/na/nd-20261211de89960",
         "https://news.web.nhk/newsweb/na/nd-20261211de89953",
@@ -518,9 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88734",
         "https://news.web.nhk/newsweb/na/nd-20261209de88728",
         "https://news.web.nhk/newsweb/na/nd-20261209de88729",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88741",
-        "https://news.web.nhk/newsweb/na/nd-20261206de87062",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88726"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88741"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-kokuyo-ingcloud-work-chair/",
