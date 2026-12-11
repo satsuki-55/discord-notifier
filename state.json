@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89962",
         "https://news.web.nhk/newsweb/na/nd-20261211de90024",
         "https://news.web.nhk/newsweb/na/nd-20261211de89963",
         "https://news.web.nhk/newsweb/na/nd-20261211de89964",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88752",
         "https://news.web.nhk/newsweb/na/nd-20261209de88750",
         "https://news.web.nhk/newsweb/na/nd-20261209de88736",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88734",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88728"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88734"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-jbl-ai-speaker-stem-separation/",
