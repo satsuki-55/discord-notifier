@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90102",
         "https://news.web.nhk/newsweb/na/nd-20261211de90100",
         "https://news.web.nhk/newsweb/na/nd-20261211de90086",
         "https://news.web.nhk/newsweb/na/nd-20261211de89956",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88762",
         "https://news.web.nhk/newsweb/na/nd-20261209de88808",
         "https://news.web.nhk/newsweb/na/nd-20261209de88790",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88760",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88753"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88760"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-ai-agent-app-store/",
