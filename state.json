@@ -123,6 +123,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo#1",
+        "https://www.bbc.co.uk/news/articles/cw143yg8x843o#1",
         "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#1",
         "https://www.bbc.co.uk/news/articles/cmn0d778rdxro#0",
         "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo#1",
@@ -320,11 +322,10 @@
         "https://www.bbc.co.uk/news/articles/cr8943k4890lo#0",
         "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#1",
         "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#0",
-        "https://www.bbc.co.uk/news/articles/c6702vg5qp59o#1",
-        "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo#1",
-        "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#0"
+        "https://www.bbc.co.uk/news/articles/c6702vg5qp59o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de89068",
         "https://news.web.nhk/newsweb/na/nd-20261211de90429",
         "https://news.web.nhk/newsweb/na/nd-20261111de74038",
         "https://news.web.nhk/newsweb/na/nd-20261211de90420",
@@ -523,8 +524,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88967",
         "https://news.web.nhk/newsweb/na/nd-20261209de89086",
         "https://news.web.nhk/newsweb/na/nd-20261209de89085",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89077",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89070"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89077"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ai-characterization-google-minis/",
