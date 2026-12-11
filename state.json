@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90006",
         "https://news.web.nhk/newsweb/na/nd-20261211de90102",
         "https://news.web.nhk/newsweb/na/nd-20261211de90100",
         "https://news.web.nhk/newsweb/na/nd-20261211de90086",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88841",
         "https://news.web.nhk/newsweb/na/nd-20261209de88762",
         "https://news.web.nhk/newsweb/na/nd-20261209de88808",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88790",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88760"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88790"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-2027-eto-g-shock-blue-sheep/",
