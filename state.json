@@ -123,6 +123,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm782y0v445do#1",
+        "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o#1",
         "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo#1",
         "https://www.bbc.co.uk/news/articles/cw143yg8x843o#1",
         "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#1",
@@ -320,9 +322,7 @@
         "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo#0",
         "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o#1",
         "https://www.bbc.co.uk/news/articles/cr8943k4890lo#0",
-        "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#1",
-        "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#0",
-        "https://www.bbc.co.uk/news/articles/c6702vg5qp59o#1"
+        "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261209de89068",
@@ -527,6 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89077"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/garmin_marq-gen3/",
         "https://www.gizmodo.jp/article/2612-ai-characterization-google-minis/",
         "https://www.gizmodo.jp/article/2612-kantan-sampler/",
         "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/",
@@ -725,8 +726,7 @@
         "https://www.gizmodo.jp/article/2612-winter-ice-cream-favorites/",
         "https://www.gizmodo.jp/article/2612-kioxia-microsd-128gb-amazon-black-friday/",
         "https://www.gizmodo.jp/article/2612-sabae-meganefuki-review/",
-        "https://www.gizmodo.jp/article/2612-muji-hot-sheet/",
-        "https://www.gizmodo.jp/article/2612-portable-power-station-solar-panel-set/"
+        "https://www.gizmodo.jp/article/2612-muji-hot-sheet/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
