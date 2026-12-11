@@ -325,6 +325,7 @@
         "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90455",
         "https://news.web.nhk/newsweb/na/nd-20261211de90446",
         "https://news.web.nhk/newsweb/na/nd-20261211de90439",
         "https://news.web.nhk/newsweb/na/nd-20261211de90436",
@@ -523,8 +524,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89102",
         "https://news.web.nhk/newsweb/na/nd-20261209de88970",
         "https://news.web.nhk/newsweb/na/nd-20261209de89091",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89032",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88967"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89032"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/",
