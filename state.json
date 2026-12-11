@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/articles/crx20e1vw5gno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90508",
         "https://news.web.nhk/newsweb/na/nd-20261211de90221",
         "https://news.web.nhk/newsweb/na/nd-20261111de74040",
         "https://news.web.nhk/newsweb/na/nd-20261212de90509",
@@ -524,8 +525,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89307",
         "https://news.web.nhk/newsweb/na/nd-20261210de89335",
         "https://news.web.nhk/newsweb/na/nd-20261210de89336",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89338",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89310"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89338"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-obsolete-media-museum/",
