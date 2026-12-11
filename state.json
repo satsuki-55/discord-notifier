@@ -119,6 +119,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#1",
         "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#0",
         "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o#0",
         "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo#1",
@@ -317,10 +318,10 @@
         "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo#0",
         "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo#1",
         "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo#0",
-        "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo#1",
-        "https://www.bbc.co.uk/news/articles/cwlympel47pjo#0"
+        "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90201",
         "https://news.web.nhk/newsweb/na/nd-20261211de90184",
         "https://news.web.nhk/newsweb/na/nd-20261211de90170",
         "https://news.web.nhk/newsweb/na/nd-20261211de90108",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88831",
         "https://news.web.nhk/newsweb/na/nd-20261209de88834",
         "https://news.web.nhk/newsweb/na/nd-20261209de88769",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88772",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88816"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88772"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/sonicware_elz-1-core/",
