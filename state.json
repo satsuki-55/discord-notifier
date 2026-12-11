@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90275",
         "https://news.web.nhk/newsweb/na/nd-20261211de90271",
         "https://news.web.nhk/newsweb/na/nd-20261211de90251",
         "https://news.web.nhk/newsweb/na/nd-20261211de90148",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88964",
         "https://news.web.nhk/newsweb/na/nd-20261209de88969",
         "https://news.web.nhk/newsweb/na/nd-20261209de88952",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88947",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88913"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88947"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nintendo-nes-minnesota-lottery-prototype/",
