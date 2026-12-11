@@ -119,6 +119,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmqj51yddq10o#1",
         "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o#0",
         "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo#1",
         "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o#1",
@@ -317,10 +318,10 @@
         "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o#0",
         "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#0",
         "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o#0",
-        "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#1",
-        "https://www.bbc.co.uk/news/articles/cr930x87qz7go#1"
+        "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89960",
         "https://news.web.nhk/newsweb/na/nd-20261211de89953",
         "https://news.web.nhk/newsweb/na/nd-20261211de89948",
         "https://news.web.nhk/newsweb/na/nd-20261211de89944",
@@ -519,10 +520,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88741",
         "https://news.web.nhk/newsweb/na/nd-20261206de87062",
         "https://news.web.nhk/newsweb/na/nd-20261209de88726",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88744",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88704"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88744"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-kokuyo-ingcloud-work-chair/",
         "https://www.gizmodo.jp/article/2612-maproom-line-yahoo/",
         "https://www.gizmodo.jp/article/2612-privacy-screen-pc-bag/",
         "https://www.gizmodo.jp/article/standard-products_mesh-pencase_gadget_pouch/",
@@ -721,8 +722,7 @@
         "https://www.gizmodo.jp/article/2612-sailor-robotics-box-printing/",
         "https://www.gizmodo.jp/article/2612-nvidia-spacex-ai-server-space/",
         "https://www.gizmodo.jp/article/2612-amazon-basic-emergency-escape-hammer/",
-        "https://www.gizmodo.jp/article/2612-beats-solo-buds-review/",
-        "https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/"
+        "https://www.gizmodo.jp/article/2612-beats-solo-buds-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
