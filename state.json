@@ -324,6 +324,7 @@
         "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90402",
         "https://news.web.nhk/newsweb/na/nd-20261211de90393",
         "https://news.web.nhk/newsweb/na/nd-20261211de90395",
         "https://news.web.nhk/newsweb/na/nd-20261211de90282",
@@ -522,8 +523,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89046",
         "https://news.web.nhk/newsweb/na/nd-20261209de89050",
         "https://news.web.nhk/newsweb/na/nd-20261209de89022",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89031",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89015"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89031"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/",
