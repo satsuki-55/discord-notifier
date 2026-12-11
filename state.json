@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/articles/cq8e083wdly0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90443",
         "https://news.web.nhk/newsweb/na/nd-20261211de90458",
         "https://news.web.nhk/newsweb/na/nd-20261211de90454",
         "https://news.web.nhk/newsweb/na/nd-20261211de90455",
@@ -524,10 +525,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89198",
         "https://news.web.nhk/newsweb/na/nd-20261209de89190",
         "https://news.web.nhk/newsweb/na/nd-20261209de89042",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89102",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88970"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89102"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/",
         "https://www.gizmodo.jp/article/ai_neuralese_communication/",
         "https://www.gizmodo.jp/article/wind-turbine-blade_waste_recycling/",
         "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/",
@@ -726,8 +727,7 @@
         "https://www.gizmodo.jp/article/2612-commodore-fiio-talkback-earphones/",
         "https://www.gizmodo.jp/article/2612-gentos-led-work-light-pet-bottle-lantern/",
         "https://www.gizmodo.jp/article/oripia-foldable-digital-piano-velocity/",
-        "https://www.gizmodo.jp/article/2612-ugreen-45w-5port-charger/",
-        "https://www.gizmodo.jp/article/2612-europe-data-centers-renewable-energy-impact/"
+        "https://www.gizmodo.jp/article/2612-ugreen-45w-5port-charger/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
