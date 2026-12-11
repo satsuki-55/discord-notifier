@@ -119,6 +119,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o#0",
+        "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo#1",
         "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o#1",
         "https://www.bbc.co.uk/news/articles/cmz742w13v29o#0",
         "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#0",
@@ -316,9 +318,7 @@
         "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo#0",
         "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo#1",
         "https://www.bbc.co.uk/news/articles/cwlympel47pjo#0",
-        "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o#1",
-        "https://www.bbc.co.uk/news/videos/cwx2e37m525lo#0",
-        "https://www.bbc.co.uk/news/articles/cqly4prvdv36o#1"
+        "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261211de90170",
@@ -523,6 +523,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88841"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/sonicware_elz-1-core/",
         "https://www.gizmodo.jp/article/bioshock-new-game-remake-judas/",
         "https://www.gizmodo.jp/article/billingham_leica_camera-bag/",
         "https://www.gizmodo.jp/article/2612-cainz-egg-stocker-storage/",
@@ -721,8 +722,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-drain-slime-remover-review/",
         "https://www.gizmodo.jp/article/2612-philips-moving-sound-100th-anniversary-audio/",
         "https://www.gizmodo.jp/article/2612-spigen-nano-pop-magfit-review/",
-        "https://www.gizmodo.jp/article/2612-tiny-house-boat-solar/",
-        "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-case200baginfp2sv-lnp/"
+        "https://www.gizmodo.jp/article/2612-tiny-house-boat-solar/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
