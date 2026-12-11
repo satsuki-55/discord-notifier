@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90086",
         "https://news.web.nhk/newsweb/na/nd-20261211de89956",
         "https://news.web.nhk/newsweb/na/nd-20261211de90076",
         "https://news.web.nhk/newsweb/na/nd-20261211de90032",
@@ -519,10 +520,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88790",
         "https://news.web.nhk/newsweb/na/nd-20261209de88760",
         "https://news.web.nhk/newsweb/na/nd-20261209de88753",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88749",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88752"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88749"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-apple-ai-agent-app-store/",
         "https://www.gizmodo.jp/article/google_opt-out_ai-training_search_history/",
         "https://www.gizmodo.jp/article/2612-japan-data-breach-surge-2026/",
         "https://www.gizmodo.jp/article/chatgpt-codex-water-electricity-use/",
@@ -721,8 +722,7 @@
         "https://www.gizmodo.jp/article/2612-google-spirit-airlines-data-acquisition/",
         "https://www.gizmodo.jp/article/2612-jwst-most-distant-galaxy-mom-z14/",
         "https://www.gizmodo.jp/article/new_egg-eating-snake_species/",
-        "https://www.gizmodo.jp/article/climate_change_submarine_cable-risk/",
-        "https://www.gizmodo.jp/article/2612-low-wattage-fan-heater-portable-power/"
+        "https://www.gizmodo.jp/article/climate_change_submarine_cable-risk/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
