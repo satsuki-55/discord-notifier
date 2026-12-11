@@ -325,6 +325,7 @@
         "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90439",
         "https://news.web.nhk/newsweb/na/nd-20261211de90436",
         "https://news.web.nhk/newsweb/na/nd-20261209de89068",
         "https://news.web.nhk/newsweb/na/nd-20261211de90429",
@@ -523,10 +524,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89091",
         "https://news.web.nhk/newsweb/na/nd-20261209de89032",
         "https://news.web.nhk/newsweb/na/nd-20261209de88967",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89086",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89085"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89086"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/roborock_saros-20-flow_review/",
         "https://www.gizmodo.jp/article/garmin_marq-gen3/",
         "https://www.gizmodo.jp/article/2612-ai-characterization-google-minis/",
         "https://www.gizmodo.jp/article/2612-kantan-sampler/",
@@ -725,8 +726,7 @@
         "https://www.gizmodo.jp/article/2612-europe-data-centers-renewable-energy-impact/",
         "https://www.gizmodo.jp/article/2612-winter-ice-cream-favorites/",
         "https://www.gizmodo.jp/article/2612-kioxia-microsd-128gb-amazon-black-friday/",
-        "https://www.gizmodo.jp/article/2612-sabae-meganefuki-review/",
-        "https://www.gizmodo.jp/article/2612-muji-hot-sheet/"
+        "https://www.gizmodo.jp/article/2612-sabae-meganefuki-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
