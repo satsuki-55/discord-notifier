@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90482",
         "https://news.web.nhk/newsweb/na/nd-20261212de90492",
         "https://news.web.nhk/newsweb/na/nd-20261212de90493",
         "https://news.web.nhk/newsweb/na/nd-20261212de90505",
@@ -524,8 +525,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89296",
         "https://news.web.nhk/newsweb/na/nd-20261209de89293",
         "https://news.web.nhk/newsweb/na/nd-20261209de89291",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89290",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89279"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89290"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/",
