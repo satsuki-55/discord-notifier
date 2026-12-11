@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90076",
         "https://news.web.nhk/newsweb/na/nd-20261211de90032",
         "https://news.web.nhk/newsweb/na/nd-20261211de89962",
         "https://news.web.nhk/newsweb/na/nd-20261211de90024",
@@ -519,8 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88753",
         "https://news.web.nhk/newsweb/na/nd-20261209de88749",
         "https://news.web.nhk/newsweb/na/nd-20261209de88752",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88750",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88736"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88750"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-mt-fuji-eruption-datacenter-protection/",
