@@ -321,6 +321,9 @@
         "https://www.bbc.co.uk/news/articles/cwlympel47pjo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90251",
+        "https://news.web.nhk/newsweb/na/nd-20261211de90148",
+        "https://news.web.nhk/newsweb/na/nd-20261211de90236",
         "https://news.web.nhk/newsweb/na/nd-20261211de90260",
         "https://news.web.nhk/newsweb/na/nd-20261211de90247",
         "https://news.web.nhk/newsweb/na/nd-20261211de90242",
@@ -517,10 +520,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88952",
         "https://news.web.nhk/newsweb/na/nd-20261209de88947",
         "https://news.web.nhk/newsweb/na/nd-20261209de88913",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88934",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88931",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88929",
-        "https://news.web.nhk/newsweb/na/nd-20261207de87413"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88934"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global/",
