@@ -324,6 +324,7 @@
         "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90414",
         "https://news.web.nhk/newsweb/na/nd-20261211de89975",
         "https://news.web.nhk/newsweb/na/nd-20261211de90402",
         "https://news.web.nhk/newsweb/na/nd-20261211de90393",
@@ -522,10 +523,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89070",
         "https://news.web.nhk/newsweb/na/nd-20261209de89068",
         "https://news.web.nhk/newsweb/na/nd-20261209de89046",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89050",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89022"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89050"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-kantan-sampler/",
         "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/",
         "https://www.gizmodo.jp/article/2612-gizmodo-editor-work-style_pro-w930/",
         "https://www.gizmodo.jp/article/nintendo-nes-minnesota-lottery-prototype/",
@@ -724,8 +725,7 @@
         "https://www.gizmodo.jp/article/2612-sabae-meganefuki-review/",
         "https://www.gizmodo.jp/article/2612-muji-hot-sheet/",
         "https://www.gizmodo.jp/article/2612-portable-power-station-solar-panel-set/",
-        "https://www.gizmodo.jp/article/2612-sennheiser-ie-200-sale/",
-        "https://www.gizmodo.jp/article/2612-bitplay-foldable-crossbody-shopping-bag-review/"
+        "https://www.gizmodo.jp/article/2612-sennheiser-ie-200-sale/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
