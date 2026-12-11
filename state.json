@@ -123,6 +123,11 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cr8943k4890lo#0",
+        "https://www.bbc.co.uk/news/articles/cm782y0v445do#0",
+        "https://www.bbc.co.uk/news/articles/cm894225d17zo#0",
+        "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#0",
+        "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo#1",
         "https://www.bbc.co.uk/news/articles/cm782y0v445do#1",
         "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o#1",
         "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo#1",
@@ -317,14 +322,10 @@
         "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go#1",
         "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o#1",
         "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go#0",
-        "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo#1",
-        "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo#1",
-        "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo#0",
-        "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o#1",
-        "https://www.bbc.co.uk/news/articles/cr8943k4890lo#0",
-        "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#1"
+        "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90446",
         "https://news.web.nhk/newsweb/na/nd-20261211de90439",
         "https://news.web.nhk/newsweb/na/nd-20261211de90436",
         "https://news.web.nhk/newsweb/na/nd-20261209de89068",
@@ -523,8 +524,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88970",
         "https://news.web.nhk/newsweb/na/nd-20261209de89091",
         "https://news.web.nhk/newsweb/na/nd-20261209de89032",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88967",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89086"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88967"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/roborock_saros-20-flow_review/",
