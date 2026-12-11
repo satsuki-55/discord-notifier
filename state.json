@@ -321,6 +321,7 @@
         "https://www.bbc.co.uk/news/articles/cwlympel47pjo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90242",
         "https://news.web.nhk/newsweb/na/nd-20261211de90250",
         "https://news.web.nhk/newsweb/na/nd-20261211de90189",
         "https://news.web.nhk/newsweb/na/nd-20261211de90192",
@@ -519,10 +520,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de88929",
         "https://news.web.nhk/newsweb/na/nd-20261207de87413",
         "https://news.web.nhk/newsweb/na/nd-20261209de88919",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88908",
-        "https://news.web.nhk/newsweb/na/nd-20261209de88896"
+        "https://news.web.nhk/newsweb/na/nd-20261209de88908"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global/",
+        "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/",
         "https://www.gizmodo.jp/article/2612-arabic-yamato-stamp-glue/",
         "https://www.gizmodo.jp/article/sonicware_elz-1-core/",
         "https://www.gizmodo.jp/article/bioshock-new-game-remake-judas/",
@@ -720,9 +722,7 @@
         "https://www.gizmodo.jp/article/2612-ai-cryptography-vulnerability-anthropic-openai/",
         "https://www.gizmodo.jp/article/2612-anker-eufy-robot-vacuum-omni-e35-review/",
         "https://www.gizmodo.jp/article/2612-intermittent-fasting-no-effect-weight-loss/",
-        "https://www.gizmodo.jp/article/2612-amazon-drain-slime-remover-review/",
-        "https://www.gizmodo.jp/article/2612-philips-moving-sound-100th-anniversary-audio/",
-        "https://www.gizmodo.jp/article/2612-spigen-nano-pop-magfit-review/"
+        "https://www.gizmodo.jp/article/2612-amazon-drain-slime-remover-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "WW7anoG4LNU",
