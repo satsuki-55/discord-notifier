@@ -125,6 +125,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6e9k73r9243o#1",
         "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o#1",
         "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#1",
         "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#0",
@@ -323,10 +324,10 @@
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0",
         "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo#0",
         "https://www.bbc.co.uk/news/articles/c5m2lppz194no#1",
-        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#1",
-        "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o#1"
+        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90668",
         "https://news.web.nhk/newsweb/na/nd-20261212de90654",
         "https://news.web.nhk/newsweb/na/nd-20261212de90646",
         "https://news.web.nhk/newsweb/na/nd-20261212de90642",
@@ -525,8 +526,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89362",
         "https://news.web.nhk/newsweb/na/nd-20261210de89360",
         "https://news.web.nhk/newsweb/na/nd-20261210de89354",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89353",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89351"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89353"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/millet_intense-safe-and-warm-jkt_review/",
@@ -848,6 +848,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "fKWa_RthcBU",
         "QN6iYG1T9_Y",
         "-iMQZoxLaL8",
         "mll145Go4qU",
