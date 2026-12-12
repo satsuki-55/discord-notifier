@@ -328,6 +328,7 @@
         "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90656",
         "https://news.web.nhk/newsweb/na/nd-20261212de90680",
         "https://news.web.nhk/newsweb/na/nd-20261212de90681",
         "https://news.web.nhk/newsweb/na/nd-20261212de90678",
@@ -526,10 +527,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89460",
         "https://news.web.nhk/newsweb/na/nd-20261210de89457",
         "https://news.web.nhk/newsweb/na/nd-20261210de89395",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89377",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89367"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89377"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-fureroute-accessible-toilet-tech/",
+        "https://www.gizmodo.jp/article/2612-apple-homeview-robot-arm-2027/",
         "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review/",
         "https://www.gizmodo.jp/article/2612-mars-odyssey-mission-ends-after-25-years/",
         "https://www.gizmodo.jp/article/the-man-behind-windows-xps-iconic-wallpaper-dies-at-84/",
@@ -727,9 +729,7 @@
         "https://www.gizmodo.jp/article/2612-mitsubishi-tokufastbot-guinness-record/",
         "https://www.gizmodo.jp/article/2612-nsa-requests-ai-firms-halt-crypto-research/",
         "https://www.gizmodo.jp/article/2612-vixion2-autofocus-glasses/",
-        "https://www.gizmodo.jp/article/tapo-c665g-kit-security-camera-sale/",
-        "https://www.gizmodo.jp/article/satellite-remote-surgery-saroa/",
-        "https://www.gizmodo.jp/article/lego-playstation-brickstation/"
+        "https://www.gizmodo.jp/article/tapo-c665g-kit-security-camera-sale/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
