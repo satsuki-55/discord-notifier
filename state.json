@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/articles/crp3eppdy9dgo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90607",
         "https://news.web.nhk/newsweb/na/nd-20261212de90581",
         "https://news.web.nhk/newsweb/na/nd-20261212de90560",
         "https://news.web.nhk/newsweb/na/nd-20261212de90551",
@@ -524,8 +525,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89321",
         "https://news.web.nhk/newsweb/na/nd-20261210de89334",
         "https://news.web.nhk/newsweb/na/nd-20261210de89347",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89314",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89325"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89314"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ai_manhattan_3d_reconstruction/",
