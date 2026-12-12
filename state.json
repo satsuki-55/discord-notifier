@@ -328,6 +328,7 @@
         "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90714",
         "https://news.web.nhk/newsweb/na/nd-20261212de90702",
         "https://news.web.nhk/newsweb/na/nd-20261212de90696",
         "https://news.web.nhk/newsweb/na/nd-20261212de90698",
@@ -526,8 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89467",
         "https://news.web.nhk/newsweb/na/nd-20261210de89439",
         "https://news.web.nhk/newsweb/na/nd-20261210de89463",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89448",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89460"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89448"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-three-gorges-dam-slows-earth-rotation/",
