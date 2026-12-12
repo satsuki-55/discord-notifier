@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90654",
         "https://news.web.nhk/newsweb/na/nd-20261212de90646",
         "https://news.web.nhk/newsweb/na/nd-20261212de90642",
         "https://news.web.nhk/newsweb/na/nd-20261212de90639",
@@ -524,8 +525,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89360",
         "https://news.web.nhk/newsweb/na/nd-20261210de89354",
         "https://news.web.nhk/newsweb/na/nd-20261210de89353",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89351",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89350"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89351"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iclever-folding-keyboard/",
