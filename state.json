@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/articles/c84gnypv12qxo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90639",
         "https://news.web.nhk/newsweb/na/nd-20261212de90526",
         "https://news.web.nhk/newsweb/na/nd-20261212de90612",
         "https://news.web.nhk/newsweb/na/nd-20261212de90607",
@@ -524,8 +525,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89351",
         "https://news.web.nhk/newsweb/na/nd-20261210de89350",
         "https://news.web.nhk/newsweb/na/nd-20261209de89108",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89321",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89334"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89321"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nasa_viper_moon_rover_wheel_stolen/",
