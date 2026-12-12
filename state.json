@@ -326,6 +326,8 @@
         "https://www.bbc.co.uk/news/videos/c6x201w832edo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90543",
+        "https://news.web.nhk/newsweb/na/nd-20261212de90532",
         "https://news.web.nhk/newsweb/na/nd-20261212de90540",
         "https://news.web.nhk/newsweb/na/nd-20261212de90528",
         "https://news.web.nhk/newsweb/na/nd-20261212de90517",
@@ -523,11 +525,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89325",
         "https://news.web.nhk/newsweb/na/nd-20261210de89332",
         "https://news.web.nhk/newsweb/na/nd-20261209de89322",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89346",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89342",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89340"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89346"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/heritage_nuptse-bootie_the-north-face/",
         "https://www.gizmodo.jp/article/2612-bon-moment-storage-box/",
         "https://www.gizmodo.jp/article/tower-records-cd-player/",
         "https://www.gizmodo.jp/article/fender_audio-mix_modular_headphones/",
@@ -726,8 +727,7 @@
         "https://www.gizmodo.jp/article/2612-new-tardigrade-species-discovered/",
         "https://www.gizmodo.jp/article/2611-ai-hacking-security-cloud/",
         "https://www.gizmodo.jp/article/2612-super-el-nino-california-dairy-manure-flood-risk/",
-        "https://www.gizmodo.jp/article/android-malware-pre-installed/",
-        "https://www.gizmodo.jp/article/2612-yamazen-folding-desk/"
+        "https://www.gizmodo.jp/article/android-malware-pre-installed/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
