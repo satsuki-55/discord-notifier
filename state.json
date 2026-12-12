@@ -328,6 +328,7 @@
         "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90698",
         "https://news.web.nhk/newsweb/na/nd-20261212de90656",
         "https://news.web.nhk/newsweb/na/nd-20261212de90680",
         "https://news.web.nhk/newsweb/na/nd-20261212de90681",
@@ -526,8 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89448",
         "https://news.web.nhk/newsweb/na/nd-20261210de89460",
         "https://news.web.nhk/newsweb/na/nd-20261210de89457",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89395",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89377"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89395"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-fureroute-accessible-toilet-tech/",
