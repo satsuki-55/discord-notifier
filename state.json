@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90551",
         "https://news.web.nhk/newsweb/na/nd-20261212de90543",
         "https://news.web.nhk/newsweb/na/nd-20261212de90532",
         "https://news.web.nhk/newsweb/na/nd-20261212de90540",
@@ -524,8 +525,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261209de89314",
         "https://news.web.nhk/newsweb/na/nd-20261210de89325",
         "https://news.web.nhk/newsweb/na/nd-20261210de89332",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89322",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89346"
+        "https://news.web.nhk/newsweb/na/nd-20261209de89322"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
