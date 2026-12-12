@@ -326,6 +326,7 @@
         "https://www.bbc.co.uk/news/videos/c6x201w832edo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90528",
         "https://news.web.nhk/newsweb/na/nd-20261212de90517",
         "https://news.web.nhk/newsweb/na/nd-20261212de90513",
         "https://news.web.nhk/newsweb/na/nd-20261212de90512",
@@ -524,8 +525,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89346",
         "https://news.web.nhk/newsweb/na/nd-20261210de89342",
         "https://news.web.nhk/newsweb/na/nd-20261210de89340",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89343",
-        "https://news.web.nhk/newsweb/na/nd-20261209de89307"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89343"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/tower-records-cd-player/",
