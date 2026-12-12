@@ -126,6 +126,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0",
+        "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0",
+        "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o#1",
         "https://www.bbc.co.uk/news/articles/c60rkd0dej45o#1",
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0",
         "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo#0",
@@ -322,12 +325,10 @@
         "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#0",
         "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#0",
         "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o#1",
-        "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#1",
-        "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#0",
-        "https://www.bbc.co.uk/news/articles/cw772ynrdl03o#1",
-        "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0"
+        "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90696",
         "https://news.web.nhk/newsweb/na/nd-20261212de90698",
         "https://news.web.nhk/newsweb/na/nd-20261212de90656",
         "https://news.web.nhk/newsweb/na/nd-20261212de90680",
@@ -526,8 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89463",
         "https://news.web.nhk/newsweb/na/nd-20261210de89448",
         "https://news.web.nhk/newsweb/na/nd-20261210de89460",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89457",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89395"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89457"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-fureroute-accessible-toilet-tech/",
