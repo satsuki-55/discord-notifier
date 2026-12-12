@@ -328,6 +328,7 @@
         "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90680",
         "https://news.web.nhk/newsweb/na/nd-20261212de90681",
         "https://news.web.nhk/newsweb/na/nd-20261212de90678",
         "https://news.web.nhk/newsweb/na/nd-20261212de90673",
@@ -526,8 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89457",
         "https://news.web.nhk/newsweb/na/nd-20261210de89395",
         "https://news.web.nhk/newsweb/na/nd-20261210de89377",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89367",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89362"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89367"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-mars-odyssey-mission-ends-after-25-years/",
