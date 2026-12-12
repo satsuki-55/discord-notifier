@@ -126,6 +126,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#1",
         "https://www.bbc.co.uk/news/articles/c6e9k73r9243o#1",
         "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o#1",
         "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#1",
@@ -324,8 +325,7 @@
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#1",
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0",
         "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo#0",
-        "https://www.bbc.co.uk/news/articles/c5m2lppz194no#1",
-        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#1"
+        "https://www.bbc.co.uk/news/articles/c5m2lppz194no#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261212de90680",
@@ -530,6 +530,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89367"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review/",
         "https://www.gizmodo.jp/article/2612-mars-odyssey-mission-ends-after-25-years/",
         "https://www.gizmodo.jp/article/the-man-behind-windows-xps-iconic-wallpaper-dies-at-84/",
         "https://www.gizmodo.jp/article/millet_intense-safe-and-warm-jkt_review/",
@@ -728,8 +729,7 @@
         "https://www.gizmodo.jp/article/2612-vixion2-autofocus-glasses/",
         "https://www.gizmodo.jp/article/tapo-c665g-kit-security-camera-sale/",
         "https://www.gizmodo.jp/article/satellite-remote-surgery-saroa/",
-        "https://www.gizmodo.jp/article/lego-playstation-brickstation/",
-        "https://www.gizmodo.jp/article/2610-ugreen-5-port-usb-charger-review-gyo/"
+        "https://www.gizmodo.jp/article/lego-playstation-brickstation/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
