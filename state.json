@@ -328,6 +328,7 @@
         "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74041",
         "https://news.web.nhk/newsweb/na/nd-20261213de90744",
         "https://news.web.nhk/newsweb/na/nd-20261210de89574",
         "https://news.web.nhk/newsweb/na/nd-20261212de90690",
@@ -526,10 +527,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89619",
         "https://news.web.nhk/newsweb/na/nd-20261210de89623",
         "https://news.web.nhk/newsweb/na/nd-20261210de89606",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89442",
-        "https://news.web.nhk/newsweb/na/nd-20261111de73971"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89442"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-galaxy-s26-defence-edition/",
         "https://www.gizmodo.jp/article/2612-3d-printed-expanding-kids-shoes/",
         "https://www.gizmodo.jp/article/2612-three-gorges-dam-slows-earth-rotation/",
         "https://www.gizmodo.jp/article/antarctica_ancient_himalayas/",
@@ -728,8 +729,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-octagonal-power-strip-tower-review/",
         "https://www.gizmodo.jp/article/2612-ladybird-browser-new-engine/",
         "https://www.gizmodo.jp/article/2612-tiny-usb-ssd-storage/",
-        "https://www.gizmodo.jp/article/2612-retroline-bluetooth-rotary-phone-adapter/",
-        "https://www.gizmodo.jp/article/2612-mitsubishi-tokufastbot-guinness-record/"
+        "https://www.gizmodo.jp/article/2612-retroline-bluetooth-rotary-phone-adapter/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
