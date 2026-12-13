@@ -127,6 +127,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo#0",
         "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#0",
         "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#1",
         "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#1",
@@ -325,10 +326,10 @@
         "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o#0",
         "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#1",
         "https://www.bbc.co.uk/news/articles/cr8942qej1nwo#1",
-        "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0",
-        "https://www.bbc.co.uk/news/articles/cm752x02zy57o#1"
+        "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90970",
         "https://news.web.nhk/newsweb/na/nd-20261213de90974",
         "https://news.web.nhk/newsweb/na/nd-20261213de90956",
         "https://news.web.nhk/newsweb/na/nd-20261214de91000",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88599",
         "https://news.web.nhk/newsweb/na/nd-20261210de89860",
         "https://news.web.nhk/newsweb/na/nd-20261210de89867",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89854",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88326"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89854"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-deep-sea-fish-parasite-discovery/",
