@@ -126,6 +126,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo#1",
         "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o#1",
         "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#0",
         "https://www.bbc.co.uk/news/articles/cq23j55pjzryo#1",
@@ -324,10 +325,11 @@
         "https://www.bbc.co.uk/news/articles/cm9302n37j87o#1",
         "https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo#1",
         "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o#1",
-        "https://www.bbc.co.uk/news/articles/cly5l45z54go#2",
-        "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o#1"
+        "https://www.bbc.co.uk/news/articles/cly5l45z54go#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90815",
+        "https://news.web.nhk/newsweb/na/nd-20261213de90809",
         "https://news.web.nhk/newsweb/na/nd-20261213de90813",
         "https://news.web.nhk/newsweb/na/nd-20261213de90804",
         "https://news.web.nhk/newsweb/na/nd-20261213de90802",
@@ -525,9 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89778",
         "https://news.web.nhk/newsweb/na/nd-20261210de89745",
         "https://news.web.nhk/newsweb/na/nd-20261210de89431",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89766",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89733",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89666"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89766"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-underwater-data-center/",
@@ -796,6 +796,7 @@
         "Xs-QVGNrKXI"
     ],
     "youtube:UCqfyBJL2SvZ_QqqrpCjcwSA": [
+        "IukRGq9RJfI",
         "RLutl8jrglg",
         "7FiUKHJe6zk",
         "JGvPftO0GKc",
