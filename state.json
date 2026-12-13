@@ -126,6 +126,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6n839e57d0no#2",
         "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#2",
         "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo#0",
         "https://www.bbc.co.uk/news/articles/cmn50nrwykewo#1",
@@ -324,10 +325,10 @@
         "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1",
         "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1",
         "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po#1",
-        "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0",
-        "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o#1"
+        "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90862",
         "https://news.web.nhk/newsweb/na/nd-20261213de90870",
         "https://news.web.nhk/newsweb/na/nd-20261213de90787",
         "https://news.web.nhk/newsweb/na/nd-20261213de90781",
@@ -526,8 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89816",
         "https://news.web.nhk/newsweb/na/nd-20261210de89415",
         "https://news.web.nhk/newsweb/na/nd-20261210de89811",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89798",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89794"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89798"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/roblox-ai-game-builder-build/",
