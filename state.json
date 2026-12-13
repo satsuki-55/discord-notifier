@@ -328,6 +328,7 @@
         "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90855",
         "https://news.web.nhk/newsweb/na/nd-20261213de90845",
         "https://news.web.nhk/newsweb/na/nd-20261213de90832",
         "https://news.web.nhk/newsweb/na/nd-20261213de90831",
@@ -526,8 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89794",
         "https://news.web.nhk/newsweb/na/nd-20261210de89786",
         "https://news.web.nhk/newsweb/na/nd-20261210de89722",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89784",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89724"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89784"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/openais-mysterious-physical-product-is-reportedly-dots-based/",
