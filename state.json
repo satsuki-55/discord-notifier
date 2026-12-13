@@ -126,6 +126,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw80820g2ppko#1",
         "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#0",
         "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#0",
         "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#1",
@@ -324,8 +325,7 @@
         "https://www.bbc.co.uk/news/articles/cxvg2mq375leo#0",
         "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo#1",
         "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#1",
-        "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo#1",
-        "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o#1"
+        "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261111de74041",
@@ -530,6 +530,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89442"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/shokz-earphone-lucky-bag/",
+        "https://www.gizmodo.jp/article/e08bb426-1ec8-4a2b-a3c0-9221023684e3/",
         "https://www.gizmodo.jp/article/2612-galaxy-s26-defence-edition/",
         "https://www.gizmodo.jp/article/2612-3d-printed-expanding-kids-shoes/",
         "https://www.gizmodo.jp/article/2612-three-gorges-dam-slows-earth-rotation/",
@@ -727,9 +729,7 @@
         "https://www.gizmodo.jp/article/2612-hhkb-professional-elite-aluminum-release/",
         "https://www.gizmodo.jp/article/2612-samurai-cloth-amazon-sale/",
         "https://www.gizmodo.jp/article/2612-amazon-octagonal-power-strip-tower-review/",
-        "https://www.gizmodo.jp/article/2612-ladybird-browser-new-engine/",
-        "https://www.gizmodo.jp/article/2612-tiny-usb-ssd-storage/",
-        "https://www.gizmodo.jp/article/2612-retroline-bluetooth-rotary-phone-adapter/"
+        "https://www.gizmodo.jp/article/2612-ladybird-browser-new-engine/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
