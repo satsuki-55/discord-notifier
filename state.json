@@ -329,6 +329,7 @@
         "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90962",
         "https://news.web.nhk/newsweb/na/nd-20261214de91010",
         "https://news.web.nhk/newsweb/na/nd-20261214de91015",
         "https://news.web.nhk/newsweb/na/nd-20261213de90882",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89856",
         "https://news.web.nhk/newsweb/na/nd-20261210de89862",
         "https://news.web.nhk/newsweb/na/nd-20261210de89881",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89884",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89869"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89884"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-utokyo-spray-on-sensor-finger/",
