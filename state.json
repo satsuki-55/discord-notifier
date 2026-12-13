@@ -127,6 +127,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo#0",
+        "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#1",
         "https://www.bbc.co.uk/news/articles/cw80820g2ppko#2",
         "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0",
         "https://www.bbc.co.uk/news/articles/cm8682d68nl6o#2",
@@ -324,9 +326,7 @@
         "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
         "https://www.bbc.co.uk/news/articles/cmregl3w379wo#1",
         "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo#0",
-        "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#0",
-        "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#1",
-        "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1"
+        "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261213de90928",
@@ -531,6 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89824"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/i-put-my-neighborhood-through-the-apocalypse-simulator-heres-what-happened/",
         "https://www.gizmodo.jp/article/ai-lying-flat-experiment/",
         "https://www.gizmodo.jp/article/david-fincher-ai-filmmaking/",
         "https://www.gizmodo.jp/article/waseda-metalens-contact-display/",
@@ -729,8 +730,7 @@
         "https://www.gizmodo.jp/article/black-friday-recommended-items/",
         "https://www.gizmodo.jp/article/2612-editors-black-friday-health-and-audio-review/",
         "https://www.gizmodo.jp/article/2612-torras-flexline-packgo-powerbank/",
-        "https://www.gizmodo.jp/article/2612-uniqlo-shoes-newbalance-insole-review/",
-        "https://www.gizmodo.jp/article/2612-yamazaki-draining-rack/"
+        "https://www.gizmodo.jp/article/2612-uniqlo-shoes-newbalance-insole-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
