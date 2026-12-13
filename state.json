@@ -126,6 +126,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0",
+        "https://www.bbc.co.uk/news/articles/cm8682d68nl6o#2",
         "https://www.bbc.co.uk/news/articles/c6n839e57d0no#2",
         "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#2",
         "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo#0",
@@ -323,9 +325,7 @@
         "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#0",
         "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#1",
         "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1",
-        "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1",
-        "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po#1",
-        "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0"
+        "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261213de90862",
@@ -836,6 +836,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "tKw36Bzh9TA",
         "VoEEaVAcx6c",
         "tAkEzUBdTJA",
         "KL0GCZIbPCA",
