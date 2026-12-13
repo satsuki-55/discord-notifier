@@ -328,6 +328,7 @@
         "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90909",
         "https://news.web.nhk/newsweb/na/nd-20261213de90905",
         "https://news.web.nhk/newsweb/na/nd-20261213de90915",
         "https://news.web.nhk/newsweb/na/nd-20261213de90901",
@@ -526,8 +527,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89842",
         "https://news.web.nhk/newsweb/na/nd-20261210de89824",
         "https://news.web.nhk/newsweb/na/nd-20261210de89822",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89826",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89816"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89826"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/waseda-metalens-contact-display/",
