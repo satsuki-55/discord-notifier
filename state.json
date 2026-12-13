@@ -127,6 +127,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#0",
+        "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#1",
         "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#1",
         "https://www.bbc.co.uk/news/articles/cmregl3w379wo#1",
         "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo#0",
@@ -324,11 +326,10 @@
         "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo#1",
         "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#1",
         "https://www.bbc.co.uk/news/articles/c6lymen0034zo#1",
-        "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo#1",
-        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#0",
-        "https://www.bbc.co.uk/news/articles/cmregl3w379wo#0"
+        "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90942",
         "https://news.web.nhk/newsweb/na/nd-20261213de90941",
         "https://news.web.nhk/newsweb/na/nd-20261213de90928",
         "https://news.web.nhk/newsweb/na/nd-20261213de90923",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89849",
         "https://news.web.nhk/newsweb/na/nd-20261208de88371",
         "https://news.web.nhk/newsweb/na/nd-20261210de89846",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89829",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89842"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89829"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-lungfish-yawn-discovery/",
