@@ -329,6 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cmz742w13v29o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91034",
         "https://news.web.nhk/newsweb/na/nd-20261214de91036",
         "https://news.web.nhk/newsweb/na/nd-20261214de91027",
         "https://news.web.nhk/newsweb/na/nd-20261213de90962",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89879",
         "https://news.web.nhk/newsweb/na/nd-20261210de89901",
         "https://news.web.nhk/newsweb/na/nd-20261210de89902",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89856",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89862"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89856"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/spigen_classic-ls-series/",
