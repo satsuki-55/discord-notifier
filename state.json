@@ -128,6 +128,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwkgrxjzdgz5o#0",
         "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0",
         "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#1",
         "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#1",
@@ -326,8 +327,7 @@
         "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#1",
         "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo#0",
         "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo#1",
-        "https://www.bbc.co.uk/news/articles/cw62p1pevy79o#0",
-        "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#0"
+        "https://www.bbc.co.uk/news/articles/cw62p1pevy79o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261214de91077",
@@ -532,6 +532,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90100"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/minecraft-redstone-risc-v-cpu/",
         "https://www.gizmodo.jp/article/mazda-cx5-openai-ai-design/",
         "https://www.gizmodo.jp/article/2612-disneyland-sound-mechanic-job/",
         "https://www.gizmodo.jp/article/2612-meta-muse-voice-call-japan/",
@@ -730,8 +731,7 @@
         "https://www.gizmodo.jp/article/2612-what-is-lifi/",
         "https://www.gizmodo.jp/article/2612-google-fitbit-air-screenless-fitness-tracker-growth/",
         "https://www.gizmodo.jp/article/apple-mycelium-iphone-case/",
-        "https://www.gizmodo.jp/article/lg-lcd-tv-outsourcing-china/",
-        "https://www.gizmodo.jp/article/2612-uber-eats-antimonopoly-investigation/"
+        "https://www.gizmodo.jp/article/lg-lcd-tv-outsourcing-china/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
