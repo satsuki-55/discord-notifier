@@ -329,6 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cm782y0v445do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91289",
         "https://news.web.nhk/newsweb/na/nd-20261111de74042",
         "https://news.web.nhk/newsweb/na/nd-20261214de91261",
         "https://news.web.nhk/newsweb/na/nd-20261214de91274",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89932",
         "https://news.web.nhk/newsweb/na/nd-20261211de89937",
         "https://news.web.nhk/newsweb/na/nd-20261211de89930",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89925",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89924"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89925"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nothing-phone-3-airdrop/",
