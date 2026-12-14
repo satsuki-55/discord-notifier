@@ -330,6 +330,8 @@
         "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91174",
+        "https://news.web.nhk/newsweb/na/nd-20261214de91394",
         "https://news.web.nhk/newsweb/na/nd-20261214de91372",
         "https://news.web.nhk/newsweb/na/nd-20261214de91380",
         "https://news.web.nhk/newsweb/na/nd-20261214de91352",
@@ -527,11 +529,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90024",
         "https://news.web.nhk/newsweb/na/nd-20261211de89963",
         "https://news.web.nhk/newsweb/na/nd-20261211de89964",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89968",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89933",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89960"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89968"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/tacit-silent-speech-headphones/",
         "https://www.gizmodo.jp/article/2612-silent-speech-recognition-earphone-river/",
         "https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/",
         "https://www.gizmodo.jp/article/nanban-kagomeran_ishigakijima/",
@@ -730,8 +731,7 @@
         "https://www.gizmodo.jp/article/2612-china-desert-solar-panels-greening/",
         "https://www.gizmodo.jp/article/2612-ai-toy-safety-concerns/",
         "https://www.gizmodo.jp/article/2612-montbell-down-detergent-review/",
-        "https://www.gizmodo.jp/article/ai-deceased-funeral-briquolage/",
-        "https://www.gizmodo.jp/article/buddhism-and-ai-deceased/"
+        "https://www.gizmodo.jp/article/ai-deceased-funeral-briquolage/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
