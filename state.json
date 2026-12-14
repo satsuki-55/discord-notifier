@@ -329,6 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cw143yg8x843o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91081",
         "https://news.web.nhk/newsweb/na/nd-20261214de91113",
         "https://news.web.nhk/newsweb/na/nd-20261214de91148",
         "https://news.web.nhk/newsweb/na/nd-20261214de91143",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261208de88677",
         "https://news.web.nhk/newsweb/na/nd-20261211de89911",
         "https://news.web.nhk/newsweb/na/nd-20261210de89865",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89921",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89868"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89921"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-illegal-iptv-subscription-ring-busted/",
