@@ -330,6 +330,7 @@
         "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91562",
         "https://news.web.nhk/newsweb/na/nd-20261215de91563",
         "https://news.web.nhk/newsweb/na/nd-20261215de91558",
         "https://news.web.nhk/newsweb/na/nd-20261215de91557",
@@ -528,10 +529,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90420",
         "https://news.web.nhk/newsweb/na/nd-20261211de90414",
         "https://news.web.nhk/newsweb/na/nd-20261211de89975",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90402",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90393"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90402"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-chatgpt-skydive-mac/",
         "https://www.gizmodo.jp/article/2612-earths-inner-core-shape-changing/",
         "https://www.gizmodo.jp/article/2612-google-georgia-datacenter-power-cost/",
         "https://www.gizmodo.jp/article/rain_droplet_energy_generation/",
@@ -730,8 +731,7 @@
         "https://www.gizmodo.jp/article/tryx_vestra-vision_oled_keyboard/",
         "https://www.gizmodo.jp/article/skki-trikke_3-board_scooter/",
         "https://www.gizmodo.jp/article/2612-oakley-miu-miu-collaboration-snow-goggles/",
-        "https://www.gizmodo.jp/article/2612-gta-6-release-crime-rate-drop/",
-        "https://www.gizmodo.jp/article/2612-shimizu-construction-quadruped-robot-robo-buddy-crew/"
+        "https://www.gizmodo.jp/article/2612-gta-6-release-crime-rate-drop/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
