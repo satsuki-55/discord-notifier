@@ -330,6 +330,7 @@
         "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91352",
         "https://news.web.nhk/newsweb/na/nd-20261214de91364",
         "https://news.web.nhk/newsweb/na/nd-20261214de91315",
         "https://news.web.nhk/newsweb/na/nd-20261214de91307",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89933",
         "https://news.web.nhk/newsweb/na/nd-20261211de89960",
         "https://news.web.nhk/newsweb/na/nd-20261211de89953",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89948",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89944"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89948"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/",
