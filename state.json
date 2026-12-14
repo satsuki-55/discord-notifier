@@ -127,6 +127,12 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo#0",
+        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#0",
+        "https://www.bbc.co.uk/news/articles/c6p9d30727jro#0",
+        "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro#0",
+        "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#0",
+        "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o#1",
         "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo#1",
         "https://www.bbc.co.uk/news/articles/c6p9d30727jro#1",
         "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#1",
@@ -320,15 +326,10 @@
         "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o#1",
         "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo#1",
         "https://www.bbc.co.uk/news/articles/cw143yg8x843o#1",
-        "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#1",
-        "https://www.bbc.co.uk/news/articles/cmn0d778rdxro#0",
-        "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo#1",
-        "https://www.bbc.co.uk/news/articles/cm62p1xjx365o#0",
-        "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
-        "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o#1",
-        "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo#0"
+        "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91062",
         "https://news.web.nhk/newsweb/na/nd-20261214de91045",
         "https://news.web.nhk/newsweb/na/nd-20261214de91033",
         "https://news.web.nhk/newsweb/na/nd-20261214de91041",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89917",
         "https://news.web.nhk/newsweb/na/nd-20261211de89915",
         "https://news.web.nhk/newsweb/na/nd-20261211de89912",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89918",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89864"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89918"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-quantum-computer-bitcoin-security/",
