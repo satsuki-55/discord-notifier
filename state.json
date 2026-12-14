@@ -329,6 +329,7 @@
         "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91143",
         "https://news.web.nhk/newsweb/na/nd-20261214de91070",
         "https://news.web.nhk/newsweb/na/nd-20261214de91056",
         "https://news.web.nhk/newsweb/na/nd-20261214de91062",
@@ -527,10 +528,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89921",
         "https://news.web.nhk/newsweb/na/nd-20261210de89868",
         "https://news.web.nhk/newsweb/na/nd-20261211de89914",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89917",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89915"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89917"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-netflix-price-increase-january/",
+        "https://www.gizmodo.jp/article/2612-rokid-color-ai-glass/",
         "https://www.gizmodo.jp/article/04b3cc72-dd1a-44af-a515-ea7a4e3c3e48/",
         "https://www.gizmodo.jp/article/2612-high-five-shoelaces-review/",
         "https://www.gizmodo.jp/article/2612-quantum-computer-bitcoin-security/",
@@ -728,9 +730,7 @@
         "https://www.gizmodo.jp/article/2612-gizmodo-amazon-store/",
         "https://www.gizmodo.jp/article/2612-alesion-hay-fever-price/",
         "https://www.gizmodo.jp/article/2612-like-a-dragon-series-summary/",
-        "https://www.gizmodo.jp/article/2612-iwo-to-submarine-volcano-growth/",
-        "https://www.gizmodo.jp/article/2612-iphone-duo-vs-galaxy-z-fold8/",
-        "https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/"
+        "https://www.gizmodo.jp/article/2612-iwo-to-submarine-volcano-growth/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
