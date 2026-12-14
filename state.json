@@ -330,6 +330,7 @@
         "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91372",
         "https://news.web.nhk/newsweb/na/nd-20261214de91380",
         "https://news.web.nhk/newsweb/na/nd-20261214de91352",
         "https://news.web.nhk/newsweb/na/nd-20261214de91364",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89964",
         "https://news.web.nhk/newsweb/na/nd-20261211de89968",
         "https://news.web.nhk/newsweb/na/nd-20261211de89933",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89960",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89953"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89960"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-silent-speech-recognition-earphone-river/",
