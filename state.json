@@ -128,6 +128,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0",
         "https://www.bbc.co.uk/news/videos/c98r7638km4eo#1",
         "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o#1",
         "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#0",
@@ -326,10 +327,10 @@
         "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#0",
         "https://www.bbc.co.uk/news/articles/cm894225d17zo#1",
         "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo#0",
-        "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o#1",
-        "https://www.bbc.co.uk/news/videos/c69w929ynr79o#1"
+        "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91356",
         "https://news.web.nhk/newsweb/na/nd-20261214de91435",
         "https://news.web.nhk/newsweb/na/nd-20261214de91449",
         "https://news.web.nhk/newsweb/na/nd-20261214de91387",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90100",
         "https://news.web.nhk/newsweb/na/nd-20261211de90086",
         "https://news.web.nhk/newsweb/na/nd-20261211de89956",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90076",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90032"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90076"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-meta-muse-voice-call-japan/",
