@@ -330,6 +330,7 @@
         "https://www.bbc.co.uk/news/articles/cm62pr935z04o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91315",
         "https://news.web.nhk/newsweb/na/nd-20261214de91307",
         "https://news.web.nhk/newsweb/na/nd-20261214de91298",
         "https://news.web.nhk/newsweb/na/nd-20261214de91289",
@@ -528,10 +529,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89953",
         "https://news.web.nhk/newsweb/na/nd-20261211de89948",
         "https://news.web.nhk/newsweb/na/nd-20261211de89944",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89932",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89937"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89932"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/nanban-kagomeran_ishigakijima/",
         "https://www.gizmodo.jp/article/2612-nothing-phone-3-airdrop/",
         "https://www.gizmodo.jp/article/c0eedd4f-93aa-423b-ab5e-85c437389711/",
         "https://www.gizmodo.jp/article/2612-amazon-family/",
@@ -730,8 +731,7 @@
         "https://www.gizmodo.jp/article/ai-deceased-funeral-briquolage/",
         "https://www.gizmodo.jp/article/buddhism-and-ai-deceased/",
         "https://www.gizmodo.jp/article/2612-anker-power-bank-25000mah-review/",
-        "https://www.gizmodo.jp/article/galaxy-s27-price-leak/",
-        "https://www.gizmodo.jp/article/2612-anker-soundcore-work-review/"
+        "https://www.gizmodo.jp/article/galaxy-s27-price-leak/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
