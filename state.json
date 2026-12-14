@@ -128,6 +128,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c63rgez27zp9o#0",
+        "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o#1",
         "https://www.bbc.co.uk/news/articles/c6742k7n0483o#1",
         "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#1",
         "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#0",
@@ -325,11 +327,10 @@
         "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#1",
         "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o#1",
         "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo#0",
-        "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0",
-        "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo#2",
-        "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o#1"
+        "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91513",
         "https://news.web.nhk/newsweb/na/nd-20261214de91511",
         "https://news.web.nhk/newsweb/na/nd-20261214de91504",
         "https://news.web.nhk/newsweb/na/nd-20261214de91270",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90242",
         "https://news.web.nhk/newsweb/na/nd-20261211de90250",
         "https://news.web.nhk/newsweb/na/nd-20261211de90189",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90192",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90019"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90192"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-google-georgia-datacenter-power-cost/",
