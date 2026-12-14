@@ -330,6 +330,8 @@
         "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91270",
+        "https://news.web.nhk/newsweb/na/nd-20261214de91483",
         "https://news.web.nhk/newsweb/na/nd-20261214de91477",
         "https://news.web.nhk/newsweb/na/nd-20261214de91493",
         "https://news.web.nhk/newsweb/na/nd-20261214de91491",
@@ -527,9 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90192",
         "https://news.web.nhk/newsweb/na/nd-20261211de90019",
         "https://news.web.nhk/newsweb/na/nd-20261211de90193",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90201",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90184",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90170"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90201"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/minecraft-redstone-risc-v-cpu/",
