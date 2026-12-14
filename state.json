@@ -128,6 +128,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo#0",
+        "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo#1",
         "https://www.bbc.co.uk/news/articles/cwkgrxjzdgz5o#0",
         "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0",
         "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#1",
@@ -325,11 +327,10 @@
         "https://www.bbc.co.uk/news/articles/crpdwp031jn5o#0",
         "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o#0",
         "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#1",
-        "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo#0",
-        "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo#1",
-        "https://www.bbc.co.uk/news/articles/cw62p1pevy79o#0"
+        "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91485",
         "https://news.web.nhk/newsweb/na/nd-20261214de91487",
         "https://news.web.nhk/newsweb/na/nd-20261214de91077",
         "https://news.web.nhk/newsweb/na/nd-20261214de91071",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90170",
         "https://news.web.nhk/newsweb/na/nd-20261211de90108",
         "https://news.web.nhk/newsweb/na/nd-20261211de90133",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90006",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90102"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90006"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/minecraft-redstone-risc-v-cpu/",
