@@ -329,6 +329,8 @@
         "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91083",
+        "https://news.web.nhk/newsweb/na/nd-20261214de91180",
         "https://news.web.nhk/newsweb/na/nd-20261214de91206",
         "https://news.web.nhk/newsweb/na/nd-20261214de91212",
         "https://news.web.nhk/newsweb/na/nd-20261214de91176",
@@ -526,9 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261210de89872",
         "https://news.web.nhk/newsweb/na/nd-20261211de89913",
         "https://news.web.nhk/newsweb/na/nd-20261211de89909",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89897",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89910",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88677"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89897"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/jr-east-yamanote-joetsu-driverless-trains/",
