@@ -127,6 +127,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c3grek95n90xo#1",
+        "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o#1",
         "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#1",
         "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo#1",
         "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo#0",
@@ -324,11 +326,11 @@
         "https://www.bbc.co.uk/news/articles/cm62pr935z04o#1",
         "https://www.bbc.co.uk/news/articles/cr8943k4890lo#0",
         "https://www.bbc.co.uk/news/articles/cm782y0v445do#0",
-        "https://www.bbc.co.uk/news/articles/cm894225d17zo#0",
-        "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#0",
-        "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo#1"
+        "https://www.bbc.co.uk/news/articles/cm894225d17zo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91080",
+        "https://news.web.nhk/newsweb/na/nd-20261214de91263",
         "https://news.web.nhk/newsweb/na/nd-20261214de91218",
         "https://news.web.nhk/newsweb/na/nd-20261214de91083",
         "https://news.web.nhk/newsweb/na/nd-20261214de91180",
@@ -526,11 +528,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89924",
         "https://news.web.nhk/newsweb/na/nd-20261210de89782",
         "https://news.web.nhk/newsweb/na/nd-20261211de89920",
-        "https://news.web.nhk/newsweb/na/nd-20261210de89872",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89913",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89909"
+        "https://news.web.nhk/newsweb/na/nd-20261210de89872"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-nothing-phone-3-airdrop/",
         "https://www.gizmodo.jp/article/c0eedd4f-93aa-423b-ab5e-85c437389711/",
         "https://www.gizmodo.jp/article/2612-amazon-family/",
         "https://www.gizmodo.jp/article/2612-keychron-b1-max-1/",
@@ -729,8 +730,7 @@
         "https://www.gizmodo.jp/article/buddhism-and-ai-deceased/",
         "https://www.gizmodo.jp/article/2612-anker-power-bank-25000mah-review/",
         "https://www.gizmodo.jp/article/galaxy-s27-price-leak/",
-        "https://www.gizmodo.jp/article/2612-anker-soundcore-work-review/",
-        "https://www.gizmodo.jp/article/2612-iphone-17-pro-max-amazon-black-friday/"
+        "https://www.gizmodo.jp/article/2612-anker-soundcore-work-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
