@@ -127,6 +127,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#0",
+        "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#1",
         "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#1",
         "https://www.bbc.co.uk/news/articles/c3grek95n90xo#1",
         "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o#1",
@@ -324,11 +326,10 @@
         "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#1",
         "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o#1",
         "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o#0",
-        "https://www.bbc.co.uk/news/articles/cm62pr935z04o#1",
-        "https://www.bbc.co.uk/news/articles/cr8943k4890lo#0",
-        "https://www.bbc.co.uk/news/articles/cm782y0v445do#0"
+        "https://www.bbc.co.uk/news/articles/cm62pr935z04o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91298",
         "https://news.web.nhk/newsweb/na/nd-20261214de91289",
         "https://news.web.nhk/newsweb/na/nd-20261111de74042",
         "https://news.web.nhk/newsweb/na/nd-20261214de91261",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89944",
         "https://news.web.nhk/newsweb/na/nd-20261211de89932",
         "https://news.web.nhk/newsweb/na/nd-20261211de89937",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89930",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89925"
+        "https://news.web.nhk/newsweb/na/nd-20261211de89930"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nothing-phone-3-airdrop/",
