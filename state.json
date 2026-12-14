@@ -330,6 +330,7 @@
         "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91078",
         "https://news.web.nhk/newsweb/na/nd-20261214de91502",
         "https://news.web.nhk/newsweb/na/nd-20261214de91517",
         "https://news.web.nhk/newsweb/na/nd-20261215de91553",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90393",
         "https://news.web.nhk/newsweb/na/nd-20261211de90395",
         "https://news.web.nhk/newsweb/na/nd-20261211de90282",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90373",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90366"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90373"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-earths-inner-core-shape-changing/",
