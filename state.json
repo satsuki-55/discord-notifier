@@ -127,6 +127,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o#1",
         "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o#0",
         "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo#0",
         "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#0",
@@ -325,10 +326,10 @@
         "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo#1",
         "https://www.bbc.co.uk/news/articles/cm782y0v445do#1",
         "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o#1",
-        "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo#1",
-        "https://www.bbc.co.uk/news/articles/cw143yg8x843o#1"
+        "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91206",
         "https://news.web.nhk/newsweb/na/nd-20261214de91212",
         "https://news.web.nhk/newsweb/na/nd-20261214de91176",
         "https://news.web.nhk/newsweb/na/nd-20261214de91081",
@@ -527,8 +528,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de89909",
         "https://news.web.nhk/newsweb/na/nd-20261210de89897",
         "https://news.web.nhk/newsweb/na/nd-20261211de89910",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88677",
-        "https://news.web.nhk/newsweb/na/nd-20261211de89911"
+        "https://news.web.nhk/newsweb/na/nd-20261208de88677"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-stair-climbing-delivery-robot/",
