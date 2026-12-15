@@ -331,6 +331,7 @@
         "https://www.bbc.co.uk/news/articles/c6n839e57d0no#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91983",
         "https://news.web.nhk/newsweb/na/nd-20261215de91965",
         "https://news.web.nhk/newsweb/na/nd-20261215de91975",
         "https://news.web.nhk/newsweb/na/nd-20261215de91933",
@@ -529,8 +530,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90702",
         "https://news.web.nhk/newsweb/na/nd-20261212de90696",
         "https://news.web.nhk/newsweb/na/nd-20261212de90698",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90656",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90680"
+        "https://news.web.nhk/newsweb/na/nd-20261212de90656"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-cio-wearhack2-usb-c-warmer/",
