@@ -330,6 +330,8 @@
         "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91668",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91678",
         "https://news.web.nhk/newsweb/na/nd-20261215de91643",
         "https://news.web.nhk/newsweb/na/nd-20261215de91676",
         "https://news.web.nhk/newsweb/na/nd-20261215de91637",
@@ -527,11 +529,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90505",
         "https://news.web.nhk/newsweb/na/nd-20261212de90494",
         "https://news.web.nhk/newsweb/na/nd-20261212de90504",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90491",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90388",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90480"
+        "https://news.web.nhk/newsweb/na/nd-20261212de90491"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/microsoft_ai-datacenter_noise_lawsuit/",
         "https://www.gizmodo.jp/article/2612-finger-massage-ring-review/",
         "https://www.gizmodo.jp/article/2612-mac-mini-benq-ma270s-5k-monitor/",
         "https://www.gizmodo.jp/article/ipo-postponed-data-breach-mfa/",
@@ -730,8 +731,7 @@
         "https://www.gizmodo.jp/article/2d07c9d2-d9a2-4a9e-b818-145a589c7ddc/",
         "https://www.gizmodo.jp/article/handmade-usb-memory-32-bytes/",
         "https://www.gizmodo.jp/article/2612-samsung-dynamic-island/",
-        "https://www.gizmodo.jp/article/2612-gpd-win-mini-ultra/",
-        "https://www.gizmodo.jp/article/2612-parents-sue-google-gemini-in-schools/"
+        "https://www.gizmodo.jp/article/2612-gpd-win-mini-ultra/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
