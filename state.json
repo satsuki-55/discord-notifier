@@ -330,6 +330,7 @@
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91611",
         "https://news.web.nhk/newsweb/na/nd-20261215de91608",
         "https://news.web.nhk/newsweb/na/nd-20261215de91595",
         "https://news.web.nhk/newsweb/na/nd-20261215de91589",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90475",
         "https://news.web.nhk/newsweb/na/nd-20261211de90485",
         "https://news.web.nhk/newsweb/na/nd-20261211de90477",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90468",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90466"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90468"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ipo-postponed-data-breach-mfa/",
