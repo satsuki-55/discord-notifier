@@ -330,6 +330,9 @@
         "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91727",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91706",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91699",
         "https://news.web.nhk/newsweb/na/nd-20261215de91682",
         "https://news.web.nhk/newsweb/na/nd-20261215de91664",
         "https://news.web.nhk/newsweb/na/nd-20261215de91668",
@@ -526,10 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261211de90486",
         "https://news.web.nhk/newsweb/na/nd-20261211de90434",
         "https://news.web.nhk/newsweb/na/nd-20261211de90482",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90492",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90493",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90505",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90494"
+        "https://news.web.nhk/newsweb/na/nd-20261212de90492"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/microsoft_ai-datacenter_noise_lawsuit/",
