@@ -118,7 +118,10 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
 
     func git(_ repo: URL, _ arguments: [String]) -> String {
         let process = Process()
-        process.executableURL = URL(fileURLWithPath: "/usr/bin/git")
+        guard let executable = Bundle.main.url(forAuxiliaryExecutable: "git") else {
+            return "アプリ内のGit本体が見つかりません。再ビルドしてください。\n"
+        }
+        process.executableURL = executable
         process.currentDirectoryURL = URL(fileURLWithPath: "/")
         process.arguments = ["--no-optional-locks", "-C", repo.path] + arguments
         var environment = ProcessInfo.processInfo.environment
