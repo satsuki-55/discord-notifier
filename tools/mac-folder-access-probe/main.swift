@@ -5,6 +5,7 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
     var output: NSTextView!
     var chooseButton: NSButton!
     var testButton: NSButton!
+    var networkButton: NSButton!
     let bookmarkKey = "selectedGitHubFolder"
     let projects = ["discord-newsbot", "discord-notifier", "personal-schedule-app", "schedule-app-handoff-2026-11-03", "turn-boss-prototype"]
 
@@ -22,7 +23,7 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         window.title = "GitHubフォルダのアクセス確認"
         window.center()
         let content = window.contentView!
-        let explanation = NSTextField(wrappingLabelWithString: "GitHubフォルダを選び、Gitで読み取れるか確認します。commit・pull・pushやファイルの変更は行いません。")
+        let explanation = NSTextField(wrappingLabelWithString: "GitHubフォルダを選び、Gitで読み取れるか確認します。接続確認はGitHubの読み取りのみで、commit・pull・pushは行いません。")
         explanation.frame = NSRect(x: 20, y: 432, width: 700, height: 48)
         explanation.autoresizingMask = [.width, .minYMargin]
         content.addSubview(explanation)
@@ -38,7 +39,11 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         copy.frame = NSRect(x: 490, y: 388, width: 150, height: 32)
         copy.autoresizingMask = [.minYMargin]
         content.addSubview(copy)
-        let scroll = NSScrollView(frame: NSRect(x: 20, y: 20, width: 700, height: 350))
+        networkButton = NSButton(title: "GitHubへの接続確認", target: self, action: #selector(testNetwork))
+        networkButton.frame = NSRect(x: 20, y: 345, width: 220, height: 32)
+        networkButton.autoresizingMask = [.minYMargin]
+        content.addSubview(networkButton)
+        let scroll = NSScrollView(frame: NSRect(x: 20, y: 20, width: 700, height: 310))
         scroll.autoresizingMask = [.width, .height]
         scroll.hasVerticalScroller = true
         output = NSTextView(frame: scroll.bounds)
@@ -49,7 +54,7 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         output.textContainer?.widthTracksTextView = true
         scroll.documentView = output
         content.addSubview(scroll)
-        output.string = "1.「GitHubフォルダを選ぶ」で Documents/GitHub を選択してください。\n2. 結果を確認したら、⌘Qで終了してアプリを開き直してください。\n3.「保存した許可で再確認」を押すと、許可が維持されたか確認できます。\n\nネット接続・GitHub認証は、この試作では確認しません。"
+        output.string = "1.「GitHubフォルダを選ぶ」で Documents/GitHub を選択してください。\n2. 結果を確認したら、⌘Qで終了してアプリを開き直してください。\n3.「保存した許可で再確認」を押すと、許可が維持されたか確認できます。\n\n「GitHubへの接続確認」でリモートの読み取りと既存の認証が使えるかを確認できます。"
         window.makeKeyAndOrderFront(nil)
         NSApp.activate(ignoringOtherApps: true)
     }
@@ -78,7 +83,10 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         }
     }
 
-    @objc func testSaved() {
+    @objc func testSaved() { runSaved(network: false) }
+    @objc func testNetwork() { runSaved(network: true) }
+
+    func runSaved(network: Bool) {
         guard let data = UserDefaults.standard.data(forKey: bookmarkKey) else {
             output.string = "まだフォルダが選択されていません。最初にフォルダを選んでください。"
             return
@@ -101,14 +109,16 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
             }
             chooseButton.isEnabled = false
             testButton.isEnabled = false
+            networkButton.isEnabled = false
             output.string = "確認中: \(url.path)\n"
             DispatchQueue.global(qos: .userInitiated).async {
-                let result = self.checkFolder(url)
+                let result = network ? self.checkNetwork(url) : self.checkFolder(url)
                 url.stopAccessingSecurityScopedResource()
                 DispatchQueue.main.async {
                     self.output.string = result
                     self.chooseButton.isEnabled = true
                     self.testButton.isEnabled = true
+                    self.networkButton.isEnabled = true
                 }
             }
         } catch {
@@ -127,15 +137,29 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         var environment = ProcessInfo.processInfo.environment
         environment["GIT_TERMINAL_PROMPT"] = "0"
         environment["GIT_OPTIONAL_LOCKS"] = "0"
+        environment["GIT_EXEC_PATH"] = executable.deletingLastPathComponent().path
+        environment["GIT_CONFIG_NOSYSTEM"] = "1"
+        environment["GIT_CONFIG_GLOBAL"] = "/dev/null"
+        environment["GIT_ASKPASS"] = "/usr/bin/false"
+        environment["GCM_INTERACTIVE"] = "never"
+        for key in Array(environment.keys) where key.hasPrefix("GIT_TRACE") || key == "GIT_CURL_VERBOSE" {
+            environment.removeValue(forKey: key)
+        }
         process.environment = environment
         let pipe = Pipe()
         process.standardOutput = pipe
         process.standardError = pipe
         do {
             try process.run()
+            let timeout = DispatchWorkItem {
+                if process.isRunning { process.terminate() }
+            }
+            DispatchQueue.global().asyncAfter(deadline: .now() + 45, execute: timeout)
             let bytes = pipe.fileHandleForReading.readDataToEndOfFile()
             process.waitUntilExit()
+            timeout.cancel()
             let text = String(decoding: bytes, as: UTF8.self)
+                .replacingOccurrences(of: #"https?://[^\s]+"#, with: "[GitHub URL]", options: .regularExpression)
             return "終了コード: \(process.terminationStatus)\n\(text.isEmpty ? "（出力なし）\n" : text)"
         } catch {
             return "Git起動失敗: \(error.localizedDescription)\n"
@@ -159,6 +183,24 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         } catch {
             result += "フォルダ一覧の読み取り失敗: \(error.localizedDescription)"
         }
+        return result
+    }
+
+    func checkNetwork(_ root: URL) -> String {
+        var result = "確認日時: \(Date())\nGitHubへの接続確認（読み取りのみ）\n\n"
+        result += "保存済みの認証を取得するだけで、新しい認証の保存・削除はしません。\nキーチェーンの確認画面が出た場合は、表示内容を確認してください。\n\n"
+        for name in projects {
+            let repo = root.appendingPathComponent(name, isDirectory: true)
+            guard FileManager.default.fileExists(atPath: repo.path) else { continue }
+            let remote = "https://github.com/satsuki-55/\(name).git"
+            result += "[\(name)]\n" + git(repo, [
+                "-c", "credential.helper=", "-c", "credential.helper=readonly-keychain",
+                "-c", "credential.interactive=false", "-c", "http.followRedirects=false",
+                "-c", "http.extraHeader=", "-c", "http.lowSpeedLimit=1",
+                "-c", "http.lowSpeedTime=15", "ls-remote", "--exit-code", remote, "refs/heads/main"
+            ]) + "\n"
+        }
+        result += "終了コード0ならリモートのmainを取得できています。公開リポジトリの成功だけでは認証成功の証明にはなりません。非公開リポジトリも成功すれば、その読み取り認証も確認できています。書き込み権限・自動同期はまだ未確認です。"
         return result
     }
 
