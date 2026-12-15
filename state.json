@@ -130,6 +130,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cjkgke6146yyo#0",
+        "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko#1",
         "https://www.bbc.co.uk/news/articles/cqly40gg0jglo#1",
         "https://www.bbc.co.uk/news/articles/cjkgke6146yyo#1",
         "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo#0",
@@ -327,11 +329,10 @@
         "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#1",
         "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#0",
         "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#1",
-        "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#0",
-        "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno#1",
-        "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo#2"
+        "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de92168",
         "https://news.web.nhk/newsweb/na/nd-20261216de92171",
         "https://news.web.nhk/newsweb/na/nd-20261216de92176",
         "https://news.web.nhk/newsweb/na/nd-20261215de92164",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90832",
         "https://news.web.nhk/newsweb/na/nd-20261213de90831",
         "https://news.web.nhk/newsweb/na/nd-20261213de90835",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90815",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90809"
+        "https://news.web.nhk/newsweb/na/nd-20261213de90815"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-smart-glasses-zuckoff-app/",
