@@ -331,6 +331,8 @@
         "https://www.bbc.co.uk/news/articles/cmn0d778rdxro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74043",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91810",
         "https://news.web.nhk/newsweb/na/nd-20261215de91862",
         "https://news.web.nhk/newsweb/na/nd-20261215de91837",
         "https://news.web.nhk/newsweb/na/nd-20261215de91841",
@@ -528,9 +530,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90646",
         "https://news.web.nhk/newsweb/na/nd-20261212de90642",
         "https://news.web.nhk/newsweb/na/nd-20261212de90639",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90526",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90612",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90607"
+        "https://news.web.nhk/newsweb/na/nd-20261212de90526"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/iphone-air-2-discontinued-rumor/",
