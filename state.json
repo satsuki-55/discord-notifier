@@ -130,6 +130,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0",
+        "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo#0",
         "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo#1",
         "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0",
         "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0",
@@ -327,11 +329,10 @@
         "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o#0",
         "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo#1",
         "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o#1",
-        "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#0",
-        "https://www.bbc.co.uk/news/articles/cq23j55pjzryo#1",
-        "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo#2"
+        "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de92105",
         "https://news.web.nhk/newsweb/na/nd-20261215de92094",
         "https://news.web.nhk/newsweb/na/nd-20261215de92084",
         "https://news.web.nhk/newsweb/na/nd-20261215de92081",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90770",
         "https://news.web.nhk/newsweb/na/nd-20261213de90761",
         "https://news.web.nhk/newsweb/na/nd-20261213de90751",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74041",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90744"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74041"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/data-center-electricity-bill-mystery/",
