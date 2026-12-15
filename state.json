@@ -129,6 +129,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo#1",
         "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#1",
         "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#0",
         "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#0",
@@ -327,10 +328,10 @@
         "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#2",
         "https://www.bbc.co.uk/news/articles/cmn50nrwykewo#0",
         "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#1",
-        "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo#1",
-        "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#0"
+        "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91797",
         "https://news.web.nhk/newsweb/na/nd-20261215de91802",
         "https://news.web.nhk/newsweb/na/nd-20261215de91783",
         "https://news.web.nhk/newsweb/na/nd-20261215de91775",
@@ -529,8 +530,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90543",
         "https://news.web.nhk/newsweb/na/nd-20261212de90532",
         "https://news.web.nhk/newsweb/na/nd-20261212de90540",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90528",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90517"
+        "https://news.web.nhk/newsweb/na/nd-20261212de90528"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-treedix-usb-cable-tester/",
