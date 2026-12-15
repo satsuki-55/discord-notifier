@@ -129,6 +129,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o#0",
+        "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo#1",
         "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#0",
         "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#0",
         "https://www.bbc.co.uk/news/articles/c65y150d1n3go#1",
@@ -326,9 +328,7 @@
         "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#0",
         "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#1",
         "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#1",
-        "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
-        "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#1",
-        "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo#0"
+        "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261215de91884",
@@ -533,6 +533,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90642"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-retro-mini-digital-camera/",
         "https://www.gizmodo.jp/article/2612-xiaomi-ai-glasses-pro-specs/",
         "https://www.gizmodo.jp/article/2612-ios-28-multitasking-iphone/",
         "https://www.gizmodo.jp/article/iphone-air-2-discontinued-rumor/",
@@ -731,8 +732,7 @@
         "https://www.gizmodo.jp/article/uk_ticket-resale_ban/",
         "https://www.gizmodo.jp/article/2612-ai-vs-enigma-code/",
         "https://www.gizmodo.jp/article/seabirds_monitoring_hidden_ships_by_sound/",
-        "https://www.gizmodo.jp/article/china_foreign-car_share_decline/",
-        "https://www.gizmodo.jp/article/christmas-eve-supermoon-2026/"
+        "https://www.gizmodo.jp/article/china_foreign-car_share_decline/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
