@@ -128,6 +128,11 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#0",
+        "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#0",
+        "https://www.bbc.co.uk/news/videos/c9143dddyrlno#0",
+        "https://www.bbc.co.uk/news/articles/cm702ly4n49eo#1",
+        "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#1",
         "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo#0",
         "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#0",
         "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0",
@@ -322,14 +327,10 @@
         "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#1",
         "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo#1",
         "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#0",
-        "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#1",
-        "https://www.bbc.co.uk/news/articles/c6e9k73r9243o#3",
-        "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo#0",
-        "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo#1",
-        "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#0",
-        "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0"
+        "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91750",
         "https://news.web.nhk/newsweb/na/nd-20261215de91696",
         "https://news.web.nhk/newsweb/na/nd-20261215de91758",
         "https://news.web.nhk/newsweb/na/nd-20261215de91748",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90512",
         "https://news.web.nhk/newsweb/na/nd-20261212de90508",
         "https://news.web.nhk/newsweb/na/nd-20261211de90221",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74040",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90509"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74040"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/netflix-japan-extra-member/",
