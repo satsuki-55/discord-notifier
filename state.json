@@ -130,6 +130,10 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo#0",
+        "https://www.bbc.co.uk/news/articles/cwd018y104r8o#1",
+        "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo#0",
+        "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo#1",
         "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o#1",
         "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo#0",
         "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#0",
@@ -325,11 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cmn50nrwykewo#1",
         "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#0",
         "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o#0",
-        "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#0",
-        "https://www.bbc.co.uk/news/articles/cm62y945g52wo#1",
-        "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo#1",
-        "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo#0",
-        "https://www.bbc.co.uk/news/articles/cq23j55pjzryo#0"
+        "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261215de92116",
@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90770"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/google-gemini-voice-speed-setting/",
         "https://www.gizmodo.jp/article/2612-ultrasonic-air-leak-detection-robot/",
         "https://www.gizmodo.jp/article/data-center-electricity-bill-mystery/",
         "https://www.gizmodo.jp/article/dune-movie-ai/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/final-e1000-usb-c/",
         "https://www.gizmodo.jp/article/2612-typixdeck-pro-handheld-pc/",
         "https://www.gizmodo.jp/article/2612-bitcoin-quantum-panic-countermeasures/",
-        "https://www.gizmodo.jp/article/insta360-ace-pro-3_mirrorless_action_cam/",
-        "https://www.gizmodo.jp/article/2612-google-ai-personalized-tv-show-patent/"
+        "https://www.gizmodo.jp/article/insta360-ace-pro-3_mirrorless_action_cam/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
