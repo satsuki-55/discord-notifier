@@ -15,14 +15,8 @@ for TOOL in git git-remote-http git-remote-https git-credential-osxkeychain; do
 done
 # Git normally tells its credential helper to store/erase credentials too.
 # This probe deliberately forwards GET only and ignores every other operation.
-cat > "$APP/Contents/MacOS/git-credential-readonly-keychain" <<'HELPER'
-#!/bin/sh
-if [ "${1:-}" = get ]; then
-  exec "$(dirname "$0")/git-credential-osxkeychain" get
-fi
-exit 0
-HELPER
-chmod +x "$APP/Contents/MacOS/git-credential-readonly-keychain"
+/usr/bin/xcrun clang -Wall -Wextra -Werror "$SOURCE_DIR/credential-helper.c" -o "$APP/Contents/MacOS/git-credential-readonly-keychain"
+/usr/bin/codesign --force --sign - --entitlements "$SOURCE_DIR/git-entitlements.plist" "$APP/Contents/MacOS/git-credential-readonly-keychain"
 /usr/bin/xcrun swiftc -module-cache-path "$CACHE" -framework AppKit "$SOURCE_DIR/main.swift" -o "$APP/Contents/MacOS/GitHubFolderProbe"
 /usr/bin/python3 - "$APP" <<'PY'
 import pathlib, plistlib, sys
