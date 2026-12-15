@@ -331,6 +331,7 @@
         "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91823",
         "https://news.web.nhk/newsweb/na/nd-20261215de91797",
         "https://news.web.nhk/newsweb/na/nd-20261215de91802",
         "https://news.web.nhk/newsweb/na/nd-20261215de91783",
@@ -529,10 +530,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90551",
         "https://news.web.nhk/newsweb/na/nd-20261212de90543",
         "https://news.web.nhk/newsweb/na/nd-20261212de90532",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90540",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90528"
+        "https://news.web.nhk/newsweb/na/nd-20261212de90540"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/plant_powered_seed_sowing_robot/",
         "https://www.gizmodo.jp/article/2612-treedix-usb-cable-tester/",
         "https://www.gizmodo.jp/article/netflix-japan-extra-member/",
         "https://www.gizmodo.jp/article/ai-road-sense_chassis-control/",
@@ -731,8 +732,7 @@
         "https://www.gizmodo.jp/article/christmas-eve-supermoon-2026/",
         "https://www.gizmodo.jp/article/2612-draduck-physical-ai-duck-robot/",
         "https://www.gizmodo.jp/article/2612-cloud-ai-work-pc-spec/",
-        "https://www.gizmodo.jp/article/fangchengbao-ti9_retractable_steering_wheel/",
-        "https://www.gizmodo.jp/article/2d07c9d2-d9a2-4a9e-b818-145a589c7ddc/"
+        "https://www.gizmodo.jp/article/fangchengbao-ti9_retractable_steering_wheel/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
