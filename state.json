@@ -330,6 +330,8 @@
         "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91729",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91733",
         "https://news.web.nhk/newsweb/na/nd-20261215de91736",
         "https://news.web.nhk/newsweb/na/nd-20261215de91727",
         "https://news.web.nhk/newsweb/na/nd-20261215de91706",
@@ -527,9 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90509",
         "https://news.web.nhk/newsweb/na/nd-20261212de90501",
         "https://news.web.nhk/newsweb/na/nd-20261211de90483",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90486",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90434",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90482"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90486"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ai-road-sense_chassis-control/",
