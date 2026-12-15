@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92180",
         "https://news.web.nhk/newsweb/na/nd-20261216de92198",
         "https://news.web.nhk/newsweb/na/nd-20261216de92182",
         "https://news.web.nhk/newsweb/na/nd-20261215de91882",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90942",
         "https://news.web.nhk/newsweb/na/nd-20261213de90941",
         "https://news.web.nhk/newsweb/na/nd-20261213de90928",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90923",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90909"
+        "https://news.web.nhk/newsweb/na/nd-20261213de90923"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/xiaomi_smart-speaker-2-pro/",
