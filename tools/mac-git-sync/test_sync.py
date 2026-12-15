@@ -39,6 +39,21 @@ class SyncTests(unittest.TestCase):
         run(repo, 'add', name)
         run(repo, 'commit', '-m', 'test')
 
+    def test_permission_error_includes_diagnostic(self):
+        from unittest.mock import patch
+        result = subprocess.CompletedProcess([], 128, '', "fatal: cannot change directory: Operation not permitted")
+        with patch.object(module, 'git', return_value=result):
+            with self.assertRaisesRegex(RuntimeError, 'Operation not permitted'):
+                module.checked(self.local, 'rev-parse', '--show-toplevel')
+
+    def test_error_redacts_remote_credentials(self):
+        from unittest.mock import patch
+        result = subprocess.CompletedProcess([], 128, '', 'fatal: https://user:secret@example.com/repo failed')
+        with patch.object(module, 'git', return_value=result):
+            with self.assertRaises(RuntimeError) as error:
+                module.checked(self.local, 'fetch')
+            self.assertNotIn('secret', str(error.exception))
+
     def test_push_committed_work(self):
         self.commit(self.local, 'local.txt', 'new')
         self.assertTrue(module.sync(self.local).startswith('synced:'))

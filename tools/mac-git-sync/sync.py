@@ -4,6 +4,7 @@ import argparse
 import fcntl
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import time
@@ -19,7 +20,10 @@ def git(repo, *args):
 def checked(repo, *args):
     result = git(repo, *args)
     if result.returncode:
-        raise RuntimeError('git ' + args[0] + ' failed')
+        detail = result.stderr.strip()[-1200:]
+        # Preserve diagnostics but never include credential-bearing remote URLs.
+        detail = re.sub(r'https?://[^\s]+', '[remote URL]', detail)
+        raise RuntimeError('git ' + args[0] + ' failed: ' + detail)
     return result.stdout.strip()
 
 
