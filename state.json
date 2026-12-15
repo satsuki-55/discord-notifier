@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo#1",
         "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo#1",
         "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#1",
         "https://www.bbc.co.uk/news/articles/cjkgke6146yyo#0",
@@ -328,8 +329,7 @@
         "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo#0",
         "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#0",
         "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#1",
-        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#1",
-        "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#0"
+        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261216de92182",
@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90905"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/xiaomi_smart-speaker-2-pro/",
         "https://www.gizmodo.jp/article/2612-smart-glasses-zuckoff-app/",
         "https://www.gizmodo.jp/article/2612-openai-revenue-target-miss/",
         "https://www.gizmodo.jp/article/2612-huawei-watch-d3-blood-pressure-smartwatch/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-strongest-el-nino-forecast/",
         "https://www.gizmodo.jp/article/2612-muse-free-1-billion-tokens/",
         "https://www.gizmodo.jp/article/scientific-sugoi-stories-kzr/",
-        "https://www.gizmodo.jp/article/2612-oled-macbook-pro-pwm-flicker-investigation/",
-        "https://www.gizmodo.jp/article/intel-arc-pro-b65-super_new-gpu/"
+        "https://www.gizmodo.jp/article/2612-oled-macbook-pro-pwm-flicker-investigation/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
