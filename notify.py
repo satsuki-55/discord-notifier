@@ -170,6 +170,29 @@ def fetch_youtube_recent_from_page(channel_id, limit=5):
     raise RuntimeError("YouTube video list contains no readable videos")
 
 
+def youtube_video_is_public(video_id):
+    """Require a playable public watch page; feed publication alone is insufficient."""
+    url = "https://www.youtube.com/watch?" + urllib.parse.urlencode({"v": video_id})
+    request = urllib.request.Request(url, headers=REQUEST_HEADERS)
+    with urllib.request.urlopen(request, timeout=30) as response:
+        page = response.read().decode("utf-8")
+    match = re.search(r"(?:var\s+)?ytInitialPlayerResponse\s*=\s*", page)
+    if not match:
+        raise ValueError("YouTube playback status not found")
+    player, _ = json.JSONDecoder().raw_decode(page[match.end():])
+    details = player.get("videoDetails", {})
+    if details.get("videoId") != video_id:
+        raise ValueError("YouTube playback video ID mismatch")
+    if details.get("isUpcoming") or details.get("isPrivate"):
+        return False
+    if player.get("playabilityStatus", {}).get("status") != "OK":
+        return False
+    broadcast = player.get("microformat", {}).get("playerMicroformatRenderer", {}).get("liveBroadcastDetails", {})
+    if broadcast and not broadcast.get("isLiveNow") and not broadcast.get("endTimestamp"):
+        return False
+    return True
+
+
 class ChannelImageParser(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -323,6 +346,10 @@ def handle_youtube_source(source, state):
 
     videos = fetch_youtube_recent(channel_id, limit=5)
 
+    pending_key = f"youtube_pending:{channel_id}"
+    pending = dict(state.get(pending_key, {}))
+    # Keep deferred videos even after they leave the recent-five window.
+    videos = videos + [v for vid, v in pending.items() if vid not in {x["id"] for x in videos}]
     if not videos:
         print(f"[{name}] No videos found.")
         print(f"[{name}] Took {time.perf_counter() - start_time:.2f}s")
@@ -360,11 +387,26 @@ def handle_youtube_source(source, state):
             f"Webhook secret not found: DISCORD_WEBHOOK_{webhook_name.upper()}"
         )
 
-    avatar_url = fetch_youtube_avatar(channel_id)
+    avatar_url = None
     for latest in new_videos:
+        pending[latest["id"]] = latest
+        state[pending_key] = pending
+        try:
+            is_public = youtube_video_is_public(latest["id"])
+        except (urllib.error.URLError, OSError, ValueError) as error:
+            print(f"[{name}] Playback check failed ({type(error).__name__}); retry later: {latest['id']}")
+            continue
+        if not is_public:
+            print(f"[{name}] Not publicly playable yet; deferred: {latest['id']}")
+            continue
+        if avatar_url is None:
+            avatar_url = fetch_youtube_avatar(channel_id)
         content = f"{latest['title']}\n{latest['link']}"
         send_discord(webhook_url, content, username=name, avatar_url=avatar_url)
         sent_ids.insert(0, latest["id"])
+        pending.pop(latest["id"], None)
+        if not pending:
+            state.pop(pending_key, None)
         # Retain successful sends even if a later send fails in this batch.
         state[state_key] = sent_ids[:200]
         state.pop(old_state_key, None)

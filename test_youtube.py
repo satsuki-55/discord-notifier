@@ -47,6 +47,11 @@ class YouTubeFallbackTests(unittest.TestCase):
 
 
 class YouTubeHistoryTests(unittest.TestCase):
+    def setUp(self):
+        check = patch("notify.youtube_video_is_public", return_value=True)
+        check.start()
+        self.addCleanup(check.stop)
+
     source = {"name": "Test", "channel_id": "channel", "webhook": "test"}
 
     def handle(self, state, video_id, failure=None):
@@ -81,7 +86,8 @@ class YouTubeHistoryTests(unittest.TestCase):
                 state = {"youtube:channel": previous}
                 with self.assertRaises(RuntimeError):
                     self.handle(state, "B", RuntimeError("send failed"))
-                self.assertEqual(state, {"youtube:channel": previous})
+                self.assertEqual(state["youtube:channel"], previous)
+                self.assertIn("B", state["youtube_pending:channel"])
 
     def test_history_is_limited_to_200(self):
         state = {"youtube:channel": [str(i) for i in range(200)]}
@@ -92,6 +98,11 @@ class YouTubeHistoryTests(unittest.TestCase):
 
 
 class ChannelIdentityTests(unittest.TestCase):
+    def setUp(self):
+        check = patch("notify.youtube_video_is_public", return_value=True)
+        check.start()
+        self.addCleanup(check.stop)
+
     def test_channel_image_meta_attribute_order_and_entities(self):
         page = b'<meta content="https://yt3.example/icon?a=1&amp;b=2" property="og:image">'
         with patch("notify.urllib.request.urlopen", return_value=io.BytesIO(page)):
@@ -103,7 +114,8 @@ class ChannelIdentityTests(unittest.TestCase):
         with patch("notify.fetch_youtube_recent", return_value=[{"id": "new", "title": "Title", "link": "mock"}]), patch("notify.get_webhook_url", return_value="mock"), patch("notify.fetch_youtube_avatar", side_effect=ValueError("missing image")), patch("notify.send_discord") as send:
             with self.assertRaises(ValueError):
                 notify.handle_youtube_source(source, state)
-            self.assertEqual(state, {"youtube:channel": ["old"]})
+            self.assertEqual(state["youtube:channel"], ["old"])
+            self.assertIn("new", state["youtube_pending:channel"])
             send.assert_not_called()
 
     def test_nine_channels_have_individual_names_and_icons(self):
@@ -130,6 +142,11 @@ class ChannelIdentityTests(unittest.TestCase):
 
 
 class RecentVideoTests(unittest.TestCase):
+    def setUp(self):
+        check = patch("notify.youtube_video_is_public", return_value=True)
+        check.start()
+        self.addCleanup(check.stop)
+
     def test_rss_sorts_dates_deduplicates_and_limits_to_five(self):
         entries = ''.join(f'<entry><yt:videoId>{n}</yt:videoId><title>T{n}</title><published>2026-12-08T00:0{n}:00Z</published></entry>' for n in [1, 4, 2, 6, 3, 5, 6])
         xml = ('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015">' + entries + '</feed>').encode()
@@ -145,6 +162,7 @@ class RecentVideoTests(unittest.TestCase):
                 notify.handle_youtube_source(source, state)
             self.assertEqual([c.args[1] for c in send.call_args_list], ['B\nB', 'C\nC'])
             self.assertEqual(state['youtube:channel'], ['B', 'A'])
+            self.assertIn('C', state['youtube_pending:channel'])
         state = notify.json.loads(notify.json.dumps(state))
         with patch("notify.fetch_youtube_recent", return_value=videos), patch("notify.fetch_youtube_avatar", return_value="https://example.com/icon"), patch("notify.get_webhook_url", return_value="mock"), patch("notify.time.sleep"), patch("notify.send_discord") as send:
             notify.handle_youtube_source(source, state)
@@ -157,6 +175,45 @@ class RecentVideoTests(unittest.TestCase):
         page = ('var ytInitialData = ' + notify.json.dumps(data) + ';').encode()
         with patch("notify.urllib.request.urlopen", return_value=io.BytesIO(page)):
             self.assertEqual([v['id'] for v in notify.fetch_youtube_recent_from_page('channel')], ['6', '5', '4', '3', '2'])
+
+
+class PublicVideoTests(unittest.TestCase):
+    def check_player(self, player):
+        page = ('var ytInitialPlayerResponse = ' + notify.json.dumps(player) + ';').encode()
+        with patch('notify.urllib.request.urlopen', return_value=io.BytesIO(page)):
+            return notify.youtube_video_is_public('video')
+
+    def test_public_upcoming_offline_and_live(self):
+        base = {'videoDetails': {'videoId': 'video'}, 'playabilityStatus': {'status': 'OK'}}
+        self.assertTrue(self.check_player(base))
+        for details in ({'isUpcoming': True}, {'isPrivate': True}):
+            player = dict(base, videoDetails=dict(videoId='video', **details))
+            self.assertFalse(self.check_player(player))
+        self.assertFalse(self.check_player(dict(base, playabilityStatus={'status': 'LIVE_STREAM_OFFLINE'})))
+        for broadcast, expected in [({'startTimestamp': 'future'}, False), ({'isLiveNow': True}, True), ({'endTimestamp': 'past'}, True)]:
+            player = dict(base, microformat={'playerMicroformatRenderer': {'liveBroadcastDetails': broadcast}})
+            self.assertEqual(self.check_player(player), expected)
+
+    def test_missing_status_does_not_assume_public(self):
+        with patch('notify.urllib.request.urlopen', return_value=io.BytesIO(b'<html/>')):
+            with self.assertRaises(ValueError):
+                notify.youtube_video_is_public('video')
+
+    def test_deferred_video_not_sent_until_public_even_outside_window(self):
+        source = {'name': 'Test', 'channel_id': 'channel', 'webhook': 'youtube'}
+        video = {'id': 'video', 'title': 'Premiere', 'link': 'link'}
+        state = {'youtube:channel': ['old']}
+        with patch('notify.fetch_youtube_recent', return_value=[video]), patch('notify.get_webhook_url', return_value='mock'), patch('notify.youtube_video_is_public', return_value=False), patch('notify.send_discord') as send:
+            notify.handle_youtube_source(source, state)
+            send.assert_not_called()
+            self.assertEqual(state['youtube:channel'], ['old'])
+            self.assertIn('video', state['youtube_pending:channel'])
+        state = notify.json.loads(notify.json.dumps(state))
+        with patch('notify.fetch_youtube_recent', return_value=[]), patch('notify.get_webhook_url', return_value='mock'), patch('notify.youtube_video_is_public', return_value=True), patch('notify.fetch_youtube_avatar', return_value='icon'), patch('notify.time.sleep'), patch('notify.send_discord') as send:
+            notify.handle_youtube_source(source, state)
+            self.assertEqual(send.call_count, 1)
+            self.assertEqual(state['youtube:channel'], ['video', 'old'])
+            self.assertNotIn('youtube_pending:channel', state)
 
 
 if __name__ == "__main__":
