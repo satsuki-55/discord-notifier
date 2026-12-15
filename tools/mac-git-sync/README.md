@@ -46,7 +46,8 @@ cat "$HOME/Library/Application Support/CommitGitSync/status.json"
 - `paused: changes conflict`：競合しています。手動での統合が必要です。
 - `error: git fetch failed` 等：通信や認証を確認してください。
 
-**現状はデスクトップ通知を出さず、状態ファイル・ログに記録します。** 常駐登録そのものの成功と、各リポジトリの同期成功は別です。
+**新しいエラー・競合が発生すると、Macに「GitHub自動同期」というタイトルの通知を出します。** 同じエラーが継続する間は繰り返さず、同期成功を確認した後に再発した場合は再通知します。複数リポジトリの新規エラーは1件にまとめます。編集中・別ブランチ・Git操作中の見送りでは通知しません。
+通知の詳細は状態ファイル・ログで確認します。常駐登録そのものの成功と、各リポジトリの同期成功は別です。macOSの通知許可や集中モードで画面に出ない場合があります。通知はAppleScriptの `display notification` を使い、リポジトリ名だけを表示します。URL・認証情報やGitの詳細エラーは通知本文に含めません。Macでの初回動作時に通知を許可してください。
 
 ```bash
 cat "$HOME/Library/Logs/CommitGitSync/error.log"

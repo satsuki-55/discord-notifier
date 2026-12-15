@@ -70,6 +70,38 @@ def sync(repo, branch='main', expected_remote=None):
     return 'synced: ' + head[:12]
 
 
+def display_notification(names):
+    # Repository names only: keep paths, remote URLs and Git diagnostics off-screen.
+    message = '、'.join(names) + ' の同期が止まっています。状態ファイルを確認してください。'
+    def literal(value):
+        return '"' + value.replace('\\', '\\\\').replace('"', '\\"').replace('\n', ' ') + '"'
+    script = 'display notification ' + literal(message) + ' with title "GitHub自動同期"'
+    subprocess.run(['/usr/bin/osascript', '-'], input=script, text=True,
+                   capture_output=True, timeout=15, check=True)
+
+
+def notify_new_errors(state_dir, results):
+    path = state_dir / 'notified-errors.json'
+    previous = json.loads(path.read_text()) if path.exists() else {}
+    updated = dict(previous)
+    new_errors = []
+    for repo, result in results.items():
+        if result.startswith('synced:'):
+            updated.pop(repo, None)
+        elif result.startswith('error:') or result.startswith((
+                'paused: changes conflict', 'paused: remote changed', 'paused: upstream mismatch')):
+            # Ignore changing diagnostic details so the same failure cannot spam.
+            fingerprint = ': '.join(result.split(': ', 2)[:2])
+            if previous.get(repo) != fingerprint:
+                new_errors.append(Path(repo).name)
+            updated[repo] = fingerprint
+    if new_errors:
+        display_notification(new_errors)
+    temp = state_dir / 'notified-errors.tmp'
+    temp.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + '\n')
+    temp.replace(path)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--config', required=True)
@@ -100,6 +132,10 @@ def main():
         temp.replace(target)
         if previous != results:
             print(json.dumps(status, ensure_ascii=False), flush=True)
+        try:
+            notify_new_errors(state_dir, results)
+        except (OSError, ValueError, subprocess.SubprocessError) as error:
+            print('Desktop notification failed: ' + type(error).__name__, flush=True)
 
 
 if __name__ == '__main__':

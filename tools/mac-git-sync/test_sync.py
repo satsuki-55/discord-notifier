@@ -97,6 +97,43 @@ class SyncTests(unittest.TestCase):
         run(self.local, 'checkout', '-b', 'work')
         self.assertIn('different branch', module.sync(self.local))
 
+class NotificationTests(unittest.TestCase):
+    def test_repeat_suppression_and_recovery(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as directory, patch.object(module, 'display_notification') as notify:
+            state = Path(directory)
+            errors = {'/repo/a': 'error: git fetch failed: network A'}
+            module.notify_new_errors(state, errors)
+            notify.assert_called_once_with(['a'])
+            module.notify_new_errors(state, {'/repo/a': 'error: git fetch failed: network B'})
+            module.notify_new_errors(state, {'/repo/a': 'skipped: uncommitted files'})
+            module.notify_new_errors(state, errors)
+            self.assertEqual(notify.call_count, 1)
+            module.notify_new_errors(state, {'/repo/a': 'synced: abc'})
+            module.notify_new_errors(state, errors)
+            self.assertEqual(notify.call_count, 2)
+
+    def test_conflict_notification_batches_repositories(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as directory, patch.object(module, 'display_notification') as notify:
+            module.notify_new_errors(Path(directory), {'/repo/a': 'paused: changes conflict; manual merge required', '/repo/b': 'error: git push failed', '/repo/c': 'skipped: different branch'})
+            notify.assert_called_once_with(['a', 'b'])
+
+    def test_notification_failure_retries(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as directory, patch.object(module, 'display_notification', side_effect=OSError):
+            with self.assertRaises(OSError):
+                module.notify_new_errors(Path(directory), {'/repo/a': 'error: git fetch failed'})
+            self.assertFalse((Path(directory) / 'notified-errors.json').exists())
+
+    def test_desktop_payload_does_not_use_shell(self):
+        from unittest.mock import patch
+        with patch.object(module.subprocess, 'run') as run:
+            module.display_notification(['a"b'])
+            self.assertEqual(run.call_args.args[0], ['/usr/bin/osascript', '-'])
+            self.assertIn('a\\"b', run.call_args.kwargs['input'])
+            self.assertNotIn('shell', run.call_args.kwargs)
+
 
 if __name__ == '__main__':
     unittest.main()
