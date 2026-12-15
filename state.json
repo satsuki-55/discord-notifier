@@ -128,6 +128,10 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0",
+        "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#0",
+        "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o#0",
+        "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#1",
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0",
         "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o#0",
         "https://www.bbc.co.uk/news/articles/cm9q8rv8g051o#0",
@@ -323,13 +327,10 @@
         "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#0",
         "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
         "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#1",
-        "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#0",
-        "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo#2",
-        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#3",
-        "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0",
-        "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0"
+        "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91682",
         "https://news.web.nhk/newsweb/na/nd-20261215de91664",
         "https://news.web.nhk/newsweb/na/nd-20261215de91668",
         "https://news.web.nhk/newsweb/na/nd-20261215de91678",
@@ -528,8 +529,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90492",
         "https://news.web.nhk/newsweb/na/nd-20261212de90493",
         "https://news.web.nhk/newsweb/na/nd-20261212de90505",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90494",
-        "https://news.web.nhk/newsweb/na/nd-20261212de90504"
+        "https://news.web.nhk/newsweb/na/nd-20261212de90494"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/microsoft_ai-datacenter_noise_lawsuit/",
