@@ -331,6 +331,7 @@
         "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91764",
         "https://news.web.nhk/newsweb/na/nd-20261215de91750",
         "https://news.web.nhk/newsweb/na/nd-20261215de91696",
         "https://news.web.nhk/newsweb/na/nd-20261215de91758",
@@ -529,8 +530,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261212de90513",
         "https://news.web.nhk/newsweb/na/nd-20261212de90512",
         "https://news.web.nhk/newsweb/na/nd-20261212de90508",
-        "https://news.web.nhk/newsweb/na/nd-20261211de90221",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74040"
+        "https://news.web.nhk/newsweb/na/nd-20261211de90221"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/netflix-japan-extra-member/",
@@ -820,6 +820,7 @@
         "ZGl4ASCLHpM"
     ],
     "youtube:UC9WMsQHOevJPa7tAIRAri7g": [
+        "HfifPyZufwQ",
         "A24tiZtn9uo",
         "m-kRkiLCj58",
         "ijo3AzMmWu4",
