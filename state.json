@@ -332,6 +332,8 @@
         "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92201",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92200",
         "https://news.web.nhk/newsweb/na/nd-20261216de92180",
         "https://news.web.nhk/newsweb/na/nd-20261216de92198",
         "https://news.web.nhk/newsweb/na/nd-20261216de92182",
@@ -529,11 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90955",
         "https://news.web.nhk/newsweb/na/nd-20261213de90954",
         "https://news.web.nhk/newsweb/na/nd-20261213de90942",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90941",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90928",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90923"
+        "https://news.web.nhk/newsweb/na/nd-20261213de90941"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-new-euro-banknotes-birds-design/",
         "https://www.gizmodo.jp/article/xiaomi_smart-speaker-2-pro/",
         "https://www.gizmodo.jp/article/2612-smart-glasses-zuckoff-app/",
         "https://www.gizmodo.jp/article/2612-openai-revenue-target-miss/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/roseselsa-distant-mountain-50-headphone/",
         "https://www.gizmodo.jp/article/2612-strongest-el-nino-forecast/",
         "https://www.gizmodo.jp/article/2612-muse-free-1-billion-tokens/",
-        "https://www.gizmodo.jp/article/scientific-sugoi-stories-kzr/",
-        "https://www.gizmodo.jp/article/2612-oled-macbook-pro-pwm-flicker-investigation/"
+        "https://www.gizmodo.jp/article/scientific-sugoi-stories-kzr/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
