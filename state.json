@@ -130,6 +130,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cr8682j969d2o#0",
+        "https://www.bbc.co.uk/news/articles/cmg46747990qo#1",
         "https://www.bbc.co.uk/news/articles/ck782pyp35jeo#1",
         "https://www.bbc.co.uk/news/articles/c3pw4glkp202o#1",
         "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#0",
@@ -327,11 +329,10 @@
         "https://www.bbc.co.uk/news/articles/cm9q8rv8g051o#0",
         "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo#1",
         "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#0",
-        "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#1",
-        "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#1",
-        "https://www.bbc.co.uk/news/articles/cr8682j969d2o#0"
+        "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92765",
         "https://news.web.nhk/newsweb/na/nd-20261217de92775",
         "https://news.web.nhk/newsweb/na/nd-20261217de92770",
         "https://news.web.nhk/newsweb/na/nd-20261216de92695",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91549",
         "https://news.web.nhk/newsweb/na/nd-20261214de91500",
         "https://news.web.nhk/newsweb/na/nd-20261214de91489",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91509",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91515"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91509"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/35-years-old-starts-invest-with-meta-muse-1/",
