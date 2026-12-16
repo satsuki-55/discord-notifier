@@ -130,6 +130,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw143dyg47m4o#0",
+        "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo#1",
+        "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo#1",
         "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo#1",
         "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo#0",
         "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo#1",
@@ -326,12 +329,10 @@
         "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o#1",
         "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno#0",
         "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo#1",
-        "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0",
-        "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o#1",
-        "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo#0",
-        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#0"
+        "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92212",
         "https://news.web.nhk/newsweb/na/nd-20261216de92206",
         "https://news.web.nhk/newsweb/na/nd-20261216de92208",
         "https://news.web.nhk/newsweb/na/nd-20261216de92201",
@@ -530,10 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90911",
         "https://news.web.nhk/newsweb/na/nd-20261213de90969",
         "https://news.web.nhk/newsweb/na/nd-20261213de90949",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90955",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90954"
+        "https://news.web.nhk/newsweb/na/nd-20261213de90955"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/philadelphia-bridge-renovation-delay-datacenter/",
         "https://www.gizmodo.jp/article/2612-australia-sns-ban-one-year-later/",
         "https://www.gizmodo.jp/article/iphone-duo_folding-test_1million/",
         "https://www.gizmodo.jp/article/2612-new-euro-banknotes-birds-design/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/nothing-ear-note-ai-recorder/",
         "https://www.gizmodo.jp/article/2612-titan-2-elite-physical-keyboard-smartphone/",
         "https://www.gizmodo.jp/article/lunar-cruiser_toyota_jaxa_moon-camping/",
-        "https://www.gizmodo.jp/article/roseselsa-distant-mountain-50-headphone/",
-        "https://www.gizmodo.jp/article/2612-strongest-el-nino-forecast/"
+        "https://www.gizmodo.jp/article/roseselsa-distant-mountain-50-headphone/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
