@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92382",
         "https://news.web.nhk/newsweb/na/nd-20261216de92367",
         "https://news.web.nhk/newsweb/na/nd-20261216de92232",
         "https://news.web.nhk/newsweb/na/nd-20261216de92335",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91034",
         "https://news.web.nhk/newsweb/na/nd-20261214de91036",
         "https://news.web.nhk/newsweb/na/nd-20261214de91027",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90962",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91010"
+        "https://news.web.nhk/newsweb/na/nd-20261213de90962"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/",
