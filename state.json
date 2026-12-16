@@ -130,6 +130,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#0",
+        "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo#0",
+        "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo#1",
         "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po#1",
         "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po#0",
         "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#0",
@@ -326,12 +329,10 @@
         "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#1",
         "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo#1",
         "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo#1",
-        "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo#0",
-        "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#1",
-        "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo#0",
-        "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#0"
+        "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92291",
         "https://news.web.nhk/newsweb/na/nd-20261216de92220",
         "https://news.web.nhk/newsweb/na/nd-20261216de92229",
         "https://news.web.nhk/newsweb/na/nd-20261216de92240",
@@ -530,10 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90970",
         "https://news.web.nhk/newsweb/na/nd-20261213de90974",
         "https://news.web.nhk/newsweb/na/nd-20261213de90956",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91000",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90971"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91000"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review/",
         "https://www.gizmodo.jp/article/2612-bmw-pixelwerks-ai-wheelchair/",
         "https://www.gizmodo.jp/article/2612-microwave-ramen-maker/",
         "https://www.gizmodo.jp/article/2612-apple-audio-intelligence-delay/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/",
         "https://www.gizmodo.jp/article/lenovo-yoga-slim-7i-ultra/",
         "https://www.gizmodo.jp/article/lego_star-wars_50th-anniversary_new-sets/",
-        "https://www.gizmodo.jp/article/2612-elecom-usb-c-audio-adapter-charging/",
-        "https://www.gizmodo.jp/article/2612-alexa-plus-review/"
+        "https://www.gizmodo.jp/article/2612-elecom-usb-c-audio-adapter-charging/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
