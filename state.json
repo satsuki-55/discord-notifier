@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92609",
         "https://news.web.nhk/newsweb/na/nd-20261216de92601",
         "https://news.web.nhk/newsweb/na/nd-20261216de92540",
         "https://news.web.nhk/newsweb/na/nd-20261216de92610",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91274",
         "https://news.web.nhk/newsweb/na/nd-20261214de91080",
         "https://news.web.nhk/newsweb/na/nd-20261214de91263",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91218",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91083"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91218"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/belgium_google_datacenter_construction_halt/",
@@ -892,6 +892,11 @@
             "id": "QDWDTR_3Iv8",
             "title": "【スタレ】限定★５「エレン」は強いのか？無凸で解説。光円錐/遺物/PT編成/凸orモチーフ…全てが分かる！【崩壊スターレイル】",
             "link": "https://youtu.be/QDWDTR_3Iv8"
+        },
+        "XJfrvrMjIsk": {
+            "id": "XJfrvrMjIsk",
+            "title": "【原神】アナスターシャって結局どう？結論を出します。",
+            "link": "https://youtu.be/XJfrvrMjIsk"
         }
     },
     "youtube_pending:UCC05bq9aihDQQFcw7VpRylA": {
