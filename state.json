@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo#0",
         "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo#0",
         "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o#0",
         "https://www.bbc.co.uk/news/videos/ck879z5r53jeo#0",
@@ -328,8 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#1",
         "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#1",
         "https://www.bbc.co.uk/news/articles/c3grek95n90xo#1",
-        "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o#1",
-        "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#1"
+        "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261216de92481",
@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91143"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/",
         "https://www.gizmodo.jp/article/muji_jersey-blouson/",
         "https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/",
         "https://www.gizmodo.jp/article/ibasso-audio_exemplar_10-driver_earphones/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/human-ai-coevolution-natural-selection/",
         "https://www.gizmodo.jp/article/hp_elitebook-x-flip-g2i_review/",
         "https://www.gizmodo.jp/article/2612-nashville-zoo-datacentar-clouded-leopard/",
-        "https://www.gizmodo.jp/article/2612-arm-touchpad-smartwatch-control/",
-        "https://www.gizmodo.jp/article/2612-netflix-ftx-drama-cz-legal-action/"
+        "https://www.gizmodo.jp/article/2612-arm-touchpad-smartwatch-control/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
