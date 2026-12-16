@@ -19,7 +19,7 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
     let projects = ["discord-newsbot", "discord-notifier", "personal-schedule-app", "schedule-app-handoff-2026-11-03", "turn-boss-prototype"]
 
     func applicationDidFinishLaunching(_ notification: Notification) {
-        NSApp.setActivationPolicy(.regular)
+        NSApp.setActivationPolicy(.accessory)
         let menu = NSMenu()
         let item = NSMenuItem()
         menu.addItem(item)
