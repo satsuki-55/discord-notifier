@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92713",
         "https://news.web.nhk/newsweb/na/nd-20261216de92692",
         "https://news.web.nhk/newsweb/na/nd-20261216de92694",
         "https://news.web.nhk/newsweb/na/nd-20261216de92385",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91387",
         "https://news.web.nhk/newsweb/na/nd-20261214de91433",
         "https://news.web.nhk/newsweb/na/nd-20261214de91415",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91174",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91394"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91174"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/",
