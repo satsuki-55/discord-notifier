@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c699ezl09n8xo#0",
         "https://www.bbc.co.uk/news/articles/c699ezl09n8xo#1",
         "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo#0",
         "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo#0",
@@ -328,8 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cq39gmrkx92do#1",
         "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#1",
         "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#0",
-        "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#1",
-        "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#1"
+        "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261216de92540",
@@ -899,6 +899,11 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        },
+        "UZ1_NNip-Mo": {
+            "id": "UZ1_NNip-Mo",
+            "title": "アニメコントまとめ128",
+            "link": "https://youtu.be/UZ1_NNip-Mo"
         }
     }
 }
