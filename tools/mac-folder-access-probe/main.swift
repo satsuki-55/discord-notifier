@@ -126,7 +126,7 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         }
     }
 
-    func git(_ repo: URL, _ arguments: [String]) -> String {
+    func git(_ repo: URL, _ arguments: [String], timeoutSeconds: Double = 45) -> String {
         let process = Process()
         guard let executable = Bundle.main.url(forAuxiliaryExecutable: "git") else {
             return "アプリ内のGit本体が見つかりません。再ビルドしてください。\n"
@@ -154,7 +154,7 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
             let timeout = DispatchWorkItem {
                 if process.isRunning { process.terminate() }
             }
-            DispatchQueue.global().asyncAfter(deadline: .now() + 45, execute: timeout)
+            DispatchQueue.global().asyncAfter(deadline: .now() + timeoutSeconds, execute: timeout)
             let bytes = pipe.fileHandleForReading.readDataToEndOfFile()
             process.waitUntilExit()
             timeout.cancel()
@@ -189,16 +189,22 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
     func checkNetwork(_ root: URL) -> String {
         var result = "確認日時: \(Date())\nGitHubへの接続確認（読み取りのみ）\n\n"
         result += "保存済みの認証を取得するだけで、新しい認証の保存・削除はしません。\nキーチェーンの確認画面が出た場合は、表示内容を確認してください。\n\n"
-        for name in projects {
+        // One anonymous connection and one authenticated connection. Do not
+        // query the same Keychain entry once for every private repository.
+        for (name, needsAuthentication) in [("discord-notifier", false), ("discord-newsbot", true)] {
             let repo = root.appendingPathComponent(name, isDirectory: true)
             guard FileManager.default.fileExists(atPath: repo.path) else { continue }
+            let stage = needsAuthentication ? "非公開リポジトリの認証を確認中（この試行だけ）" : "公開リポジトリへの接続を確認中（認証なし）"
+            let progress = result + stage + "\n"
+            DispatchQueue.main.async { self.output.string = progress }
             let remote = "https://github.com/satsuki-55/\(name).git"
-            result += "[\(name)]\n" + git(repo, [
-                "-c", "credential.helper=", "-c", "credential.helper=readonly-keychain",
-                "-c", "credential.interactive=false", "-c", "http.followRedirects=false",
-                "-c", "http.extraHeader=", "-c", "http.lowSpeedLimit=1",
-                "-c", "http.lowSpeedTime=15", "ls-remote", "--exit-code", remote, "refs/heads/main"
-            ]) + "\n"
+            var options = ["-c", "credential.helper="]
+            if needsAuthentication { options += ["-c", "credential.helper=readonly-keychain"] }
+            options += ["-c", "credential.interactive=false", "-c", "credential.useHttpPath=false",
+                "-c", "http.followRedirects=false", "-c", "http.extraHeader=",
+                "-c", "http.lowSpeedLimit=1", "-c", "http.lowSpeedTime=15",
+                "ls-remote", "--exit-code", remote, "refs/heads/main"]
+            result += "[\(name)]\n" + git(repo, options, timeoutSeconds: needsAuthentication ? 300 : 45) + "\n"
         }
         result += "終了コード0ならリモートのmainを取得できています。公開リポジトリの成功だけでは認証成功の証明にはなりません。非公開リポジトリも成功すれば、その読み取り認証も確認できています。書き込み権限・自動同期はまだ未確認です。"
         return result

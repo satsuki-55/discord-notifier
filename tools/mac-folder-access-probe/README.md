@@ -37,17 +37,19 @@ bash tools/mac-folder-access-probe/build.sh
 
 選択したフォルダ配下のアクセスと、security-scoped bookmarkによる再起動後のアクセスがAppleの仕組みとして用意されています。ただし、今回のGit・認証との組み合わせの動作を保証するものではありません。
 
-## v0.3: GitHub接続の確認
+## v0.4: GitHub接続の確認
 
 アプリを⌘Qで終了して新版を開き、「GitHubへの接続確認」を押します。許可を再利用できない場合はGitHubフォルダを選び直してください。
 
-- 対象5件の `https://github.com/satsuki-55/<名前>.git` に対して `git ls-remote --exit-code ... refs/heads/main` を実行します。
+- v0.4では、認証なしの公開 `discord-notifier` と、認証ありの非公開 `discord-newsbot` の2件のみに対して `git ls-remote --exit-code ... refs/heads/main` を実行します。
 - commit・fetch・pull・pushはしません。リモートの参照読み取りだけです。
 - Gitの一般設定はこの試作では読み込まず、キーチェーン認証ヘルパーを明示指定します。独自の認証ツール・SSH設定などはまだ対応しません。
 - 認証ヘルパーへの操作は `get` だけを通し、`store` / `erase` は無視します。認証情報を表示・ファイル保存・削除しません。ユーザー名・パスワードをチャットに貼る必要はありません。
 - キーチェーンやネット接続についてmacOSが許可を求めた場合は、実際の対象を確認して判断してください。フルディスクアクセスは不要です。
-- 各Gitプロセスに45秒の終了タイマーを付けています。Gitのトレースは無効にし、表示するURLを伏せます。
+- 公開の接続は45秒、非公開の認証確認はパスワード入力を待てるよう300秒の終了タイマーを付けています。Gitのトレースは無効にし、表示するURLを伏せます。
 - 公開リポジトリは認証なしでも取得できるため、その成功だけで認証確認済みとはしません。非公開リポジトリの読み取り成功を別に評価します。
 - 読み取り成功でもpush権限の検証にはなりません。
 
 参考: https://git-scm.com/docs/gitcredentials 、 https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.security.network.client
+
+v0.3は非公開リポジトリごとに同じキーチェーンの許可画面が出る構成だったため、v0.4では認証対象を1件だけにしました。UIに現在の段階を表示し、拒否・失敗した後は他の非公開リポジトリの確認へ進みません。Macのログインパスワードとログインキーチェーンのパスワードが一致していないケースもあるため、入力しても同じ画面が消えない原因がこのループだとは断定しません。

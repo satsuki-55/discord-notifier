@@ -21,7 +21,7 @@ done
 /usr/bin/python3 - "$APP" <<'PY'
 import pathlib, plistlib, sys
 app = pathlib.Path(sys.argv[1])
-info = dict(CFBundleIdentifier='local.commit-git-sync.folder-probe', CFBundleName='GitHubFolderProbe', CFBundleDisplayName='GitHubフォルダのアクセス確認', CFBundleExecutable='GitHubFolderProbe', CFBundlePackageType='APPL', CFBundleVersion='3', CFBundleShortVersionString='0.3', NSHighResolutionCapable=True, NSDocumentsFolderUsageDescription='選択したGitHubフォルダ内のリポジトリを読み取り確認するために使います。')
+info = dict(CFBundleIdentifier='local.commit-git-sync.folder-probe', CFBundleName='GitHubFolderProbe', CFBundleDisplayName='GitHubフォルダのアクセス確認', CFBundleExecutable='GitHubFolderProbe', CFBundlePackageType='APPL', CFBundleVersion='4', CFBundleShortVersionString='0.4', NSHighResolutionCapable=True, NSDocumentsFolderUsageDescription='選択したGitHubフォルダ内のリポジトリを読み取り確認するために使います。')
 (app / 'Contents/Info.plist').write_bytes(plistlib.dumps(info))
 PY
 /usr/bin/codesign --force --sign - --entitlements "$SOURCE_DIR/entitlements.plist" "$APP"
