@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92695",
         "https://news.web.nhk/newsweb/na/nd-20261214de91511",
         "https://news.web.nhk/newsweb/na/nd-20261217de92763",
         "https://news.web.nhk/newsweb/na/nd-20261217de92764",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91509",
         "https://news.web.nhk/newsweb/na/nd-20261214de91515",
         "https://news.web.nhk/newsweb/na/nd-20261214de91512",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91516",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91510"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91516"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-amazon-prime-video-skip-ads-without-extra-fee/",
