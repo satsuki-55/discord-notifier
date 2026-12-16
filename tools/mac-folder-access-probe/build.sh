@@ -2,8 +2,8 @@
 set -euo pipefail
 SOURCE_DIR="$(cd "$(dirname "$0")" && pwd)"
 APP="$SOURCE_DIR/build/GitHubFolderProbe.app"
-CACHE="$(mktemp -d "${TMPDIR:-/tmp/}github-folder-probe.XXXXXX")"
-trap 'rm -rf "$CACHE"' EXIT
+CACHE="$SOURCE_DIR/build/module-cache"
+mkdir -p "$CACHE"
 mkdir -p "$APP/Contents/MacOS"
 # /usr/bin/git is an xcrun shim, which cannot run in App Sandbox.
 GIT_BINARY="$(/usr/bin/xcrun --find git)"
@@ -17,11 +17,11 @@ done
 # This probe deliberately forwards GET only and ignores every other operation.
 /usr/bin/xcrun clang -Wall -Wextra -Werror "$SOURCE_DIR/credential-helper.c" -o "$APP/Contents/MacOS/git-credential-readonly-keychain"
 /usr/bin/codesign --force --sign - --entitlements "$SOURCE_DIR/git-entitlements.plist" "$APP/Contents/MacOS/git-credential-readonly-keychain"
-/usr/bin/xcrun swiftc -module-cache-path "$CACHE" -framework AppKit "$SOURCE_DIR/main.swift" -o "$APP/Contents/MacOS/GitHubFolderProbe"
+/usr/bin/xcrun swiftc -module-cache-path "$CACHE" -framework AppKit -framework UserNotifications -framework ServiceManagement "$SOURCE_DIR/main.swift" "$SOURCE_DIR/SyncEngine.swift" -o "$APP/Contents/MacOS/GitHubFolderProbe"
 /usr/bin/python3 - "$APP" <<'PY'
 import pathlib, plistlib, sys
 app = pathlib.Path(sys.argv[1])
-info = dict(CFBundleIdentifier='local.commit-git-sync.folder-probe', CFBundleName='GitHubFolderProbe', CFBundleDisplayName='GitHubフォルダのアクセス確認', CFBundleExecutable='GitHubFolderProbe', CFBundlePackageType='APPL', CFBundleVersion='4', CFBundleShortVersionString='0.4', NSHighResolutionCapable=True, NSDocumentsFolderUsageDescription='選択したGitHubフォルダ内のリポジトリを読み取り確認するために使います。')
+info = dict(CFBundleIdentifier='local.commit-git-sync.folder-probe', CFBundleName='GitHubFolderProbe', CFBundleDisplayName='GitHub自動同期', CFBundleExecutable='GitHubFolderProbe', CFBundlePackageType='APPL', CFBundleVersion='5', CFBundleShortVersionString='1.0', NSHighResolutionCapable=True, NSDocumentsFolderUsageDescription='選択したGitHubフォルダ内のリポジトリを読み取り確認するために使います。')
 (app / 'Contents/Info.plist').write_bytes(plistlib.dumps(info))
 PY
 /usr/bin/codesign --force --sign - --entitlements "$SOURCE_DIR/entitlements.plist" "$APP"

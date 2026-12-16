@@ -1,4 +1,6 @@
 import AppKit
+import UserNotifications
+import ServiceManagement
 
 final class ProbeApp: NSObject, NSApplicationDelegate {
     var window: NSWindow!
@@ -6,6 +8,13 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
     var chooseButton: NSButton!
     var testButton: NSButton!
     var networkButton: NSButton!
+    var syncButton: NSButton!
+    var loginButton: NSButton!
+    var statusItem: NSStatusItem!
+    var timer: Timer?
+    var busy = false
+    var autoRunning = false
+    var notified: [String: String] = UserDefaults.standard.dictionary(forKey: "notifiedSyncErrors") as? [String: String] ?? [:]
     let bookmarkKey = "selectedGitHubFolder"
     let projects = ["discord-newsbot", "discord-notifier", "personal-schedule-app", "schedule-app-handoff-2026-11-03", "turn-boss-prototype"]
 
@@ -20,10 +29,10 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         NSApp.mainMenu = menu
 
         window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 740, height: 500), styleMask: [.titled, .closable, .miniaturizable, .resizable], backing: .buffered, defer: false)
-        window.title = "GitHubフォルダのアクセス確認"
+        window.title = "GitHub自動同期"
         window.center()
         let content = window.contentView!
-        let explanation = NSTextField(wrappingLabelWithString: "GitHubフォルダを選び、Gitで読み取れるか確認します。接続確認はGitHubの読み取りのみで、commit・pull・pushは行いません。")
+        let explanation = NSTextField(wrappingLabelWithString: "commit済みの変更を30秒ごとに同期します。未commitのファイルがある場合は見送り、競合時は停止して通知します。")
         explanation.frame = NSRect(x: 20, y: 432, width: 700, height: 48)
         explanation.autoresizingMask = [.width, .minYMargin]
         content.addSubview(explanation)
@@ -43,7 +52,16 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         networkButton.frame = NSRect(x: 20, y: 345, width: 220, height: 32)
         networkButton.autoresizingMask = [.minYMargin]
         content.addSubview(networkButton)
-        let scroll = NSScrollView(frame: NSRect(x: 20, y: 20, width: 700, height: 310))
+        syncButton = NSButton(title: "自動同期を開始", target: self, action: #selector(toggleSync))
+        syncButton.frame = NSRect(x: 250, y: 345, width: 220, height: 32)
+        syncButton.autoresizingMask = [.minYMargin]
+        content.addSubview(syncButton)
+        loginButton = NSButton(checkboxWithTitle: "ログイン時に起動", target: self, action: #selector(toggleLogin))
+        loginButton.frame = NSRect(x: 20, y: 310, width: 220, height: 28)
+        loginButton.autoresizingMask = [.minYMargin]
+        loginButton.state = SMAppService.mainApp.status == .enabled ? .on : .off
+        content.addSubview(loginButton)
+        let scroll = NSScrollView(frame: NSRect(x: 20, y: 20, width: 700, height: 280))
         scroll.autoresizingMask = [.width, .height]
         scroll.hasVerticalScroller = true
         output = NSTextView(frame: scroll.bounds)
@@ -55,11 +73,79 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         scroll.documentView = output
         content.addSubview(scroll)
         output.string = "1.「GitHubフォルダを選ぶ」で Documents/GitHub を選択してください。\n2. 結果を確認したら、⌘Qで終了してアプリを開き直してください。\n3.「保存した許可で再確認」を押すと、許可が維持されたか確認できます。\n\n「GitHubへの接続確認」でリモートの読み取りと既存の認証が使えるかを確認できます。"
+        statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
+        statusItem.button?.title = "Git同期"
+        let statusMenu = NSMenu()
+        let showItem = NSMenuItem(title: "状態を表示", action: #selector(showWindow), keyEquivalent: "")
+        showItem.target = self; statusMenu.addItem(showItem)
+        let stopItem = NSMenuItem(title: "開始／停止", action: #selector(toggleSync), keyEquivalent: "")
+        stopItem.target = self; statusMenu.addItem(stopItem)
+        statusMenu.addItem(withTitle: "終了", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+        statusItem.menu = statusMenu
+        if UserDefaults.standard.bool(forKey: "autoSyncEnabled") {
+            DispatchQueue.main.async { self.startSync() }
+        }
         window.makeKeyAndOrderFront(nil)
         NSApp.activate(ignoringOtherApps: true)
     }
 
-    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { true }
+    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { !autoRunning && !busy }
+
+    func applicationShouldTerminate(_ sender: NSApplication) -> NSApplication.TerminateReply {
+        if busy {
+            output.string += "\n処理中です。停止してから処理完了後に終了してください。"
+            showWindow()
+            return .terminateCancel
+        }
+        return .terminateNow
+    }
+
+    @objc func showWindow() {
+        window.makeKeyAndOrderFront(nil)
+        NSApp.activate(ignoringOtherApps: true)
+    }
+
+    @objc func toggleLogin() {
+        do {
+            if loginButton.state == .on { try SMAppService.mainApp.register() }
+            else { try SMAppService.mainApp.unregister() }
+            if SMAppService.mainApp.status == .requiresApproval {
+                output.string += "\nログイン時の起動は、システム設定のログイン項目で許可が必要です。"
+            }
+        } catch {
+            loginButton.state = SMAppService.mainApp.status == .enabled ? .on : .off
+            output.string += "\nログイン起動の設定失敗: \(error.localizedDescription)"
+        }
+    }
+
+    @objc func toggleSync() {
+        if autoRunning {
+            autoRunning = false
+            UserDefaults.standard.set(false, forKey: "autoSyncEnabled")
+            timer?.invalidate(); timer = nil
+            syncButton.title = "自動同期を開始"
+            statusItem.button?.title = "Git同期・停止"
+            output.string += "\n自動同期を停止します。実行中のGit処理がある場合は、その完了を待ちます。"
+        } else { startSync() }
+    }
+
+    func startSync() {
+        guard !autoRunning, UserDefaults.standard.data(forKey: bookmarkKey) != nil else {
+            output.string += "\n先にGitHubフォルダを選択してください。"; return
+        }
+        autoRunning = true
+        UserDefaults.standard.set(true, forKey: "autoSyncEnabled")
+        syncButton.title = "自動同期を停止"
+        statusItem.button?.title = "Git同期・実行中"
+        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
+        timer = Timer.scheduledTimer(withTimeInterval: 30, repeats: true) { _ in self.syncTick() }
+        syncTick()
+    }
+
+    func syncTick() {
+        guard autoRunning, !busy else { return }
+        runSaved(network: false, synchronize: true)
+    }
 
     @objc func selectFolder() {
         let panel = NSOpenPanel()
@@ -86,7 +172,8 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
     @objc func testSaved() { runSaved(network: false) }
     @objc func testNetwork() { runSaved(network: true) }
 
-    func runSaved(network: Bool) {
+    func runSaved(network: Bool, synchronize: Bool = false) {
+        guard !busy else { return }
         guard let data = UserDefaults.standard.data(forKey: bookmarkKey) else {
             output.string = "まだフォルダが選択されていません。最初にフォルダを選んでください。"
             return
@@ -107,15 +194,17 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
                     throw error
                 }
             }
+            busy = true
             chooseButton.isEnabled = false
             testButton.isEnabled = false
             networkButton.isEnabled = false
             output.string = "確認中: \(url.path)\n"
             DispatchQueue.global(qos: .userInitiated).async {
-                let result = network ? self.checkNetwork(url) : self.checkFolder(url)
+                let result = synchronize ? self.syncAll(url) : (network ? self.checkNetwork(url) : self.checkFolder(url))
                 url.stopAccessingSecurityScopedResource()
                 DispatchQueue.main.async {
-                    self.output.string = result
+                    self.output.string = result.replacingOccurrences(of: #"https?://[^\s]+"#, with: "[GitHub URL]", options: .regularExpression)
+                    self.busy = false
                     self.chooseButton.isEnabled = true
                     self.testButton.isEnabled = true
                     self.networkButton.isEnabled = true
@@ -127,13 +216,23 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
     }
 
     func git(_ repo: URL, _ arguments: [String], timeoutSeconds: Double = 45) -> String {
+        gitResult(repo, arguments, timeoutSeconds: timeoutSeconds).display
+    }
+
+    func gitResult(_ repo: URL, _ arguments: [String], timeoutSeconds: Double = 60) -> GitResult {
         let process = Process()
         guard let executable = Bundle.main.url(forAuxiliaryExecutable: "git") else {
-            return "アプリ内のGit本体が見つかりません。再ビルドしてください。\n"
+            return GitResult(code: -1, text: "アプリ内のGit本体が見つかりません。再ビルドしてください。\n")
         }
         process.executableURL = executable
         process.currentDirectoryURL = URL(fileURLWithPath: "/")
-        process.arguments = ["--no-optional-locks", "-C", repo.path] + arguments
+        process.arguments = ["--no-optional-locks", "-C", repo.path,
+            "-c", "credential.helper=", "-c", "credential.helper=readonly-keychain",
+            "-c", "credential.interactive=false", "-c", "credential.useHttpPath=false",
+            "-c", "core.hooksPath=/dev/null", "-c", "core.fsmonitor=false",
+            "-c", "core.pager=cat", "-c", "core.editor=true", "-c", "commit.gpgsign=false",
+            "-c", "http.followRedirects=false", "-c", "http.extraHeader=",
+            "-c", "http.lowSpeedLimit=1", "-c", "http.lowSpeedTime=15"] + arguments
         var environment = ProcessInfo.processInfo.environment
         environment["GIT_TERMINAL_PROMPT"] = "0"
         environment["GIT_OPTIONAL_LOCKS"] = "0"
@@ -159,10 +258,9 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
             process.waitUntilExit()
             timeout.cancel()
             let text = String(decoding: bytes, as: UTF8.self)
-                .replacingOccurrences(of: #"https?://[^\s]+"#, with: "[GitHub URL]", options: .regularExpression)
-            return "終了コード: \(process.terminationStatus)\n\(text.isEmpty ? "（出力なし）\n" : text)"
+            return GitResult(code: process.terminationStatus, text: text)
         } catch {
-            return "Git起動失敗: \(error.localizedDescription)\n"
+            return GitResult(code: -1, text: "Git起動失敗: \(error.localizedDescription)\n")
         }
     }
 
@@ -208,6 +306,41 @@ final class ProbeApp: NSObject, NSApplicationDelegate {
         }
         result += "終了コード0ならリモートのmainを取得できています。公開リポジトリの成功だけでは認証成功の証明にはなりません。非公開リポジトリも成功すれば、その読み取り認証も確認できています。書き込み権限・自動同期はまだ未確認です。"
         return result
+    }
+
+    func syncAll(_ root: URL) -> String {
+        let engine = SyncEngine(run: { repo, args in self.gitResult(repo, args) })
+        var results: [String: String] = [:]
+        for name in projects {
+            let running = DispatchQueue.main.sync { self.autoRunning }
+            if !running { break }
+            let repo = root.appendingPathComponent(name, isDirectory: true)
+            if !FileManager.default.fileExists(atPath: repo.path) { continue }
+            DispatchQueue.main.async { self.output.string = "同期確認中: \(name)\n" }
+            results[name] = engine.synchronize(repo, name: name)
+        }
+        UserDefaults.standard.set(results, forKey: "lastSyncResults")
+        var report = "同期確認日時: \(Date())\n\n"
+        for name in projects { if let result = results[name] { report += "[\(name)] \(result)\n\n" } }
+        var newErrors: [String] = []
+        for (name, result) in results {
+            if result.hasPrefix("同期済み:") { notified.removeValue(forKey: name) }
+            else if result.hasPrefix("エラー:") || result.hasPrefix("停止:") {
+                let fingerprint = String(result.split(separator: "\n").first ?? "").components(separatedBy: ": ").prefix(2).joined(separator: ": ")
+                if notified[name] != fingerprint { newErrors.append(name) }
+                notified[name] = fingerprint
+            }
+        }
+        if !newErrors.isEmpty {
+            let content = UNMutableNotificationContent()
+            content.title = "GitHub自動同期"
+            content.body = newErrors.sorted().joined(separator: "、") + " の同期を確認してください。"
+            content.sound = .default
+            UNUserNotificationCenter.current().add(UNNotificationRequest(identifier: UUID().uuidString, content: content, trigger: nil))
+        }
+        UserDefaults.standard.set(notified, forKey: "notifiedSyncErrors")
+        report += "30秒ごとに確認します。未commitの変更は自動ではcommitしません。"
+        return report
     }
 
     @objc func copyResult() {

@@ -53,3 +53,31 @@ bash tools/mac-folder-access-probe/build.sh
 参考: https://git-scm.com/docs/gitcredentials 、 https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.security.network.client
 
 v0.3は非公開リポジトリごとに同じキーチェーンの許可画面が出る構成だったため、v0.4では認証対象を1件だけにしました。UIに現在の段階を表示し、拒否・失敗した後は他の非公開リポジトリの確認へ進みません。Macのログインパスワードとログインキーチェーンのパスワードが一致していないケースもあるため、入力しても同じ画面が消えない原因がこのループだとは断定しません。
+
+## v1.0: 自動同期
+
+公開・非公開リポジトリへの読み取り接続は実機で成功しました。新版は次の手順で導入します。
+
+1. 旧アプリを⌘Qで終了します。
+2. `bash tools/mac-folder-access-probe/install.sh` を実行します。
+3. 開いたアプリで必要ならGitHubフォルダを選び直し、「自動同期を開始」を押します。
+4. 通知を許可し、「ログイン時に起動」をオンにします。
+
+配置先は `~/Applications/GitHubCommitSync.app` です。旧Python LaunchAgentは登録解除し、plistを `.disabled` に退避します。旧設定・ログは残します。フォルダ選択の許可とキーチェーンの許可が再び必要な場合があります。
+
+- 既存5リポジトリのmainだけを30秒間隔で確認します。編集中、別ブランチ、Git操作中は見送ります。自動commitはしません。
+- リモート変更を取り込み、ローカルcommitを通常pushします。分岐している場合は事前に競合確認し、競合しなければマージcommitを作成します。競合する場合はファイルを変更せず、そのリポジトリの同期を見送ります。force pushはしません。
+- リポジトリ間では同期を続けます。同じエラーの通知は抑制し、復旧後の再発時に通知します。詳細はアプリ内「状態を表示」で確認します。
+- ウィンドウを閉じてもメニューバーの「Git同期」で動き続けます。終了・スリープ中は同期しません。処理が30秒を超える場合は重複実行しません。
+- 「停止」は処理中のGitコマンドの完了を待ちます。処理中の終了は避ける構成です。
+- 通知の表示とログイン起動、実機の自動pushは導入後に確認が必要です。接続テスト成功だけで書き込み成功とは判定しません。
+
+同期エンジンの検証（実際のリポジトリは変更しない一時フォルダのテスト）:
+
+```bash
+xcrun swiftc tools/mac-folder-access-probe/SyncEngine.swift tools/mac-folder-access-probe/test-engine.swift -o /tmp/commit-sync-engine-tests
+/tmp/commit-sync-engine-tests
+```
+
+ログイン起動にはApple標準のSMAppService、通知にはUserNotificationsを使用します。
+参考: https://developer.apple.com/documentation/servicemanagement/smappservice 、 https://developer.apple.com/documentation/usernotifications
