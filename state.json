@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92610",
         "https://news.web.nhk/newsweb/na/nd-20261216de92523",
         "https://news.web.nhk/newsweb/na/nd-20261216de92467",
         "https://news.web.nhk/newsweb/na/nd-20261216de92261",
@@ -530,10 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91218",
         "https://news.web.nhk/newsweb/na/nd-20261214de91083",
         "https://news.web.nhk/newsweb/na/nd-20261214de91180",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91206",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91212"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91206"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/belgium_google_datacenter_construction_halt/",
         "https://www.gizmodo.jp/article/2612-spigen-magsafe-mini-pouch/",
         "https://www.gizmodo.jp/article/2612-apple-watch-ecg-diabetes-ai/",
         "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-netherlands-bone-floor-discovery/",
         "https://www.gizmodo.jp/article/2612-epson-tcform-small-injection-molding/",
         "https://www.gizmodo.jp/article/msi-stealth-16-ai-plus-2026-review/",
-        "https://www.gizmodo.jp/article/human-ai-coevolution-natural-selection/",
-        "https://www.gizmodo.jp/article/hp_elitebook-x-flip-g2i_review/"
+        "https://www.gizmodo.jp/article/human-ai-coevolution-natural-selection/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
@@ -898,6 +898,13 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        }
+    },
+    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
+        "O208Hc2Rtak": {
+            "id": "O208Hc2Rtak",
+            "title": "待っている人がいる後輩",
+            "link": "https://youtu.be/O208Hc2Rtak"
         }
     }
 }
