@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92240",
         "https://news.web.nhk/newsweb/na/nd-20261216de92223",
         "https://news.web.nhk/newsweb/na/nd-20261216de92228",
         "https://news.web.nhk/newsweb/na/nd-20261216de92212",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91000",
         "https://news.web.nhk/newsweb/na/nd-20261213de90971",
         "https://news.web.nhk/newsweb/na/nd-20261214de91007",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90911",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90969"
+        "https://news.web.nhk/newsweb/na/nd-20261213de90911"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/sans-ai-font-ai-scraping/",
