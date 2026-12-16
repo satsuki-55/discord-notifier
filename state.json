@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/c3grek95n90xo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92523",
         "https://news.web.nhk/newsweb/na/nd-20261216de92467",
         "https://news.web.nhk/newsweb/na/nd-20261216de92261",
         "https://news.web.nhk/newsweb/na/nd-20261216de92485",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91083",
         "https://news.web.nhk/newsweb/na/nd-20261214de91180",
         "https://news.web.nhk/newsweb/na/nd-20261214de91206",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91212",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91176"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91212"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-watch-ecg-diabetes-ai/",
