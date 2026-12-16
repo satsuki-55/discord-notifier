@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92335",
         "https://news.web.nhk/newsweb/na/nd-20261216de92305",
         "https://news.web.nhk/newsweb/na/nd-20261216de92315",
         "https://news.web.nhk/newsweb/na/nd-20261216de92314",
@@ -530,10 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90962",
         "https://news.web.nhk/newsweb/na/nd-20261214de91010",
         "https://news.web.nhk/newsweb/na/nd-20261214de91015",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90882",
-        "https://news.web.nhk/newsweb/na/nd-20261213de90946"
+        "https://news.web.nhk/newsweb/na/nd-20261213de90882"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/iphone-privacy-display-rumor/",
         "https://www.gizmodo.jp/article/web-meeting-camera-off-obs/",
         "https://www.gizmodo.jp/article/2612-rema-switch-smart-sunglasses/",
         "https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-netflix-ftx-drama-cz-legal-action/",
         "https://www.gizmodo.jp/article/insta360-snap-selfie-kit/",
         "https://www.gizmodo.jp/article/nike_alphafly-4_review/",
-        "https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/",
-        "https://www.gizmodo.jp/article/lenovo-yoga-slim-7i-ultra/"
+        "https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
