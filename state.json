@@ -332,6 +332,9 @@
         "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92261",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92485",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92459",
         "https://news.web.nhk/newsweb/na/nd-20261216de92481",
         "https://news.web.nhk/newsweb/na/nd-20261216de92448",
         "https://news.web.nhk/newsweb/na/nd-20261216de92439",
@@ -528,10 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91206",
         "https://news.web.nhk/newsweb/na/nd-20261214de91212",
         "https://news.web.nhk/newsweb/na/nd-20261214de91176",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91081",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91113",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91148",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91143"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91081"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/",
