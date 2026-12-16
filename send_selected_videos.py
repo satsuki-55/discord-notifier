@@ -1,4 +1,4 @@
-"""Send selected NON STYLE videos from their own or Yoshimoto's official channel."""
+"""Send selected videos from supported official YouTube channels."""
 import json
 import os
 import re
@@ -39,9 +39,16 @@ def main():
             "https://www.youtube.com/user/yoshimotokogyo",
             "https://www.youtube.com/channel/UCfhfIBo7PhDzpK_Yuyk2OXg",
         ) and re.search(r"NON\s*STYLE", data.get("title", ""), re.IGNORECASE)
-        if not (nonstyle_channel or yoshimoto_nonstyle_video):
-            raise ValueError(f"Video {vid} is not an official NON STYLE video")
-        channel_id = "UCJcyQ-N0sbvwjYpDNXP9tsw" if nonstyle_channel else "UCfhfIBo7PhDzpK_Yuyk2OXg"
+        bokuwata_channel = author_url in (
+            "https://www.youtube.com/@bokuwata_ch",
+            "https://www.youtube.com/channel/UCC05bq9aihDQQFcw7VpRylA",
+        )
+        if not (nonstyle_channel or yoshimoto_nonstyle_video or bokuwata_channel):
+            raise ValueError(f"Video {vid} is not from a supported official channel")
+        if bokuwata_channel:
+            channel_id = "UCC05bq9aihDQQFcw7VpRylA"
+        else:
+            channel_id = "UCJcyQ-N0sbvwjYpDNXP9tsw" if nonstyle_channel else "UCfhfIBo7PhDzpK_Yuyk2OXg"
         avatar = fetch_youtube_avatar(channel_id)
         videos.append((vid, data["title"], data["author_name"], avatar))
 

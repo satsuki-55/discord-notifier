@@ -1,4 +1,4 @@
-name: Send selected NON STYLE videos
+name: Send selected YouTube videos
 
 on:
   workflow_dispatch:
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: send-selected-nonstyle-videos
+  group: send-selected-youtube-videos
   cancel-in-progress: false
 
 jobs:
