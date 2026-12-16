@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/c6742k7n0483o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92730",
         "https://news.web.nhk/newsweb/na/nd-20261216de92660",
         "https://news.web.nhk/newsweb/na/nd-20261216de92724",
         "https://news.web.nhk/newsweb/na/nd-20261216de92723",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91071",
         "https://news.web.nhk/newsweb/na/nd-20261211de89947",
         "https://news.web.nhk/newsweb/na/nd-20261214de91356",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91435",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91449"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91435"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/doritos-bag-mistaken-for-gun-ai-lawsuit/",
