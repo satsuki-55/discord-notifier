@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo#1",
         "https://www.bbc.co.uk/news/articles/c699ezl09n8xo#0",
         "https://www.bbc.co.uk/news/articles/c699ezl09n8xo#1",
         "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo#0",
@@ -328,10 +329,12 @@
         "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#0",
         "https://www.bbc.co.uk/news/articles/cq39gmrkx92do#1",
         "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#1",
-        "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#0",
-        "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#1"
+        "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92647",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92650",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92583",
         "https://news.web.nhk/newsweb/na/nd-20261216de92633",
         "https://news.web.nhk/newsweb/na/nd-20261216de92609",
         "https://news.web.nhk/newsweb/na/nd-20261216de92601",
@@ -528,10 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91298",
         "https://news.web.nhk/newsweb/na/nd-20261214de91289",
         "https://news.web.nhk/newsweb/na/nd-20261111de74042",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91261",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91274",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91080",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91263"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91261"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/apple-1-steve-jobs-50-auction/",
