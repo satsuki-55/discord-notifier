@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92723",
         "https://news.web.nhk/newsweb/na/nd-20261216de92707",
         "https://news.web.nhk/newsweb/na/nd-20261216de92713",
         "https://news.web.nhk/newsweb/na/nd-20261216de92692",
@@ -530,10 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91435",
         "https://news.web.nhk/newsweb/na/nd-20261214de91449",
         "https://news.web.nhk/newsweb/na/nd-20261214de91387",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91433",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91415"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91433"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/doritos-bag-mistaken-for-gun-ai-lawsuit/",
         "https://www.gizmodo.jp/article/2612-gemini-agent-news/",
         "https://www.gizmodo.jp/article/datacenter_waste_heat_swimming-pool/",
         "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/tp-link-archer-router/",
         "https://www.gizmodo.jp/article/2612-school-datacenter-noise-issues/",
         "https://www.gizmodo.jp/article/2612-realforce-rs1-atok45th-split-keyboard/",
-        "https://www.gizmodo.jp/article/2612-spacex-tesla-merger-canceled/",
-        "https://www.gizmodo.jp/article/2612-korea-free-ai-public-service/"
+        "https://www.gizmodo.jp/article/2612-spacex-tesla-merger-canceled/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
