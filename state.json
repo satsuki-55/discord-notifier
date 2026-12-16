@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261213de90882"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/ibasso-audio_exemplar_10-driver_earphones/",
         "https://www.gizmodo.jp/article/iphone-privacy-display-rumor/",
         "https://www.gizmodo.jp/article/web-meeting-camera-off-obs/",
         "https://www.gizmodo.jp/article/2612-rema-switch-smart-sunglasses/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-arm-touchpad-smartwatch-control/",
         "https://www.gizmodo.jp/article/2612-netflix-ftx-drama-cz-legal-action/",
         "https://www.gizmodo.jp/article/insta360-snap-selfie-kit/",
-        "https://www.gizmodo.jp/article/nike_alphafly-4_review/",
-        "https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/"
+        "https://www.gizmodo.jp/article/nike_alphafly-4_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
@@ -885,5 +885,12 @@
         "HkSvmY1zHlE",
         "kZuwYXdWGpQ",
         "_1MEnb4L0GA"
-    ]
+    ],
+    "youtube_pending:UCjJmYy279ehSYSwR1A3fXtA": {
+        "QDWDTR_3Iv8": {
+            "id": "QDWDTR_3Iv8",
+            "title": "【スタレ】限定★５「エレン」は強いのか？無凸で解説。光円錐/遺物/PT編成/凸orモチーフ…全てが分かる！【崩壊スターレイル】",
+            "link": "https://youtu.be/QDWDTR_3Iv8"
+        }
+    }
 }
