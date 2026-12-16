@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o#0",
         "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo#0",
         "https://www.bbc.co.uk/news/articles/cz9k27yy839o#0",
         "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo#1",
@@ -328,10 +329,10 @@
         "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#0",
         "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o#1",
         "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo#2",
-        "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#1",
-        "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#0"
+        "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92680",
         "https://news.web.nhk/newsweb/na/nd-20261216de92678",
         "https://news.web.nhk/newsweb/na/nd-20261216de92669",
         "https://news.web.nhk/newsweb/na/nd-20261216de92671",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91394",
         "https://news.web.nhk/newsweb/na/nd-20261214de91372",
         "https://news.web.nhk/newsweb/na/nd-20261214de91380",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91352",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91364"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91352"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-antarctic-christmas-lifestyle/",
