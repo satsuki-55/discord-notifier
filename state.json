@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92540",
         "https://news.web.nhk/newsweb/na/nd-20261216de92610",
         "https://news.web.nhk/newsweb/na/nd-20261216de92523",
         "https://news.web.nhk/newsweb/na/nd-20261216de92467",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91263",
         "https://news.web.nhk/newsweb/na/nd-20261214de91218",
         "https://news.web.nhk/newsweb/na/nd-20261214de91083",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91180",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91206"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91180"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/belgium_google_datacenter_construction_halt/",
@@ -844,6 +844,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "O208Hc2Rtak",
         "ukY7k8oEvBM",
         "1xxj1lQtm2M",
         "hEJHFN3n8sk",
@@ -898,13 +899,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "O208Hc2Rtak": {
-            "id": "O208Hc2Rtak",
-            "title": "待っている人がいる後輩",
-            "link": "https://youtu.be/O208Hc2Rtak"
         }
     }
 }
