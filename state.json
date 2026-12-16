@@ -332,6 +332,8 @@
         "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92692",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92694",
         "https://news.web.nhk/newsweb/na/nd-20261216de92385",
         "https://news.web.nhk/newsweb/na/nd-20261216de92680",
         "https://news.web.nhk/newsweb/na/nd-20261216de92678",
@@ -529,11 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91433",
         "https://news.web.nhk/newsweb/na/nd-20261214de91415",
         "https://news.web.nhk/newsweb/na/nd-20261214de91174",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91394",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91372",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91380"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91394"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/",
         "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/",
         "https://www.gizmodo.jp/article/2612-chatgpt-skydive-mac-nissan-skyline/",
         "https://www.gizmodo.jp/article/meta-muse-carplay/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-spacex-tesla-merger-canceled/",
         "https://www.gizmodo.jp/article/2612-korea-free-ai-public-service/",
         "https://www.gizmodo.jp/article/anime-hairstyle-ai-jaist-utokyo/",
-        "https://www.gizmodo.jp/article/2612-kakuhan-monitoring-technology/",
-        "https://www.gizmodo.jp/article/ai-context-standardization/"
+        "https://www.gizmodo.jp/article/2612-kakuhan-monitoring-technology/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
