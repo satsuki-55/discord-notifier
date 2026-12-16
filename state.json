@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo#0",
         "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o#0",
         "https://www.bbc.co.uk/news/videos/ck879z5r53jeo#0",
         "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo#1",
@@ -328,10 +329,10 @@
         "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#1",
         "https://www.bbc.co.uk/news/articles/c3grek95n90xo#1",
         "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o#1",
-        "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#1",
-        "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo#1"
+        "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92439",
         "https://news.web.nhk/newsweb/na/nd-20261216de92441",
         "https://news.web.nhk/newsweb/na/nd-20261216de92395",
         "https://news.web.nhk/newsweb/na/nd-20261216de92409",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91148",
         "https://news.web.nhk/newsweb/na/nd-20261214de91143",
         "https://news.web.nhk/newsweb/na/nd-20261214de91070",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91056",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91062"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91056"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/muji_jersey-blouson/",
