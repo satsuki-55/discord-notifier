@@ -130,6 +130,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo#0",
+        "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo#1",
         "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o#0",
         "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o#1",
         "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo#1",
@@ -327,9 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0",
         "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#1",
         "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#1",
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0",
-        "https://www.bbc.co.uk/news/videos/c98r7638km4eo#1",
-        "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o#1"
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261216de92707",
@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91415"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/datacenter_waste_heat_swimming-pool/",
         "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/",
         "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/",
         "https://www.gizmodo.jp/article/2612-chatgpt-skydive-mac-nissan-skyline/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-realforce-rs1-atok45th-split-keyboard/",
         "https://www.gizmodo.jp/article/2612-spacex-tesla-merger-canceled/",
         "https://www.gizmodo.jp/article/2612-korea-free-ai-public-service/",
-        "https://www.gizmodo.jp/article/anime-hairstyle-ai-jaist-utokyo/",
-        "https://www.gizmodo.jp/article/2612-kakuhan-monitoring-technology/"
+        "https://www.gizmodo.jp/article/anime-hairstyle-ai-jaist-utokyo/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
