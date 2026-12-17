@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o#1",
         "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#0",
         "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#1",
         "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#0",
@@ -328,10 +329,11 @@
         "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0",
         "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0",
         "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#1",
-        "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo#0",
-        "https://www.bbc.co.uk/news/articles/cm2klej1zw49o#0"
+        "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93179",
+        "https://news.web.nhk/newsweb/na/nd-20261217de93008",
         "https://news.web.nhk/newsweb/na/nd-20261217de93164",
         "https://news.web.nhk/newsweb/na/nd-20261217de93129",
         "https://news.web.nhk/newsweb/na/nd-20261217de93102",
@@ -529,9 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91736",
         "https://news.web.nhk/newsweb/na/nd-20261215de91727",
         "https://news.web.nhk/newsweb/na/nd-20261215de91706",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91699",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91682",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91664"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91699"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/-anker-solix-s2000-freezer-blackout/",
