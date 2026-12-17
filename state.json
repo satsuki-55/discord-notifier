@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93274",
         "https://news.web.nhk/newsweb/na/nd-20261217de93241",
         "https://news.web.nhk/newsweb/na/nd-20261217de93257",
         "https://news.web.nhk/newsweb/na/nd-20261217de93195",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91779",
         "https://news.web.nhk/newsweb/na/nd-20261215de91764",
         "https://news.web.nhk/newsweb/na/nd-20261215de91750",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91696",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91758"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91696"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-tomica-electric-garage/",
