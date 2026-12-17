@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93308",
         "https://news.web.nhk/newsweb/na/nd-20261217de93286",
         "https://news.web.nhk/newsweb/na/nd-20261217de93300",
         "https://news.web.nhk/newsweb/na/nd-20261217de93230",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91823",
         "https://news.web.nhk/newsweb/na/nd-20261215de91797",
         "https://news.web.nhk/newsweb/na/nd-20261215de91802",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91783",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91775"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91783"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review/",
