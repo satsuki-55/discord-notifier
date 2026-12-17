@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93299",
         "https://news.web.nhk/newsweb/na/nd-20261217de93322",
         "https://news.web.nhk/newsweb/na/nd-20261217de93318",
         "https://news.web.nhk/newsweb/na/nd-20261217de93310",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91841",
         "https://news.web.nhk/newsweb/na/nd-20261215de91833",
         "https://news.web.nhk/newsweb/na/nd-20261212de90540",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91829",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91823"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91829"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ray-ban_meta_muse_ai/",
@@ -752,6 +752,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "TWVWbF1DiQM",
         "EttzfxWnZvM",
         "7iTaPH7jRYk",
         "vod7IVHM6zw",
@@ -943,11 +944,6 @@
             "id": "m0hZ0VzhOFI",
             "title": "英単語帳で遊び尽くせ！英単語ナンバーバトラー！【令和ロマン】",
             "link": "https://youtu.be/m0hZ0VzhOFI"
-        },
-        "TWVWbF1DiQM": {
-            "id": "TWVWbF1DiQM",
-            "title": "長い単語を引けない須貝【英単語ナンバーバトラー】【令和ロマン】 #Shorts",
-            "link": "https://youtu.be/TWVWbF1DiQM"
         }
     },
     "youtube_pending:UC9WMsQHOevJPa7tAIRAri7g": {
