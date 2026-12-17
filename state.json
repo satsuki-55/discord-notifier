@@ -130,6 +130,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#0",
+        "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#1",
         "https://www.bbc.co.uk/news/articles/c63rg228pjrpo#0",
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0",
         "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#0",
@@ -327,11 +329,10 @@
         "https://www.bbc.co.uk/news/articles/cm702ly4n49eo#1",
         "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#1",
         "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo#0",
-        "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#0",
-        "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0",
-        "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#0"
+        "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92804",
         "https://news.web.nhk/newsweb/na/nd-20261217de92797",
         "https://news.web.nhk/newsweb/na/nd-20261215de91549",
         "https://news.web.nhk/newsweb/na/nd-20261217de92798",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91558",
         "https://news.web.nhk/newsweb/na/nd-20261215de91557",
         "https://news.web.nhk/newsweb/na/nd-20261214de91078",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91502",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91517"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91502"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/meta_eu_court_targeted_ads_ruling/",
