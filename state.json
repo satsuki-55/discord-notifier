@@ -130,6 +130,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o#1",
+        "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#1",
         "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o#1",
         "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#0",
         "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#1",
@@ -327,11 +329,10 @@
         "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo#0",
         "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo#1",
         "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0",
-        "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0",
-        "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#1",
-        "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo#0"
+        "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91699",
         "https://news.web.nhk/newsweb/na/nd-20261215de91682",
         "https://news.web.nhk/newsweb/na/nd-20261217de93179",
         "https://news.web.nhk/newsweb/na/nd-20261217de93008",
@@ -530,10 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91729",
         "https://news.web.nhk/newsweb/na/nd-20261215de91733",
         "https://news.web.nhk/newsweb/na/nd-20261215de91736",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91727",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91706"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91727"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/softbank_esim_transfer_iphone_android/",
         "https://www.gizmodo.jp/article/-anker-solix-s2000-freezer-blackout/",
         "https://www.gizmodo.jp/article/algae_powered_micro-robot/",
         "https://www.gizmodo.jp/article/2612-invisible-ai-ads-security/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-nothing-ear-note-ai-device/",
         "https://www.gizmodo.jp/article/2612-chatgpt-web-outage-loading-error/",
         "https://www.gizmodo.jp/article/hybex_hx-lends-v2_review/",
-        "https://www.gizmodo.jp/article/torras-flasheye-dot-new-colors/",
-        "https://www.gizmodo.jp/article/3coins_gaming-gear_infinity-mirror_headphone/"
+        "https://www.gizmodo.jp/article/torras-flasheye-dot-new-colors/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
