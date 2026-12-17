@@ -130,6 +130,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo#0",
+        "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#1",
+        "https://www.bbc.co.uk/news/articles/cr782p8756ggo#1",
         "https://www.bbc.co.uk/news/articles/cq98xz602kepo#1",
         "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#0",
         "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#1",
@@ -326,10 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#1",
         "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#0",
         "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#0",
-        "https://www.bbc.co.uk/news/videos/c9143dddyrlno#0",
-        "https://www.bbc.co.uk/news/articles/cm702ly4n49eo#1",
-        "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#1",
-        "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo#0"
+        "https://www.bbc.co.uk/news/videos/c9143dddyrlno#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261217de92804",
@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91502"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-motorola-razr-flex-price/",
         "https://www.gizmodo.jp/article/meta_eu_court_targeted_ads_ruling/",
         "https://www.gizmodo.jp/article/2612-apple-ai-products-2027/",
         "https://www.gizmodo.jp/article/lenovo_thinkbook-vertiflex_laptop_productization/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-realbotix-series-1-humanoid-ai-robot/",
         "https://www.gizmodo.jp/article/2612-instagram-tv-app-japan/",
         "https://www.gizmodo.jp/article/2612-nvidia-ceo-jensen-huang-salary-1-dollar/",
-        "https://www.gizmodo.jp/article/2612-suzuki-flying-car-ev-2040/",
-        "https://www.gizmodo.jp/article/2612-gshock-gravitymaster-cross-strap/"
+        "https://www.gizmodo.jp/article/2612-suzuki-flying-car-ev-2040/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
