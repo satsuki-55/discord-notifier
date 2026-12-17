@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#0",
         "https://www.bbc.co.uk/news/articles/ckj0552m0816o#1",
         "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o#0",
         "https://www.bbc.co.uk/news/articles/c8wy599yl94no#1",
@@ -328,10 +329,11 @@
         "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o#1",
         "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o#0",
         "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo#1",
-        "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#0",
-        "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#0"
+        "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91595",
+        "https://news.web.nhk/newsweb/na/nd-20261217de93054",
         "https://news.web.nhk/newsweb/na/nd-20261217de93022",
         "https://news.web.nhk/newsweb/na/nd-20261217de93012",
         "https://news.web.nhk/newsweb/na/nd-20261217de93000",
@@ -529,9 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91617",
         "https://news.web.nhk/newsweb/na/nd-20261215de91605",
         "https://news.web.nhk/newsweb/na/nd-20261215de91607",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91611",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91608",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91595"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91611"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ikea_matter_smart-lighting_leak/",
