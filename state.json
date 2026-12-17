@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93218",
         "https://news.web.nhk/newsweb/na/nd-20261215de91699",
         "https://news.web.nhk/newsweb/na/nd-20261215de91682",
         "https://news.web.nhk/newsweb/na/nd-20261217de93179",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91748",
         "https://news.web.nhk/newsweb/na/nd-20261215de91729",
         "https://news.web.nhk/newsweb/na/nd-20261215de91733",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91736",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91727"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91736"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/softbank_esim_transfer_iphone_android/",
@@ -910,6 +910,11 @@
             "id": "UZ1_NNip-Mo",
             "title": "アニメコントまとめ128",
             "link": "https://youtu.be/UZ1_NNip-Mo"
+        },
+        "wTL_gkjvVEQ": {
+            "id": "wTL_gkjvVEQ",
+            "title": "勝手に自分が天国行きだと決めつけている人",
+            "link": "https://youtu.be/wTL_gkjvVEQ"
         }
     },
     "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
@@ -924,6 +929,13 @@
             "id": "N6ERClwM_GE",
             "title": "こんなに恵体の新婦見たことないよ【エンドフィールドゆっくり実況 #131】",
             "link": "https://youtu.be/N6ERClwM_GE"
+        }
+    },
+    "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
+        "m0hZ0VzhOFI": {
+            "id": "m0hZ0VzhOFI",
+            "title": "英単語帳で遊び尽くせ！英単語ナンバーバトラー！【令和ロマン】",
+            "link": "https://youtu.be/m0hZ0VzhOFI"
         }
     }
 }
