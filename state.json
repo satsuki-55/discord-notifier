@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93286",
         "https://news.web.nhk/newsweb/na/nd-20261217de93300",
         "https://news.web.nhk/newsweb/na/nd-20261217de93230",
         "https://news.web.nhk/newsweb/na/nd-20261217de93229",
@@ -530,10 +531,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91797",
         "https://news.web.nhk/newsweb/na/nd-20261215de91802",
         "https://news.web.nhk/newsweb/na/nd-20261215de91783",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91775",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91779"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91775"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review/",
+        "https://www.gizmodo.jp/article/2612-bitplay-review/",
         "https://www.gizmodo.jp/article/tap-ring_au-pay_payment_ring/",
         "https://www.gizmodo.jp/article/2612-tomica-electric-garage/",
         "https://www.gizmodo.jp/article/softbank_esim_transfer_iphone_android/",
@@ -731,9 +733,7 @@
         "https://www.gizmodo.jp/article/2612-garmin-fenix-9-review/",
         "https://www.gizmodo.jp/article/keychron-c3-pro-trackball-impression/",
         "https://www.gizmodo.jp/article/2612-neuralink-gta6-brain-chip-play/",
-        "https://www.gizmodo.jp/article/2612-roman-space-telescope-first-images/",
-        "https://www.gizmodo.jp/article/2612-nothing-ear-note-ai-device/",
-        "https://www.gizmodo.jp/article/2612-chatgpt-web-outage-loading-error/"
+        "https://www.gizmodo.jp/article/2612-roman-space-telescope-first-images/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
