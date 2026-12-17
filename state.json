@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cr5y1vn46476o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93428",
         "https://news.web.nhk/newsweb/na/nd-20261218de93410",
         "https://news.web.nhk/newsweb/na/nd-20261217de93386",
         "https://news.web.nhk/newsweb/na/nd-20261217de93377",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de92078",
         "https://news.web.nhk/newsweb/na/nd-20261215de92073",
         "https://news.web.nhk/newsweb/na/nd-20261215de92069",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92067",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92070"
+        "https://news.web.nhk/newsweb/na/nd-20261215de92067"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
