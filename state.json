@@ -130,6 +130,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#0",
+        "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o#1",
+        "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#1",
         "https://www.bbc.co.uk/news/articles/ckj0552m0816o#0",
         "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo#0",
         "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo#0",
@@ -326,10 +329,7 @@
         "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo#0",
         "https://www.bbc.co.uk/news/articles/cm2klej1zw49o#0",
         "https://www.bbc.co.uk/news/articles/c893rvrl5n29o#1",
-        "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo#1",
-        "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo#0",
-        "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#1",
-        "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o#1"
+        "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261217de93102",
@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91678"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/-anker-solix-s2000-freezer-blackout/",
         "https://www.gizmodo.jp/article/algae_powered_micro-robot/",
         "https://www.gizmodo.jp/article/2612-invisible-ai-ads-security/",
         "https://www.gizmodo.jp/article/2612-bitplay-gizmart-countdown/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-chatgpt-web-outage-loading-error/",
         "https://www.gizmodo.jp/article/hybex_hx-lends-v2_review/",
         "https://www.gizmodo.jp/article/torras-flasheye-dot-new-colors/",
-        "https://www.gizmodo.jp/article/3coins_gaming-gear_infinity-mirror_headphone/",
-        "https://www.gizmodo.jp/article/2612-ugreen-160w-5port-charger/"
+        "https://www.gizmodo.jp/article/3coins_gaming-gear_infinity-mirror_headphone/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
