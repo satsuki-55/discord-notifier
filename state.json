@@ -332,6 +332,7 @@
         "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93102",
         "https://news.web.nhk/newsweb/na/nd-20261217de93109",
         "https://news.web.nhk/newsweb/na/nd-20261217de93086",
         "https://news.web.nhk/newsweb/na/nd-20261111de74045",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91682",
         "https://news.web.nhk/newsweb/na/nd-20261215de91664",
         "https://news.web.nhk/newsweb/na/nd-20261215de91668",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91678",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91643"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91678"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/algae_powered_micro-robot/",
