@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/cqe877nn938no#1",
         "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0",
         "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo#0",
         "https://www.bbc.co.uk/news/articles/cqlykk99401eo#1",
@@ -328,10 +329,10 @@
         "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o#1",
         "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo#0",
         "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#0",
-        "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#1",
-        "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#0"
+        "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93310",
         "https://news.web.nhk/newsweb/na/nd-20261217de93308",
         "https://news.web.nhk/newsweb/na/nd-20261217de93286",
         "https://news.web.nhk/newsweb/na/nd-20261217de93300",
@@ -530,8 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91829",
         "https://news.web.nhk/newsweb/na/nd-20261215de91823",
         "https://news.web.nhk/newsweb/na/nd-20261215de91797",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91802",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91783"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91802"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review/",
@@ -935,6 +935,11 @@
             "id": "N6ERClwM_GE",
             "title": "こんなに恵体の新婦見たことないよ【エンドフィールドゆっくり実況 #131】",
             "link": "https://youtu.be/N6ERClwM_GE"
+        },
+        "myonlaYBKGk": {
+            "id": "myonlaYBKGk",
+            "title": "今バージョンで超重要なキャラだった【エンドフィールドゆっくり実況 #132】",
+            "link": "https://youtu.be/myonlaYBKGk"
         }
     },
     "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
