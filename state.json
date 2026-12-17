@@ -130,6 +130,15 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cr5y1vn46476o#0",
+        "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo#0",
+        "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o#1",
+        "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o#1",
+        "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo#1",
+        "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#1",
+        "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo#1",
+        "https://www.bbc.co.uk/news/articles/cq4gnn299rddo#1",
+        "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o#1",
         "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo#0",
         "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
         "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo#1",
@@ -320,18 +329,11 @@
         "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo#0",
         "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo#0",
         "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o#0",
-        "https://www.bbc.co.uk/news/videos/ck879z5r53jeo#0",
-        "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo#1",
-        "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo#1",
-        "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo#1",
-        "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o#1",
-        "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo#0",
-        "https://www.bbc.co.uk/news/videos/ck879z5r53jeo#1",
-        "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o#0",
-        "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo#1",
-        "https://www.bbc.co.uk/news/articles/cr5y1vn46476o#0"
+        "https://www.bbc.co.uk/news/videos/ck879z5r53jeo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93423",
         "https://news.web.nhk/newsweb/na/nd-20261218de93424",
         "https://news.web.nhk/newsweb/na/nd-20261218de93435",
         "https://news.web.nhk/newsweb/na/nd-20261218de93428",
@@ -529,9 +531,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de92079",
         "https://news.web.nhk/newsweb/na/nd-20261215de92088",
         "https://news.web.nhk/newsweb/na/nd-20261215de91610",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92077",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92078",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92073"
+        "https://news.web.nhk/newsweb/na/nd-20261215de92077"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
