@@ -534,6 +534,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91802"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/ray-ban_meta_muse_ai/",
         "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review/",
         "https://www.gizmodo.jp/article/2612-bitplay-review/",
         "https://www.gizmodo.jp/article/tap-ring_au-pay_payment_ring/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-fujifilm-x-t6-release-date/",
         "https://www.gizmodo.jp/article/2612-garmin-fenix-9-review/",
         "https://www.gizmodo.jp/article/keychron-c3-pro-trackball-impression/",
-        "https://www.gizmodo.jp/article/2612-neuralink-gta6-brain-chip-play/",
-        "https://www.gizmodo.jp/article/2612-roman-space-telescope-first-images/"
+        "https://www.gizmodo.jp/article/2612-neuralink-gta6-brain-chip-play/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
@@ -867,6 +867,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "JSECC9kMfsc",
         "-dkVi5WyLec",
         "9K12YeM-IYM",
         "3VMFPjZtKl8",
@@ -916,11 +917,6 @@
             "id": "wTL_gkjvVEQ",
             "title": "勝手に自分が天国行きだと決めつけている人",
             "link": "https://youtu.be/wTL_gkjvVEQ"
-        },
-        "JSECC9kMfsc": {
-            "id": "JSECC9kMfsc",
-            "title": "勝手に自分が天国行きだと決めつけている女",
-            "link": "https://youtu.be/JSECC9kMfsc"
         }
     },
     "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
