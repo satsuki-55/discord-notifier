@@ -332,6 +332,8 @@
         "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93195",
+        "https://news.web.nhk/newsweb/na/nd-20261217de93203",
         "https://news.web.nhk/newsweb/na/nd-20261217de93218",
         "https://news.web.nhk/newsweb/na/nd-20261215de91699",
         "https://news.web.nhk/newsweb/na/nd-20261215de91682",
@@ -529,11 +531,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91696",
         "https://news.web.nhk/newsweb/na/nd-20261215de91758",
         "https://news.web.nhk/newsweb/na/nd-20261215de91748",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91729",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91733",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91736"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91729"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-tomica-electric-garage/",
         "https://www.gizmodo.jp/article/softbank_esim_transfer_iphone_android/",
         "https://www.gizmodo.jp/article/-anker-solix-s2000-freezer-blackout/",
         "https://www.gizmodo.jp/article/algae_powered_micro-robot/",
@@ -732,8 +733,7 @@
         "https://www.gizmodo.jp/article/2612-roman-space-telescope-first-images/",
         "https://www.gizmodo.jp/article/2612-nothing-ear-note-ai-device/",
         "https://www.gizmodo.jp/article/2612-chatgpt-web-outage-loading-error/",
-        "https://www.gizmodo.jp/article/hybex_hx-lends-v2_review/",
-        "https://www.gizmodo.jp/article/torras-flasheye-dot-new-colors/"
+        "https://www.gizmodo.jp/article/hybex_hx-lends-v2_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
@@ -936,6 +936,13 @@
             "id": "m0hZ0VzhOFI",
             "title": "英単語帳で遊び尽くせ！英単語ナンバーバトラー！【令和ロマン】",
             "link": "https://youtu.be/m0hZ0VzhOFI"
+        }
+    },
+    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
+        "2IoMvjV7low": {
+            "id": "2IoMvjV7low",
+            "title": "定番で決める大将",
+            "link": "https://youtu.be/2IoMvjV7low"
         }
     }
 }
