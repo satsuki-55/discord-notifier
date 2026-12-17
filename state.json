@@ -130,6 +130,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo#0",
         "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o#1",
         "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#1",
         "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o#1",
@@ -328,8 +329,7 @@
         "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0",
         "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo#0",
         "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo#1",
-        "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0",
-        "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0"
+        "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261217de93230",
@@ -845,6 +845,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "2IoMvjV7low",
         "O208Hc2Rtak",
         "ukY7k8oEvBM",
         "1xxj1lQtm2M",
@@ -936,13 +937,6 @@
             "id": "m0hZ0VzhOFI",
             "title": "英単語帳で遊び尽くせ！英単語ナンバーバトラー！【令和ロマン】",
             "link": "https://youtu.be/m0hZ0VzhOFI"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "2IoMvjV7low": {
-            "id": "2IoMvjV7low",
-            "title": "定番で決める大将",
-            "link": "https://youtu.be/2IoMvjV7low"
         }
     },
     "youtube_pending:UC9WMsQHOevJPa7tAIRAri7g": {
