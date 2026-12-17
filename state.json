@@ -536,6 +536,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de92084"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-ai-research-new-questions/",
         "https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/",
         "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
         "https://www.gizmodo.jp/article/sunspot_collision_solar-flare-simulation/",
@@ -734,8 +735,7 @@
         "https://www.gizmodo.jp/article/2612-privacy-screen-pc-bag/",
         "https://www.gizmodo.jp/article/standard-products_mesh-pencase_gadget_pouch/",
         "https://www.gizmodo.jp/article/2612-smartphone-pc-price-hike-2027/",
-        "https://www.gizmodo.jp/article/2612-kodak-microfilm-500-years-preservation/",
-        "https://www.gizmodo.jp/article/2612-gemini-ai-glasses-released/"
+        "https://www.gizmodo.jp/article/2612-kodak-microfilm-500-years-preservation/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
@@ -870,6 +870,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "wTL_gkjvVEQ",
         "JSECC9kMfsc",
         "-dkVi5WyLec",
         "9K12YeM-IYM",
@@ -910,11 +911,6 @@
             "id": "UZ1_NNip-Mo",
             "title": "アニメコントまとめ128",
             "link": "https://youtu.be/UZ1_NNip-Mo"
-        },
-        "wTL_gkjvVEQ": {
-            "id": "wTL_gkjvVEQ",
-            "title": "勝手に自分が天国行きだと決めつけている人",
-            "link": "https://youtu.be/wTL_gkjvVEQ"
         }
     },
     "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
