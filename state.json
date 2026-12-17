@@ -130,6 +130,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw62py16dd4do#1",
+        "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#0",
+        "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o#1",
         "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#0",
         "https://www.bbc.co.uk/weather/articles/cq99ed887zpro#0",
         "https://www.bbc.co.uk/news/articles/cmx200le009lo#1",
@@ -326,10 +329,7 @@
         "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo#1",
         "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo#1",
         "https://www.bbc.co.uk/news/articles/cm0rkl178540o#1",
-        "https://www.bbc.co.uk/news/articles/cqze74l94p3ko#0",
-        "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#1",
-        "https://www.bbc.co.uk/news/articles/cqze74l94p3ko#1",
-        "https://www.bbc.co.uk/news/articles/c64gn10x8v3go#0"
+        "https://www.bbc.co.uk/news/articles/cqze74l94p3ko#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261217de93357",
@@ -956,6 +956,13 @@
             "id": "8jKFk3wbnmM",
             "title": "【エンフィ】またエンドフィールドがイカれた配布をしてしまった模様・・・【アークナイツ:エンドフィールド/草の人/ゆっくり実況プレイ】",
             "link": "https://youtu.be/8jKFk3wbnmM"
+        }
+    },
+    "youtube_pending:UCJcyQ-N0sbvwjYpDNXP9tsw": {
+        "YGq6PhvdGD8": {
+            "id": "YGq6PhvdGD8",
+            "title": "石田の10時間がヤバすぎるツアー新ネタ「オーダーメイドの靴屋さん」",
+            "link": "https://youtu.be/YGq6PhvdGD8"
         }
     }
 }
