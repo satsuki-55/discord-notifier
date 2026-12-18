@@ -339,6 +339,8 @@
         "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93976",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93984",
         "https://news.web.nhk/newsweb/na/nd-20261218de93934",
         "https://news.web.nhk/newsweb/na/nd-20261218de93954",
         "https://news.web.nhk/newsweb/na/nd-20261218de93932",
@@ -536,9 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92610",
         "https://news.web.nhk/newsweb/na/nd-20261216de92523",
         "https://news.web.nhk/newsweb/na/nd-20261216de92467",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92261",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92485",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92459"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92261"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/apple-vision-pro-struggles-vr-industry/",
