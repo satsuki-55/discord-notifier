@@ -136,6 +136,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/c6205r54e8lqo#0",
         "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o#0",
         "https://www.bbc.co.uk/news/articles/ckdd189m9q6do#1",
         "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o#0",
@@ -334,10 +335,10 @@
         "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o#1",
         "https://www.bbc.co.uk/news/articles/cqvg200n0877o#0",
         "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o#1",
-        "https://www.bbc.co.uk/news/articles/c91436106dleo#1",
-        "https://www.bbc.co.uk/news/articles/c6j9mkke711no#1"
+        "https://www.bbc.co.uk/news/articles/c91436106dleo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93748",
         "https://news.web.nhk/newsweb/na/nd-20261216de92232",
         "https://news.web.nhk/newsweb/na/nd-20261218de93750",
         "https://news.web.nhk/newsweb/na/nd-20261218de93588",
@@ -536,8 +537,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92408",
         "https://news.web.nhk/newsweb/na/nd-20261216de92393",
         "https://news.web.nhk/newsweb/na/nd-20261216de92349",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92378",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74044"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92378"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-keychron-b1-max-us-layout-cursor-keys/",
