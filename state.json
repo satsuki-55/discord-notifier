@@ -136,6 +136,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#1",
         "https://www.bbc.co.uk/news/articles/ckdd189m9q6do#0",
         "https://www.bbc.co.uk/news/articles/crn80qvw9dneo#1",
         "https://www.bbc.co.uk/news/articles/cqdj11emnmpno#0",
@@ -334,10 +335,11 @@
         "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo#0",
         "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o#1",
         "https://www.bbc.co.uk/news/articles/c3pw4glkp202o#0",
-        "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0",
-        "https://www.bbc.co.uk/news/articles/cmpqrg33388yo#1"
+        "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93768",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93752",
         "https://news.web.nhk/newsweb/na/nd-20261218de93749",
         "https://news.web.nhk/newsweb/na/nd-20261218de93745",
         "https://news.web.nhk/newsweb/na/nd-20261218de93683",
@@ -535,9 +537,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92382",
         "https://news.web.nhk/newsweb/na/nd-20261216de92367",
         "https://news.web.nhk/newsweb/na/nd-20261216de92232",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92335",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92305",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92315"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92335"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ugreen-finetrack-pro-e-paper-item-tracker/",
