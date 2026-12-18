@@ -338,6 +338,8 @@
         "https://www.bbc.co.uk/news/articles/cmpqrg33388yo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93745",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93683",
         "https://news.web.nhk/newsweb/na/nd-20261216de92229",
         "https://news.web.nhk/newsweb/na/nd-20261218de93742",
         "https://news.web.nhk/newsweb/na/nd-20261218de93738",
@@ -535,9 +537,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92335",
         "https://news.web.nhk/newsweb/na/nd-20261216de92305",
         "https://news.web.nhk/newsweb/na/nd-20261216de92315",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92314",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92321",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92291"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92314"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-buffalo-ssd-price-reduction/",
