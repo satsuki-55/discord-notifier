@@ -137,6 +137,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#1",
         "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#0",
         "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo#0",
         "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o#1",
@@ -335,10 +336,10 @@
         "https://www.bbc.co.uk/news/articles/cq782p35yp4ko#0",
         "https://www.bbc.co.uk/news/articles/ck782pyp35jeo#0",
         "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo#1",
-        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0",
-        "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o#1"
+        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93932",
         "https://news.web.nhk/newsweb/na/nd-20261218de93936",
         "https://news.web.nhk/newsweb/na/nd-20261218de93848",
         "https://news.web.nhk/newsweb/na/nd-20261218de93929",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92485",
         "https://news.web.nhk/newsweb/na/nd-20261216de92459",
         "https://news.web.nhk/newsweb/na/nd-20261216de92481",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92448",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92439"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92448"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nothing-ear-note-review/",
