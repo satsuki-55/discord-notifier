@@ -137,6 +137,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#1",
         "https://www.bbc.co.uk/news/articles/ck053336011zo#1",
         "https://www.bbc.co.uk/news/articles/cm7022219kl4o#0",
         "https://www.bbc.co.uk/news/articles/cq8e00j065nro#1",
@@ -335,10 +336,11 @@
         "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#1",
         "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#1",
         "https://www.bbc.co.uk/news/articles/cr8682j969d2o#0",
-        "https://www.bbc.co.uk/news/articles/cmg46747990qo#1",
-        "https://www.bbc.co.uk/news/articles/ck782pyp35jeo#1"
+        "https://www.bbc.co.uk/news/articles/cmg46747990qo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92713",
+        "https://news.web.nhk/newsweb/na/nd-20261218de94026",
         "https://news.web.nhk/newsweb/na/nd-20261218de93994",
         "https://news.web.nhk/newsweb/na/nd-20261218de94018",
         "https://news.web.nhk/newsweb/na/nd-20261218de94015",
@@ -536,11 +538,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92730",
         "https://news.web.nhk/newsweb/na/nd-20261216de92660",
         "https://news.web.nhk/newsweb/na/nd-20261216de92724",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92723",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92707",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92713"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92723"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/colorado_new_mammal_shrew_discovery/",
         "https://www.gizmodo.jp/article/nothing-holiday-sale-2026/",
         "https://www.gizmodo.jp/article/2612-jet-engine-turkey-cooking/",
         "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
@@ -739,8 +740,7 @@
         "https://www.gizmodo.jp/article/2612-pudu-robotics-d5-glacier-survey/",
         "https://www.gizmodo.jp/article/2612-obsolete-media-museum/",
         "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/",
-        "https://www.gizmodo.jp/article/ai_neuralese_communication/",
-        "https://www.gizmodo.jp/article/wind-turbine-blade_waste_recycling/"
+        "https://www.gizmodo.jp/article/ai_neuralese_communication/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
