@@ -338,6 +338,7 @@
         "https://www.bbc.co.uk/news/articles/cmpqrg33388yo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93749",
         "https://news.web.nhk/newsweb/na/nd-20261218de93745",
         "https://news.web.nhk/newsweb/na/nd-20261218de93683",
         "https://news.web.nhk/newsweb/na/nd-20261216de92229",
@@ -536,10 +537,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92232",
         "https://news.web.nhk/newsweb/na/nd-20261216de92335",
         "https://news.web.nhk/newsweb/na/nd-20261216de92305",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92315",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92314"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92315"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-ugreen-finetrack-pro-e-paper-item-tracker/",
         "https://www.gizmodo.jp/article/2612-buffalo-ssd-price-reduction/",
         "https://www.gizmodo.jp/article/2612-viperpod-carbon-tripod/",
         "https://www.gizmodo.jp/article/2612-rayneo-io-plus-full-color-smart-glasses/",
@@ -738,8 +739,7 @@
         "https://www.gizmodo.jp/article/2612-sanwa-540-degree-rotating-usb-c-cable/",
         "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global/",
         "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/",
-        "https://www.gizmodo.jp/article/2612-arabic-yamato-stamp-glue/",
-        "https://www.gizmodo.jp/article/sonicware_elz-1-core/"
+        "https://www.gizmodo.jp/article/2612-arabic-yamato-stamp-glue/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
