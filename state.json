@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de94016",
         "https://news.web.nhk/newsweb/na/nd-20261218de94034",
         "https://news.web.nhk/newsweb/na/nd-20261218de94031",
         "https://news.web.nhk/newsweb/na/nd-20261216de92707",
@@ -537,10 +538,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de92761",
         "https://news.web.nhk/newsweb/na/nd-20261216de92721",
         "https://news.web.nhk/newsweb/na/nd-20261216de92740",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92745",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92760"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92745"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/photoshop-lightroom-disable-generative-ai/",
         "https://www.gizmodo.jp/article/colorado_new_mammal_shrew_discovery/",
         "https://www.gizmodo.jp/article/nothing-holiday-sale-2026/",
         "https://www.gizmodo.jp/article/2612-jet-engine-turkey-cooking/",
@@ -739,8 +740,7 @@
         "https://www.gizmodo.jp/article/fender_audio-mix_modular_headphones/",
         "https://www.gizmodo.jp/article/2612-pudu-robotics-d5-glacier-survey/",
         "https://www.gizmodo.jp/article/2612-obsolete-media-museum/",
-        "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/",
-        "https://www.gizmodo.jp/article/ai_neuralese_communication/"
+        "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
