@@ -339,6 +339,9 @@
         "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93989",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93966",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93970",
         "https://news.web.nhk/newsweb/na/nd-20261218de93971",
         "https://news.web.nhk/newsweb/na/nd-20261218de93978",
         "https://news.web.nhk/newsweb/na/nd-20261218de93976",
@@ -535,12 +538,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92583",
         "https://news.web.nhk/newsweb/na/nd-20261216de92633",
         "https://news.web.nhk/newsweb/na/nd-20261216de92609",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92601",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92540",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92610",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92523"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92601"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
         "https://www.gizmodo.jp/article/2612-kantan-sampler-review/",
         "https://www.gizmodo.jp/article/2612-muse-stock-characters/",
         "https://www.gizmodo.jp/article/apple-vision-pro-struggles-vr-industry/",
@@ -739,8 +740,7 @@
         "https://www.gizmodo.jp/article/ai_neuralese_communication/",
         "https://www.gizmodo.jp/article/wind-turbine-blade_waste_recycling/",
         "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/",
-        "https://www.gizmodo.jp/article/roborock_saros-20-flow_review/",
-        "https://www.gizmodo.jp/article/garmin_marq-gen3/"
+        "https://www.gizmodo.jp/article/roborock_saros-20-flow_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
