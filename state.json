@@ -338,6 +338,7 @@
         "https://www.bbc.co.uk/news/articles/c91436106dleo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93638",
         "https://news.web.nhk/newsweb/na/nd-20261218de93625",
         "https://news.web.nhk/newsweb/na/nd-20261218de93602",
         "https://news.web.nhk/newsweb/na/nd-20261218de93577",
@@ -536,8 +537,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92180",
         "https://news.web.nhk/newsweb/na/nd-20261216de92198",
         "https://news.web.nhk/newsweb/na/nd-20261216de92182",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91882",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92178"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91882"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-music-selfie-sing/",
