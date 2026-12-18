@@ -433,7 +433,7 @@ def handle_youtube_source(source, state):
         state[pending_key] = pending
         try:
             is_public = youtube_video_is_public(latest["id"], channel_id)
-        except (urllib.error.URLError, OSError, ValueError) as error:
+        except (urllib.error.URLError, OSError, ValueError, RuntimeError) as error:
             print(f"[{name}] Playback check failed ({type(error).__name__}: {error}); retry later: {latest['id']}")
             continue
         if not is_public:

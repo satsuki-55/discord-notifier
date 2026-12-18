@@ -216,6 +216,16 @@ class PublicVideoTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 notify.youtube_video_is_public('video', 'channel')
 
+    def test_listing_failure_keeps_video_pending(self):
+        source = {'name': 'Test', 'channel_id': 'channel', 'webhook': 'youtube'}
+        video = {'id': 'video', 'title': 'Normal video', 'link': 'link'}
+        state = {'youtube:channel': ['old']}
+        with patch('notify.fetch_youtube_recent', return_value=[video]), patch('notify.get_webhook_url', return_value='mock'), patch('notify.youtube_video_is_public', side_effect=RuntimeError('list temporarily missing')), patch('notify.send_discord') as send:
+            notify.handle_youtube_source(source, state)
+            send.assert_not_called()
+            self.assertIn('video', state['youtube_pending:channel'])
+            self.assertEqual(state['youtube:channel'], ['old'])
+
     def test_missing_status_does_not_assume_public(self):
         with patch('notify.urllib.request.urlopen', return_value=io.BytesIO(b'<html/>')):
             with self.assertRaises(ValueError):
