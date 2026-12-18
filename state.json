@@ -137,6 +137,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cx4gnn7re64go#1",
         "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo#1",
         "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo#1",
         "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#1",
@@ -335,10 +336,10 @@
         "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#0",
         "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo#1",
         "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#0",
-        "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#1",
-        "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#1"
+        "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93980",
         "https://news.web.nhk/newsweb/na/nd-20261218de94066",
         "https://news.web.nhk/newsweb/na/nd-20261218de94027",
         "https://news.web.nhk/newsweb/na/nd-20261218de94016",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de92773",
         "https://news.web.nhk/newsweb/na/nd-20261217de92768",
         "https://news.web.nhk/newsweb/na/nd-20261217de92762",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92761",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92721"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92761"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/photoshop-lightroom-disable-generative-ai/",
