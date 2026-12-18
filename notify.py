@@ -131,7 +131,7 @@ def fetch_youtube_latest_from_page(channel_id):
     return videos[0] if videos else None
 
 
-def fetch_youtube_recent_from_page(channel_id, limit=5):
+def fetch_youtube_recent_from_page(channel_id, limit=5, include_publication=False):
     url = f"https://www.youtube.com/channel/{channel_id}/videos"
     request = urllib.request.Request(url, headers=REQUEST_HEADERS)
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -162,7 +162,10 @@ def fetch_youtube_recent_from_page(channel_id, limit=5):
                 title = lockup.get("metadata", {}).get("lockupMetadataViewModel", {}).get("title", {}).get("content")
             if video_id and title and video_id not in seen:
                 seen.add(video_id)
-                videos.append({"id": video_id, "title": title, "link": f"https://youtu.be/{video_id}"})
+                entry = {"id": video_id, "title": title, "link": f"https://youtu.be/{video_id}"}
+                if include_publication:
+                    entry["published"] = youtube_listing_is_published(lockup or video)
+                videos.append(entry)
                 if len(videos) >= limit:
                     return videos
     if videos:
@@ -170,7 +173,38 @@ def fetch_youtube_recent_from_page(channel_id, limit=5):
     raise RuntimeError("YouTube video list contains no readable videos")
 
 
-def youtube_video_is_public(video_id):
+def youtube_listing_is_published(video):
+    """Use explicit past-publication text, never duration or RSS time alone."""
+    if video.get("upcomingEventData"):
+        return False
+    metadata = video.get("metadata", {}).get("lockupMetadataViewModel", {}).get("metadata", {})
+    evidence = json.dumps({
+        "badges": video.get("badges", []),
+        "overlays": video.get("thumbnailOverlays", []),
+        "image": video.get("contentImage", {}),
+        "metadata": metadata,
+    }, ensure_ascii=False)
+    if re.search(r"UPCOMING|MEMBERS_ONLY|SPONSOR|メンバー限定|Members only", evidence, re.I):
+        return False
+    published = video.get("publishedTimeText", {})
+    text = published.get("simpleText") or "".join(x.get("text", "") for x in published.get("runs", []))
+    # Lockup metadata stores the date alongside the view count (not in title).
+    text += " " + json.dumps(metadata, ensure_ascii=False)
+    if re.search(r"\d[\d,]*\s*(?:秒|分|時間|日|週間|週|か月|ヶ月|年)前|\d[\d,]*\s+(?:second|minute|hour|day|week|month|year)s?\s+ago", text, re.I):
+        return True
+    return None
+
+
+def youtube_publication_from_listing(channel_id, video_id):
+    if channel_id:
+        for video in fetch_youtube_recent_from_page(channel_id, limit=30, include_publication=True):
+            if video["id"] == video_id and video.get("published") is not None:
+                print(f"Publication confirmed from channel listing: {video_id} published={video['published']}")
+                return video["published"]
+    raise ValueError("YouTube publication could not be confirmed from watch page or channel listing")
+
+
+def youtube_video_is_public(video_id, channel_id=None):
     """Require a playable public watch page; feed publication alone is insufficient."""
     url = "https://www.youtube.com/watch?" + urllib.parse.urlencode({"v": video_id})
     request = urllib.request.Request(url, headers=REQUEST_HEADERS)
@@ -178,14 +212,20 @@ def youtube_video_is_public(video_id):
         page = response.read().decode("utf-8")
     match = re.search(r"(?:var\s+)?ytInitialPlayerResponse\s*=\s*", page)
     if not match:
-        raise ValueError("YouTube playback status not found")
+        return youtube_publication_from_listing(channel_id, video_id)
     player, _ = json.JSONDecoder().raw_decode(page[match.end():])
     details = player.get("videoDetails", {})
+    if not details.get("videoId"):
+        # Bot/login responses can omit details for already published videos.
+        return youtube_publication_from_listing(channel_id, video_id)
     if details.get("videoId") != video_id:
         raise ValueError("YouTube playback video ID mismatch")
     if details.get("isUpcoming") or details.get("isPrivate"):
         return False
-    if player.get("playabilityStatus", {}).get("status") != "OK":
+    status = player.get("playabilityStatus", {})
+    if status.get("status") != "OK":
+        if status.get("status") == "LOGIN_REQUIRED":
+            return youtube_publication_from_listing(channel_id, video_id)
         return False
     broadcast = player.get("microformat", {}).get("playerMicroformatRenderer", {}).get("liveBroadcastDetails", {})
     if broadcast and not broadcast.get("isLiveNow") and not broadcast.get("endTimestamp"):
@@ -392,9 +432,9 @@ def handle_youtube_source(source, state):
         pending[latest["id"]] = latest
         state[pending_key] = pending
         try:
-            is_public = youtube_video_is_public(latest["id"])
+            is_public = youtube_video_is_public(latest["id"], channel_id)
         except (urllib.error.URLError, OSError, ValueError) as error:
-            print(f"[{name}] Playback check failed ({type(error).__name__}); retry later: {latest['id']}")
+            print(f"[{name}] Playback check failed ({type(error).__name__}: {error}); retry later: {latest['id']}")
             continue
         if not is_public:
             print(f"[{name}] Not publicly playable yet; deferred: {latest['id']}")

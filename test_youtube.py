@@ -194,6 +194,28 @@ class PublicVideoTests(unittest.TestCase):
             player = dict(base, microformat={'playerMicroformatRenderer': {'liveBroadcastDetails': broadcast}})
             self.assertEqual(self.check_player(player), expected)
 
+    def test_listing_requires_past_publication_and_excludes_restrictions(self):
+        past = {'publishedTimeText': {'simpleText': '13 時間前'}}
+        self.assertTrue(notify.youtube_listing_is_published(past))
+        self.assertTrue(notify.youtube_listing_is_published({'publishedTimeText': {'simpleText': '2 days ago'}}))
+        self.assertIsNone(notify.youtube_listing_is_published({'lengthText': {'simpleText': '10:00'}}))
+        self.assertFalse(notify.youtube_listing_is_published(dict(past, upcomingEventData={'startTime': 'future'})))
+        self.assertFalse(notify.youtube_listing_is_published(dict(past, badges=[{'style': 'BADGE_STYLE_TYPE_MEMBERS_ONLY'}])))
+        lockup = {'metadata': {'lockupMetadataViewModel': {'metadata': {'contentMetadataViewModel': {'metadataRows': [{'metadataParts': [{'text': {'content': '1 日前'}}]}]}}}}}
+        self.assertTrue(notify.youtube_listing_is_published(lockup))
+        lockup['contentImage'] = {'overlays': [{'badgeStyle': 'THUMBNAIL_OVERLAY_BADGE_STYLE_UPCOMING'}]}
+        self.assertFalse(notify.youtube_listing_is_published(lockup))
+
+    def test_missing_player_details_falls_back_to_publication_evidence(self):
+        player = {'playabilityStatus': {'status': 'LOGIN_REQUIRED'}}
+        page = ('var ytInitialPlayerResponse = ' + notify.json.dumps(player) + ';').encode()
+        for evidence in (True, False):
+            with patch('notify.urllib.request.urlopen', return_value=io.BytesIO(page)), patch('notify.fetch_youtube_recent_from_page', return_value=[{'id': 'video', 'published': evidence}]):
+                self.assertEqual(notify.youtube_video_is_public('video', 'channel'), evidence)
+        with patch('notify.urllib.request.urlopen', return_value=io.BytesIO(page)), patch('notify.fetch_youtube_recent_from_page', return_value=[{'id': 'video', 'published': None}]):
+            with self.assertRaises(ValueError):
+                notify.youtube_video_is_public('video', 'channel')
+
     def test_missing_status_does_not_assume_public(self):
         with patch('notify.urllib.request.urlopen', return_value=io.BytesIO(b'<html/>')):
             with self.assertRaises(ValueError):
