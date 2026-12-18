@@ -137,6 +137,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#0",
         "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#0",
         "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o#0",
         "https://www.bbc.co.uk/news/articles/cx4gnn7re64go#1",
@@ -335,10 +336,11 @@
         "https://www.bbc.co.uk/news/articles/c63rg228pjrpo#0",
         "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#0",
         "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#0",
-        "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#0",
-        "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo#1"
+        "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de94073",
+        "https://news.web.nhk/newsweb/na/nd-20261218de94083",
         "https://news.web.nhk/newsweb/na/nd-20261218de94020",
         "https://news.web.nhk/newsweb/na/nd-20261218de94017",
         "https://news.web.nhk/newsweb/na/nd-20261218de94021",
@@ -536,9 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de92763",
         "https://news.web.nhk/newsweb/na/nd-20261217de92764",
         "https://news.web.nhk/newsweb/na/nd-20261217de92774",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92771",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91493",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92769"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92771"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-yamazaki-tv-back-storage-rack/",
