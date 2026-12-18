@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93954",
         "https://news.web.nhk/newsweb/na/nd-20261218de93932",
         "https://news.web.nhk/newsweb/na/nd-20261218de93936",
         "https://news.web.nhk/newsweb/na/nd-20261218de93848",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92261",
         "https://news.web.nhk/newsweb/na/nd-20261216de92485",
         "https://news.web.nhk/newsweb/na/nd-20261216de92459",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92481",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92448"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92481"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nothing-ear-note-review/",
@@ -743,6 +743,7 @@
         "https://www.gizmodo.jp/article/nintendo-nes-minnesota-lottery-prototype/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
+        "YGq6PhvdGD8",
         "ZAba0lfus_U",
         "WW7anoG4LNU",
         "ZQuKT0hFy8E",
@@ -911,13 +912,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCJcyQ-N0sbvwjYpDNXP9tsw": {
-        "YGq6PhvdGD8": {
-            "id": "YGq6PhvdGD8",
-            "title": "石田の10時間がヤバすぎるツアー新ネタ「オーダーメイドの靴屋さん」",
-            "link": "https://youtu.be/YGq6PhvdGD8"
         }
     },
     "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
