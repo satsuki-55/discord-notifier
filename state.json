@@ -1,5 +1,6 @@
 {
     "youtube:UCQ_MqAw18jFTlBB-f8BP7dw": [
+        "W6O0Vga2Q0c",
         "z8toBoTgRIU",
         "cLx1TFA7E5Y",
         "-xK2UYoRghc",
@@ -81,6 +82,7 @@
         "RrosFjCHyHg"
     ],
     "youtube:UCjJmYy279ehSYSwR1A3fXtA": [
+        "QDWDTR_3Iv8",
         "2P6Z4_7wATs",
         "XJfrvrMjIsk",
         "_GPQEc4d9KE",
@@ -132,6 +134,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#0",
         "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo#0",
         "https://www.bbc.co.uk/news/articles/cw1mddpmd47po#0",
         "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#0",
@@ -330,8 +333,7 @@
         "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo#1",
         "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo#1",
         "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o#1",
-        "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o#0",
-        "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo#0"
+        "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261218de93417",
@@ -754,6 +756,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "m0hZ0VzhOFI",
         "TWVWbF1DiQM",
         "EttzfxWnZvM",
         "7iTaPH7jRYk",
@@ -827,6 +830,7 @@
         "ZGl4ASCLHpM"
     ],
     "youtube:UC9WMsQHOevJPa7tAIRAri7g": [
+        "8jKFk3wbnmM",
         "HfifPyZufwQ",
         "A24tiZtn9uo",
         "m-kRkiLCj58",
@@ -837,6 +841,8 @@
         "EHcCMs0-SvM"
     ],
     "youtube:UCeDSyYlIqtR81YHVwGZ7tww": [
+        "myonlaYBKGk",
+        "N6ERClwM_GE",
         "bkGY-3RctEc",
         "byHNhAlQRvw",
         "1-ZdhWziHQI",
@@ -894,13 +900,6 @@
         "kZuwYXdWGpQ",
         "_1MEnb4L0GA"
     ],
-    "youtube_pending:UCjJmYy279ehSYSwR1A3fXtA": {
-        "QDWDTR_3Iv8": {
-            "id": "QDWDTR_3Iv8",
-            "title": "【スタレ】限定★５「エレン」は強いのか？無凸で解説。光円錐/遺物/PT編成/凸orモチーフ…全てが分かる！【崩壊スターレイル】",
-            "link": "https://youtu.be/QDWDTR_3Iv8"
-        }
-    },
     "youtube_pending:UCC05bq9aihDQQFcw7VpRylA": {
         "Rih7LdnNA2o": {
             "id": "Rih7LdnNA2o",
@@ -911,39 +910,6 @@
             "id": "UZ1_NNip-Mo",
             "title": "アニメコントまとめ128",
             "link": "https://youtu.be/UZ1_NNip-Mo"
-        }
-    },
-    "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
-        "W6O0Vga2Q0c": {
-            "id": "W6O0Vga2Q0c",
-            "title": "【史上最多のナゾ】QuizKnockが全ナゾ制作のレイトン新作完成！さらに新たなナゾが…？",
-            "link": "https://youtu.be/W6O0Vga2Q0c"
-        }
-    },
-    "youtube_pending:UCeDSyYlIqtR81YHVwGZ7tww": {
-        "N6ERClwM_GE": {
-            "id": "N6ERClwM_GE",
-            "title": "こんなに恵体の新婦見たことないよ【エンドフィールドゆっくり実況 #131】",
-            "link": "https://youtu.be/N6ERClwM_GE"
-        },
-        "myonlaYBKGk": {
-            "id": "myonlaYBKGk",
-            "title": "今バージョンで超重要なキャラだった【エンドフィールドゆっくり実況 #132】",
-            "link": "https://youtu.be/myonlaYBKGk"
-        }
-    },
-    "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
-        "m0hZ0VzhOFI": {
-            "id": "m0hZ0VzhOFI",
-            "title": "英単語帳で遊び尽くせ！英単語ナンバーバトラー！【令和ロマン】",
-            "link": "https://youtu.be/m0hZ0VzhOFI"
-        }
-    },
-    "youtube_pending:UC9WMsQHOevJPa7tAIRAri7g": {
-        "8jKFk3wbnmM": {
-            "id": "8jKFk3wbnmM",
-            "title": "【エンフィ】またエンドフィールドがイカれた配布をしてしまった模様・・・【アークナイツ:エンドフィールド/草の人/ゆっくり実況プレイ】",
-            "link": "https://youtu.be/8jKFk3wbnmM"
         }
     },
     "youtube_pending:UCJcyQ-N0sbvwjYpDNXP9tsw": {
