@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de94034",
         "https://news.web.nhk/newsweb/na/nd-20261218de94031",
         "https://news.web.nhk/newsweb/na/nd-20261216de92707",
         "https://news.web.nhk/newsweb/na/nd-20261218de94029",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92721",
         "https://news.web.nhk/newsweb/na/nd-20261216de92740",
         "https://news.web.nhk/newsweb/na/nd-20261217de92745",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92760",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92730"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92760"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/colorado_new_mammal_shrew_discovery/",
