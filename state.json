@@ -336,6 +336,8 @@
         "https://www.bbc.co.uk/news/articles/cz9k27yy839o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93517",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93535",
         "https://news.web.nhk/newsweb/na/nd-20261218de93486",
         "https://news.web.nhk/newsweb/na/nd-20261218de93515",
         "https://news.web.nhk/newsweb/na/nd-20261218de93504",
@@ -533,9 +535,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92184",
         "https://news.web.nhk/newsweb/na/nd-20261215de92142",
         "https://news.web.nhk/newsweb/na/nd-20261216de92193",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92183",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92177",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92179"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92183"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nitori-tension-curtain-rail/",
