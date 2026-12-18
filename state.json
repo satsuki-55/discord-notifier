@@ -336,6 +336,9 @@
         "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93464",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93459",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93475",
         "https://news.web.nhk/newsweb/na/nd-20261218de93457",
         "https://news.web.nhk/newsweb/na/nd-20261218de93462",
         "https://news.web.nhk/newsweb/na/nd-20261218de93417",
@@ -532,10 +535,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de92168",
         "https://news.web.nhk/newsweb/na/nd-20261216de92171",
         "https://news.web.nhk/newsweb/na/nd-20261216de92176",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92164",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92148",
-        "https://news.web.nhk/newsweb/na/nd-20261215de92147",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91819"
+        "https://news.web.nhk/newsweb/na/nd-20261215de92164"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/",
