@@ -137,6 +137,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck053336011zo#0",
+        "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo#1",
         "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo#0",
         "https://www.bbc.co.uk/news/articles/c9n70004py6ko#0",
         "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#0",
@@ -334,11 +336,10 @@
         "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#0",
         "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o#1",
         "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o#0",
-        "https://www.bbc.co.uk/news/articles/cr782p8756ggo#0",
-        "https://www.bbc.co.uk/news/articles/cm782p85ew04o#1",
-        "https://www.bbc.co.uk/news/videos/cqn83d823z4no#1"
+        "https://www.bbc.co.uk/news/articles/cr782p8756ggo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93988",
         "https://news.web.nhk/newsweb/na/nd-20261218de94006",
         "https://news.web.nhk/newsweb/na/nd-20261218de94000",
         "https://news.web.nhk/newsweb/na/nd-20261218de94002",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92692",
         "https://news.web.nhk/newsweb/na/nd-20261216de92694",
         "https://news.web.nhk/newsweb/na/nd-20261216de92385",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92680",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92678"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92680"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-jet-engine-turkey-cooking/",
