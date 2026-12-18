@@ -541,6 +541,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92459"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-fluxcam-minimal-vision-surveillance-camera/",
+        "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review_editor/",
         "https://www.gizmodo.jp/article/2612-nothing-ear-note-review/",
         "https://www.gizmodo.jp/article/2612-ransomware-recovery-fraud-fbi-investigation/",
         "https://www.gizmodo.jp/article/casio-sadokei-sauna-watch-review/",
@@ -738,9 +740,7 @@
         "https://www.gizmodo.jp/article/garmin_marq-gen3/",
         "https://www.gizmodo.jp/article/2612-ai-characterization-google-minis/",
         "https://www.gizmodo.jp/article/2612-kantan-sampler/",
-        "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/",
-        "https://www.gizmodo.jp/article/2612-gizmodo-editor-work-style_pro-w930/",
-        "https://www.gizmodo.jp/article/nintendo-nes-minnesota-lottery-prototype/"
+        "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -858,6 +858,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "5QIgGQcsvkE",
         "Y1Gfxs4oHKs",
         "2IoMvjV7low",
         "O208Hc2Rtak",
@@ -912,13 +913,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "5QIgGQcsvkE": {
-            "id": "5QIgGQcsvkE",
-            "title": "自由を履き違えた人",
-            "link": "https://youtu.be/5QIgGQcsvkE"
         }
     }
 }
