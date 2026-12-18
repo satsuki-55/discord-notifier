@@ -339,6 +339,8 @@
         "https://www.bbc.co.uk/news/articles/c8wy599yl94no#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93974",
+        "https://news.web.nhk/newsweb/na/nd-20261219de94142",
         "https://news.web.nhk/newsweb/na/nd-20261219de94105",
         "https://news.web.nhk/newsweb/na/nd-20261219de94146",
         "https://news.web.nhk/newsweb/na/nd-20261219de94145",
@@ -536,9 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de92811",
         "https://news.web.nhk/newsweb/na/nd-20261217de92873",
         "https://news.web.nhk/newsweb/na/nd-20261217de92825",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92822",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92824",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92818"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92822"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-yamazaki-tv-back-storage-rack/",
