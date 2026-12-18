@@ -338,6 +338,8 @@
         "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93750",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93588",
         "https://news.web.nhk/newsweb/na/nd-20261218de93753",
         "https://news.web.nhk/newsweb/na/nd-20261218de93768",
         "https://news.web.nhk/newsweb/na/nd-20261218de93752",
@@ -535,11 +537,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92349",
         "https://news.web.nhk/newsweb/na/nd-20261216de92378",
         "https://news.web.nhk/newsweb/na/nd-20261111de74044",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92382",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92367",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92232"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92382"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-keychron-b1-max-us-layout-cursor-keys/",
         "https://www.gizmodo.jp/article/2612-ugreen-finetrack-pro-e-paper-item-tracker/",
         "https://www.gizmodo.jp/article/2612-buffalo-ssd-price-reduction/",
         "https://www.gizmodo.jp/article/2612-viperpod-carbon-tripod/",
@@ -738,8 +739,7 @@
         "https://www.gizmodo.jp/article/nintendo-nes-minnesota-lottery-prototype/",
         "https://www.gizmodo.jp/article/2612-sanwa-540-degree-rotating-usb-c-cable/",
         "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global/",
-        "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/",
-        "https://www.gizmodo.jp/article/2612-arabic-yamato-stamp-glue/"
+        "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "ZAba0lfus_U",
