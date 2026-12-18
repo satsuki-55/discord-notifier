@@ -137,6 +137,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#0",
+        "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo#0",
+        "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o#1",
         "https://www.bbc.co.uk/news/articles/ck053336011zo#0",
         "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo#1",
         "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo#0",
@@ -333,12 +336,11 @@
         "https://www.bbc.co.uk/news/articles/c3pw4glkp202o#1",
         "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#0",
         "https://www.bbc.co.uk/news/videos/cqn83d823z4no#0",
-        "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#0",
-        "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o#1",
-        "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o#0",
-        "https://www.bbc.co.uk/news/articles/cr782p8756ggo#0"
+        "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de94015",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93998",
         "https://news.web.nhk/newsweb/na/nd-20261218de93988",
         "https://news.web.nhk/newsweb/na/nd-20261218de94006",
         "https://news.web.nhk/newsweb/na/nd-20261218de94000",
@@ -536,11 +538,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92707",
         "https://news.web.nhk/newsweb/na/nd-20261216de92713",
         "https://news.web.nhk/newsweb/na/nd-20261216de92692",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92694",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92385",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92680"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92694"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/nothing-holiday-sale-2026/",
         "https://www.gizmodo.jp/article/2612-jet-engine-turkey-cooking/",
         "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
         "https://www.gizmodo.jp/article/2612-kantan-sampler-review/",
@@ -739,8 +740,7 @@
         "https://www.gizmodo.jp/article/2612-obsolete-media-museum/",
         "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/",
         "https://www.gizmodo.jp/article/ai_neuralese_communication/",
-        "https://www.gizmodo.jp/article/wind-turbine-blade_waste_recycling/",
-        "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/"
+        "https://www.gizmodo.jp/article/wind-turbine-blade_waste_recycling/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
