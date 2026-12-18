@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93971",
         "https://news.web.nhk/newsweb/na/nd-20261218de93978",
         "https://news.web.nhk/newsweb/na/nd-20261218de93976",
         "https://news.web.nhk/newsweb/na/nd-20261218de93984",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92601",
         "https://news.web.nhk/newsweb/na/nd-20261216de92540",
         "https://news.web.nhk/newsweb/na/nd-20261216de92610",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92523",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92467"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92523"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-kantan-sampler-review/",
