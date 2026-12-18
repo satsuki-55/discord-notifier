@@ -137,6 +137,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#1",
+        "https://www.bbc.co.uk/news/articles/cm9d77zz319xo#1",
         "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0",
         "https://www.bbc.co.uk/news/articles/cr15ee24ll50o#1",
         "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#1",
@@ -334,11 +336,11 @@
         "https://www.bbc.co.uk/news/videos/cqn83d823z4no#1",
         "https://www.bbc.co.uk/news/articles/cq782p35yp4ko#1",
         "https://www.bbc.co.uk/news/articles/c8wy599yl94no#0",
-        "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1",
-        "https://www.bbc.co.uk/news/articles/cq782p35yp4ko#0",
-        "https://www.bbc.co.uk/news/articles/ck782pyp35jeo#0"
+        "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93991",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93997",
         "https://news.web.nhk/newsweb/na/nd-20261218de93983",
         "https://news.web.nhk/newsweb/na/nd-20261218de93952",
         "https://news.web.nhk/newsweb/na/nd-20261218de93986",
@@ -536,11 +538,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92678",
         "https://news.web.nhk/newsweb/na/nd-20261216de92669",
         "https://news.web.nhk/newsweb/na/nd-20261216de92671",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92657",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92652",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92389"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92657"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-jet-engine-turkey-cooking/",
         "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
         "https://www.gizmodo.jp/article/2612-kantan-sampler-review/",
         "https://www.gizmodo.jp/article/2612-muse-stock-characters/",
@@ -739,8 +740,7 @@
         "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/",
         "https://www.gizmodo.jp/article/ai_neuralese_communication/",
         "https://www.gizmodo.jp/article/wind-turbine-blade_waste_recycling/",
-        "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/",
-        "https://www.gizmodo.jp/article/roborock_saros-20-flow_review/"
+        "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
