@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/ck782pyp35jeo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93983",
         "https://news.web.nhk/newsweb/na/nd-20261218de93952",
         "https://news.web.nhk/newsweb/na/nd-20261218de93986",
         "https://news.web.nhk/newsweb/na/nd-20261216de92601",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92671",
         "https://news.web.nhk/newsweb/na/nd-20261216de92657",
         "https://news.web.nhk/newsweb/na/nd-20261216de92652",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92389",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92647"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92389"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
@@ -760,6 +760,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "ruZc8EPnUDU",
         "m0hZ0VzhOFI",
         "TWVWbF1DiQM",
         "EttzfxWnZvM",
@@ -913,13 +914,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
-        "ruZc8EPnUDU": {
-            "id": "ruZc8EPnUDU",
-            "title": "大学生になる前ににやっておいた方がいい勉強は？ #QuizKnockと学ぼう #Shrots",
-            "link": "https://youtu.be/ruZc8EPnUDU"
         }
     }
 }
