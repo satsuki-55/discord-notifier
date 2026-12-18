@@ -338,6 +338,7 @@
         "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93912",
         "https://news.web.nhk/newsweb/na/nd-20261218de93744",
         "https://news.web.nhk/newsweb/na/nd-20261218de93759",
         "https://news.web.nhk/newsweb/na/nd-20261218de93694",
@@ -536,8 +537,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92439",
         "https://news.web.nhk/newsweb/na/nd-20261216de92441",
         "https://news.web.nhk/newsweb/na/nd-20261216de92395",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92409",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92408"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92409"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/casio-sadokei-sauna-watch-review/",
