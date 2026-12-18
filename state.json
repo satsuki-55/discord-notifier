@@ -338,6 +338,7 @@
         "https://www.bbc.co.uk/news/articles/c91436106dleo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93505",
         "https://news.web.nhk/newsweb/na/nd-20261218de93635",
         "https://news.web.nhk/newsweb/na/nd-20261218de93633",
         "https://news.web.nhk/newsweb/na/nd-20261218de93638",
@@ -536,8 +537,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92208",
         "https://news.web.nhk/newsweb/na/nd-20261216de92201",
         "https://news.web.nhk/newsweb/na/nd-20261216de92200",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92180",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92198"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92180"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-rayneo-io-plus-full-color-smart-glasses/",
