@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/ck782pyp35jeo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93994",
         "https://news.web.nhk/newsweb/na/nd-20261218de94018",
         "https://news.web.nhk/newsweb/na/nd-20261218de94015",
         "https://news.web.nhk/newsweb/na/nd-20261218de93998",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92724",
         "https://news.web.nhk/newsweb/na/nd-20261216de92723",
         "https://news.web.nhk/newsweb/na/nd-20261216de92707",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92713",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92692"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92713"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nothing-holiday-sale-2026/",
