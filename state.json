@@ -339,6 +339,9 @@
         "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93986",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92601",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93949",
         "https://news.web.nhk/newsweb/na/nd-20261218de93996",
         "https://news.web.nhk/newsweb/na/nd-20261218de93989",
         "https://news.web.nhk/newsweb/na/nd-20261218de93966",
@@ -535,10 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261216de92652",
         "https://news.web.nhk/newsweb/na/nd-20261216de92389",
         "https://news.web.nhk/newsweb/na/nd-20261216de92647",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92650",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92583",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92633",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92609"
+        "https://news.web.nhk/newsweb/na/nd-20261216de92650"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
