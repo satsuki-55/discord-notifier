@@ -341,6 +341,7 @@
         "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94336",
         "https://news.web.nhk/newsweb/na/nd-20261219de94414",
         "https://news.web.nhk/newsweb/na/nd-20261220de94443",
         "https://news.web.nhk/newsweb/na/nd-20261220de94441",
@@ -539,8 +540,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93300",
         "https://news.web.nhk/newsweb/na/nd-20261217de93230",
         "https://news.web.nhk/newsweb/na/nd-20261217de93229",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93274",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93241"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93274"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/3coins-spiral-hanger-review/",
