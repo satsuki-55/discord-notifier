@@ -339,6 +339,9 @@
         "https://www.bbc.co.uk/news/articles/cmwy599l73edo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94294",
+        "https://news.web.nhk/newsweb/na/nd-20261219de94293",
+        "https://news.web.nhk/newsweb/na/nd-20261219de94291",
         "https://news.web.nhk/newsweb/na/nd-20261219de94281",
         "https://news.web.nhk/newsweb/na/nd-20261219de94268",
         "https://news.web.nhk/newsweb/na/nd-20261219de94259",
@@ -535,10 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91595",
         "https://news.web.nhk/newsweb/na/nd-20261217de93054",
         "https://news.web.nhk/newsweb/na/nd-20261217de93022",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93012",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93000",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92987",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92973"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93012"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-xiaomi-cordless-vacuum-4-max/",
