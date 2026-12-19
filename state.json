@@ -341,6 +341,7 @@
         "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94383",
         "https://news.web.nhk/newsweb/na/nd-20261217de93109",
         "https://news.web.nhk/newsweb/na/nd-20261219de94380",
         "https://news.web.nhk/newsweb/na/nd-20261219de94303",
@@ -539,8 +540,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de91682",
         "https://news.web.nhk/newsweb/na/nd-20261217de93179",
         "https://news.web.nhk/newsweb/na/nd-20261217de93008",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93164",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93129"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93164"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-retro-gaming-console-christmas-ornaments/",
