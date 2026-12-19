@@ -543,6 +543,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93164"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-meta-muse-ai-podcast/",
         "https://www.gizmodo.jp/article/2612-retro-gaming-console-christmas-ornaments/",
         "https://www.gizmodo.jp/article/behold-warmly-an-app-that-turns-your-phone-into-a-hand-warmer-is-this-peak-innovation/",
         "https://www.gizmodo.jp/article/santa-claus-flight-speed-stowaway/",
@@ -741,8 +742,7 @@
         "https://www.gizmodo.jp/article/2612-fureroute-accessible-toilet-tech/",
         "https://www.gizmodo.jp/article/2612-apple-homeview-robot-arm-2027/",
         "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review/",
-        "https://www.gizmodo.jp/article/2612-mars-odyssey-mission-ends-after-25-years/",
-        "https://www.gizmodo.jp/article/the-man-behind-windows-xps-iconic-wallpaper-dies-at-84/"
+        "https://www.gizmodo.jp/article/2612-mars-odyssey-mission-ends-after-25-years/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -890,6 +890,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "2lKllVvBda8",
         "TAYfqtdyZT0",
         "fW-aceSpLMk",
         "UZ1_NNip-Mo",
@@ -922,11 +923,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        },
-        "2lKllVvBda8": {
-            "id": "2lKllVvBda8",
-            "title": "2つ名がうるさい料理人たち",
-            "link": "https://youtu.be/2lKllVvBda8"
         }
     }
 }
