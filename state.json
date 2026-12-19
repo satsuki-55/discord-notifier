@@ -339,6 +339,8 @@
         "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94188",
+        "https://news.web.nhk/newsweb/na/nd-20261219de94213",
         "https://news.web.nhk/newsweb/na/nd-20261219de94198",
         "https://news.web.nhk/newsweb/na/nd-20261219de94100",
         "https://news.web.nhk/newsweb/na/nd-20261219de94179",
@@ -536,9 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de92928",
         "https://news.web.nhk/newsweb/na/nd-20261217de92900",
         "https://news.web.nhk/newsweb/na/nd-20261217de92917",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92837",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92863",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92880"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92837"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-greenvize-hydrogen-cooking-stove/",
@@ -914,6 +914,13 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        }
+    },
+    "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
+        "SxQ-zu2iLQQ": {
+            "id": "SxQ-zu2iLQQ",
+            "title": "【超心理戦】誤答と嘘を見抜け！クイズオクタゴン【8人いるよ】",
+            "link": "https://youtu.be/SxQ-zu2iLQQ"
         }
     }
 }
