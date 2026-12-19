@@ -139,6 +139,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
         "https://www.bbc.co.uk/weather/articles/cq99ed887zpro#0",
         "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0",
         "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o#0",
@@ -337,10 +338,10 @@
         "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#0",
         "https://www.bbc.co.uk/news/videos/cm20vv157qxeo#1",
         "https://www.bbc.co.uk/news/articles/cw62py16dd4do#1",
-        "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#0",
-        "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o#1"
+        "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94391",
         "https://news.web.nhk/newsweb/na/nd-20261219de94390",
         "https://news.web.nhk/newsweb/na/nd-20261219de94382",
         "https://news.web.nhk/newsweb/na/nd-20261220de94449",
@@ -539,8 +540,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93241",
         "https://news.web.nhk/newsweb/na/nd-20261217de93257",
         "https://news.web.nhk/newsweb/na/nd-20261217de93195",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93203",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93218"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93203"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-fukushima-golf-course-solar-panel-amazon/",
