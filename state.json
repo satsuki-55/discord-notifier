@@ -341,6 +341,7 @@
         "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93109",
         "https://news.web.nhk/newsweb/na/nd-20261219de94380",
         "https://news.web.nhk/newsweb/na/nd-20261219de94303",
         "https://news.web.nhk/newsweb/na/nd-20261219de94376",
@@ -539,10 +540,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93179",
         "https://news.web.nhk/newsweb/na/nd-20261217de93008",
         "https://news.web.nhk/newsweb/na/nd-20261217de93164",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93129",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93102"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93129"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-retro-gaming-console-christmas-ornaments/",
         "https://www.gizmodo.jp/article/behold-warmly-an-app-that-turns-your-phone-into-a-hand-warmer-is-this-peak-innovation/",
         "https://www.gizmodo.jp/article/santa-claus-flight-speed-stowaway/",
         "https://www.gizmodo.jp/article/polartec_fingerless-gloves/",
@@ -741,8 +742,7 @@
         "https://www.gizmodo.jp/article/2612-apple-homeview-robot-arm-2027/",
         "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review/",
         "https://www.gizmodo.jp/article/2612-mars-odyssey-mission-ends-after-25-years/",
-        "https://www.gizmodo.jp/article/the-man-behind-windows-xps-iconic-wallpaper-dies-at-84/",
-        "https://www.gizmodo.jp/article/millet_intense-safe-and-warm-jkt_review/"
+        "https://www.gizmodo.jp/article/the-man-behind-windows-xps-iconic-wallpaper-dies-at-84/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
