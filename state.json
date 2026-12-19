@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94228",
         "https://news.web.nhk/newsweb/na/nd-20261219de94230",
         "https://news.web.nhk/newsweb/na/nd-20261219de94207",
         "https://news.web.nhk/newsweb/na/nd-20261219de94204",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de92973",
         "https://news.web.nhk/newsweb/na/nd-20261217de92956",
         "https://news.web.nhk/newsweb/na/nd-20261217de92874",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92951",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92928"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92951"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/astro-ninjaman-ex/",
@@ -921,6 +921,13 @@
             "id": "SxQ-zu2iLQQ",
             "title": "【超心理戦】誤答と嘘を見抜け！クイズオクタゴン【8人いるよ】",
             "link": "https://youtu.be/SxQ-zu2iLQQ"
+        }
+    },
+    "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
+        "eRs1hd9GrpI": {
+            "id": "eRs1hd9GrpI",
+            "title": "【世界史好き必見】過去回すべて集結！GeaCronまとめ",
+            "link": "https://youtu.be/eRs1hd9GrpI"
         }
     }
 }
