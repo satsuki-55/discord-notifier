@@ -340,6 +340,8 @@
         "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94353",
+        "https://news.web.nhk/newsweb/na/nd-20261219de94369",
         "https://news.web.nhk/newsweb/na/nd-20261219de94366",
         "https://news.web.nhk/newsweb/na/nd-20261219de94350",
         "https://news.web.nhk/newsweb/na/nd-20261219de94354",
@@ -537,9 +539,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93102",
         "https://news.web.nhk/newsweb/na/nd-20261217de93109",
         "https://news.web.nhk/newsweb/na/nd-20261217de93086",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74045",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93089",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93064"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74045"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/santa-claus-flight-speed-stowaway/",
