@@ -137,6 +137,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o#1",
         "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
         "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0",
         "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#0",
@@ -335,8 +336,7 @@
         "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#0",
         "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo#1",
         "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#1",
-        "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#1",
-        "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo#1"
+        "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261219de94305",
@@ -922,6 +922,13 @@
             "id": "SxQ-zu2iLQQ",
             "title": "【超心理戦】誤答と嘘を見抜け！クイズオクタゴン【8人いるよ】",
             "link": "https://youtu.be/SxQ-zu2iLQQ"
+        }
+    },
+    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
+        "bI8maunlqyM": {
+            "id": "bI8maunlqyM",
+            "title": "ピリピリしてる人",
+            "link": "https://youtu.be/bI8maunlqyM"
         }
     }
 }
