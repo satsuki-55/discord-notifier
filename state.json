@@ -339,6 +339,7 @@
         "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94207",
         "https://news.web.nhk/newsweb/na/nd-20261219de94204",
         "https://news.web.nhk/newsweb/na/nd-20261219de94188",
         "https://news.web.nhk/newsweb/na/nd-20261219de94213",
@@ -537,8 +538,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de92874",
         "https://news.web.nhk/newsweb/na/nd-20261217de92951",
         "https://news.web.nhk/newsweb/na/nd-20261217de92928",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92900",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92917"
+        "https://news.web.nhk/newsweb/na/nd-20261217de92900"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-swiss-microverdi-electric-micro-suv/",
