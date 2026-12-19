@@ -1,5 +1,6 @@
 {
     "youtube:UCQ_MqAw18jFTlBB-f8BP7dw": [
+        "SxQ-zu2iLQQ",
         "eja0u04BS1s",
         "WF-YxYPbvAs",
         "W6O0Vga2Q0c",
@@ -137,6 +138,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#2",
         "https://www.bbc.co.uk/news/articles/cqn0d03ywprro#2",
         "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o#1",
         "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
@@ -335,10 +337,10 @@
         "https://www.bbc.co.uk/news/articles/cry866qv85q1o#1",
         "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o#1",
         "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#0",
-        "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo#1",
-        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#1"
+        "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94366",
         "https://news.web.nhk/newsweb/na/nd-20261219de94350",
         "https://news.web.nhk/newsweb/na/nd-20261219de94354",
         "https://news.web.nhk/newsweb/na/nd-20261219de94305",
@@ -537,8 +539,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93086",
         "https://news.web.nhk/newsweb/na/nd-20261111de74045",
         "https://news.web.nhk/newsweb/na/nd-20261217de93089",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93064",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93056"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93064"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/polartec_fingerless-gloves/",
@@ -860,6 +861,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "sQsa-7OroqM",
         "5QIgGQcsvkE",
         "Y1Gfxs4oHKs",
         "2IoMvjV7low",
@@ -919,11 +921,6 @@
         }
     },
     "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
-        "SxQ-zu2iLQQ": {
-            "id": "SxQ-zu2iLQQ",
-            "title": "【超心理戦】誤答と嘘を見抜け！クイズオクタゴン【8人いるよ】",
-            "link": "https://youtu.be/SxQ-zu2iLQQ"
-        },
         "oWhLgA_xk3c": {
             "id": "oWhLgA_xk3c",
             "title": "単語を入れて言葉を作れ！【う⭕️こ】 #Shorts",
