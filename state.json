@@ -342,6 +342,8 @@
         "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94537",
+        "https://news.web.nhk/newsweb/na/nd-20261220de94527",
         "https://news.web.nhk/newsweb/na/nd-20261220de94539",
         "https://news.web.nhk/newsweb/na/nd-20261220de94495",
         "https://news.web.nhk/newsweb/na/nd-20261220de94497",
@@ -539,9 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93316",
         "https://news.web.nhk/newsweb/na/nd-20261217de93314",
         "https://news.web.nhk/newsweb/na/nd-20261217de93312",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91823",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93299",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93322"
+        "https://news.web.nhk/newsweb/na/nd-20261215de91823"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-roland-print-gallery-stickers/",
