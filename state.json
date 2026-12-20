@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94690",
         "https://news.web.nhk/newsweb/na/nd-20261220de94520",
         "https://news.web.nhk/newsweb/na/nd-20261220de94668",
         "https://news.web.nhk/newsweb/na/nd-20261220de94618",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93360",
         "https://news.web.nhk/newsweb/na/nd-20261217de93338",
         "https://news.web.nhk/newsweb/na/nd-20261217de93353",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93347",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93326"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93347"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/best-tech-gifts-2026/",
