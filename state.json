@@ -140,6 +140,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#0",
+        "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#1",
         "https://www.bbc.co.uk/news/articles/c699eeg377vgo#0",
         "https://www.bbc.co.uk/news/articles/c933gxxexlkpo#1",
         "https://www.bbc.co.uk/news/articles/cjy5x549lenro#2",
@@ -337,9 +339,7 @@
         "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo#2",
         "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo#1",
         "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo#0",
-        "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo#1",
-        "https://www.bbc.co.uk/news/articles/cw33gg677lxno#1",
-        "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o#2"
+        "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261220de94532",
@@ -544,6 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93312"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-tecno-future-lens-2026-turret-camera/",
         "https://www.gizmodo.jp/article/cayin-cp6/",
         "https://www.gizmodo.jp/article/eriy-power-mobile-battery/",
         "https://www.gizmodo.jp/article/2af8bad8-b91d-4586-8ccd-2e8dfc70d8fe/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/david-fincher-ai-filmmaking/",
         "https://www.gizmodo.jp/article/waseda-metalens-contact-display/",
         "https://www.gizmodo.jp/article/roblox-ai-game-builder-build/",
-        "https://www.gizmodo.jp/article/openais-mysterious-physical-product-is-reportedly-dots-based/",
-        "https://www.gizmodo.jp/article/2612-underwater-data-center/"
+        "https://www.gizmodo.jp/article/openais-mysterious-physical-product-is-reportedly-dots-based/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
