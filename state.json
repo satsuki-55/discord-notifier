@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94747",
         "https://news.web.nhk/newsweb/na/nd-20261220de94758",
         "https://news.web.nhk/newsweb/na/nd-20261111de74048",
         "https://news.web.nhk/newsweb/na/nd-20261220de94735",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93384",
         "https://news.web.nhk/newsweb/na/nd-20261215de91959",
         "https://news.web.nhk/newsweb/na/nd-20261215de91933",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93379",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93378"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93379"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/",
