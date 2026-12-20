@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94647",
         "https://news.web.nhk/newsweb/na/nd-20261220de94532",
         "https://news.web.nhk/newsweb/na/nd-20261220de94537",
         "https://news.web.nhk/newsweb/na/nd-20261220de94527",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93330",
         "https://news.web.nhk/newsweb/na/nd-20261217de93311",
         "https://news.web.nhk/newsweb/na/nd-20261217de93316",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93314",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93312"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93314"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-tecno-future-lens-2026-turret-camera/",
