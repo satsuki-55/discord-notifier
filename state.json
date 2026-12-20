@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94520",
         "https://news.web.nhk/newsweb/na/nd-20261220de94668",
         "https://news.web.nhk/newsweb/na/nd-20261220de94618",
         "https://news.web.nhk/newsweb/na/nd-20261220de94643",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93338",
         "https://news.web.nhk/newsweb/na/nd-20261217de93353",
         "https://news.web.nhk/newsweb/na/nd-20261217de93347",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93326",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93330"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93326"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/best-tech-gifts-2026/",
         "https://www.gizmodo.jp/article/keyboard-keychain-toy-camera/",
         "https://www.gizmodo.jp/article/2612-tecno-future-lens-2026-turret-camera/",
         "https://www.gizmodo.jp/article/cayin-cp6/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/i-put-my-neighborhood-through-the-apocalypse-simulator-heres-what-happened/",
         "https://www.gizmodo.jp/article/ai-lying-flat-experiment/",
         "https://www.gizmodo.jp/article/david-fincher-ai-filmmaking/",
-        "https://www.gizmodo.jp/article/waseda-metalens-contact-display/",
-        "https://www.gizmodo.jp/article/roblox-ai-game-builder-build/"
+        "https://www.gizmodo.jp/article/waseda-metalens-contact-display/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -866,6 +866,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "PqPKGm1vd6U",
         "bI8maunlqyM",
         "sQsa-7OroqM",
         "5QIgGQcsvkE",
@@ -926,6 +927,11 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        },
+        "AGezGqsItrg": {
+            "id": "AGezGqsItrg",
+            "title": "間違えて電気消しちゃっただけなのに",
+            "link": "https://youtu.be/AGezGqsItrg"
         }
     },
     "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
