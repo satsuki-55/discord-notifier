@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo#1",
         "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o#1",
         "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#0",
         "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#1",
@@ -338,8 +339,7 @@
         "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo#2",
         "https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o#1",
         "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo#2",
-        "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo#1",
-        "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo#0"
+        "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261220de94643",
@@ -892,6 +892,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "6q4AknMbndA",
         "2lKllVvBda8",
         "TAYfqtdyZT0",
         "fW-aceSpLMk",
@@ -925,6 +926,13 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        }
+    },
+    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
+        "gz2JR77mTlk": {
+            "id": "gz2JR77mTlk",
+            "title": "交通事故として処理してくる乙女ゲーム",
+            "link": "https://youtu.be/gz2JR77mTlk"
         }
     }
 }
