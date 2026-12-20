@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo#1",
         "https://www.bbc.co.uk/news/articles/ckddd77d0769o#0",
         "https://www.bbc.co.uk/news/articles/cmd7112pv143o#1",
         "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo#1",
@@ -338,10 +339,10 @@
         "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o#2",
         "https://www.bbc.co.uk/news/videos/c5dj118z222eo#0",
         "https://www.bbc.co.uk/news/articles/c8e3969k2r59o#1",
-        "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo#2",
-        "https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o#1"
+        "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94668",
         "https://news.web.nhk/newsweb/na/nd-20261220de94618",
         "https://news.web.nhk/newsweb/na/nd-20261220de94643",
         "https://news.web.nhk/newsweb/na/nd-20261220de94647",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93353",
         "https://news.web.nhk/newsweb/na/nd-20261217de93347",
         "https://news.web.nhk/newsweb/na/nd-20261217de93326",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93330",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93311"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93330"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/keyboard-keychain-toy-camera/",
