@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw144zz42exeo#0",
         "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo#1",
         "https://www.bbc.co.uk/news/articles/ckddd77d0769o#0",
         "https://www.bbc.co.uk/news/articles/cmd7112pv143o#1",
@@ -338,10 +339,10 @@
         "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo#1",
         "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o#2",
         "https://www.bbc.co.uk/news/videos/c5dj118z222eo#0",
-        "https://www.bbc.co.uk/news/articles/c8e3969k2r59o#1",
-        "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo#2"
+        "https://www.bbc.co.uk/news/articles/c8e3969k2r59o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94528",
         "https://news.web.nhk/newsweb/na/nd-20261220de94690",
         "https://news.web.nhk/newsweb/na/nd-20261220de94520",
         "https://news.web.nhk/newsweb/na/nd-20261220de94668",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93357",
         "https://news.web.nhk/newsweb/na/nd-20261217de93360",
         "https://news.web.nhk/newsweb/na/nd-20261217de93338",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93353",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93347"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93353"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/michelin-chef-physical-ai-robot/",
         "https://www.gizmodo.jp/article/best-tech-gifts-2026/",
         "https://www.gizmodo.jp/article/keyboard-keychain-toy-camera/",
         "https://www.gizmodo.jp/article/2612-tecno-future-lens-2026-turret-camera/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-lungfish-yawn-discovery/",
         "https://www.gizmodo.jp/article/i-put-my-neighborhood-through-the-apocalypse-simulator-heres-what-happened/",
         "https://www.gizmodo.jp/article/ai-lying-flat-experiment/",
-        "https://www.gizmodo.jp/article/david-fincher-ai-filmmaking/",
-        "https://www.gizmodo.jp/article/waseda-metalens-contact-display/"
+        "https://www.gizmodo.jp/article/david-fincher-ai-filmmaking/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
