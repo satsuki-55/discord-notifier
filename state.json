@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/c8e3969k2r59o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94735",
         "https://news.web.nhk/newsweb/na/nd-20261220de94740",
         "https://news.web.nhk/newsweb/na/nd-20261220de94638",
         "https://news.web.nhk/newsweb/na/nd-20261220de94528",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93379",
         "https://news.web.nhk/newsweb/na/nd-20261217de93378",
         "https://news.web.nhk/newsweb/na/nd-20261217de93380",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93357",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93360"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93357"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/astronomers-watch-a-giant-dying-star-devour-its-smaller-companion/",
