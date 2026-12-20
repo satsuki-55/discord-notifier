@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94826",
         "https://news.web.nhk/newsweb/na/nd-20261221de94813",
         "https://news.web.nhk/newsweb/na/nd-20261221de94814",
         "https://news.web.nhk/newsweb/na/nd-20261221de94819",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93451",
         "https://news.web.nhk/newsweb/na/nd-20261218de93445",
         "https://news.web.nhk/newsweb/na/nd-20261217de93313",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93369",
-        "https://news.web.nhk/newsweb/na/nd-20261215de91610"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93369"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-elecom-usb-memory-cloud-storage/",
         "https://www.gizmodo.jp/article/2612-elecom-semi-solid-mobile-battery/",
         "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/",
         "https://www.gizmodo.jp/article/7f1e72c9-9346-4007-bd5c-1f7628cd36d2/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-plugmate-pro-dongle-android/",
         "https://www.gizmodo.jp/article/spigen_classic-ls-series/",
         "https://www.gizmodo.jp/article/2612-utokyo-spray-on-sensor-finger/",
-        "https://www.gizmodo.jp/article/2612-deep-sea-fish-parasite-discovery/",
-        "https://www.gizmodo.jp/article/niantic-spatial-vega-3d-map-ai/"
+        "https://www.gizmodo.jp/article/2612-deep-sea-fish-parasite-discovery/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
