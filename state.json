@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go#0",
         "https://www.bbc.co.uk/news/articles/cw98859qnl0do#1",
         "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo#0",
         "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o#0",
@@ -338,10 +339,10 @@
         "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#0",
         "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo#0",
         "https://www.bbc.co.uk/news/articles/cw1mddpmd47po#0",
-        "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#0",
-        "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo#1"
+        "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94814",
         "https://news.web.nhk/newsweb/na/nd-20261221de94819",
         "https://news.web.nhk/newsweb/na/nd-20261220de94693",
         "https://news.web.nhk/newsweb/na/nd-20261221de94803",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93313",
         "https://news.web.nhk/newsweb/na/nd-20261217de93369",
         "https://news.web.nhk/newsweb/na/nd-20261215de91610",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93401",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93388"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93401"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-elecom-semi-solid-mobile-battery/",
