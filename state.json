@@ -139,6 +139,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c933gxxexlkpo#0",
+        "https://www.bbc.co.uk/news/videos/c6x292zylee7o#1",
+        "https://www.bbc.co.uk/news/articles/c933gxxexlkpo#2",
         "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o#1",
         "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#2",
         "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#0",
@@ -335,12 +338,10 @@
         "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo#1",
         "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo#0",
         "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo#1",
-        "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o#0",
-        "https://www.bbc.co.uk/news/articles/c3dky111m40o#0",
-        "https://www.bbc.co.uk/news/articles/c5gm3327y983o#0",
-        "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#2"
+        "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94464",
         "https://news.web.nhk/newsweb/na/nd-20261220de94473",
         "https://news.web.nhk/newsweb/na/nd-20261220de94472",
         "https://news.web.nhk/newsweb/na/nd-20261220de94455",
@@ -539,8 +540,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93318",
         "https://news.web.nhk/newsweb/na/nd-20261217de93310",
         "https://news.web.nhk/newsweb/na/nd-20261217de93308",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93286",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93300"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93286"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/iphone18pro-oshikatsu-camera-review/",
