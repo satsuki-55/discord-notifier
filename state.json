@@ -342,6 +342,8 @@
         "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95428",
+        "https://news.web.nhk/newsweb/na/nd-20261222de95431",
         "https://news.web.nhk/newsweb/na/nd-20261222de95435",
         "https://news.web.nhk/newsweb/na/nd-20261222de95434",
         "https://news.web.nhk/newsweb/na/nd-20261221de95364",
@@ -539,9 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93986",
         "https://news.web.nhk/newsweb/na/nd-20261216de92601",
         "https://news.web.nhk/newsweb/na/nd-20261218de93949",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93996",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93989",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93966"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93996"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-window-curtain-gap-solution/",
