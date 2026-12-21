@@ -140,6 +140,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo#0",
+        "https://www.bbc.co.uk/news/articles/c9ly4820d441o#1",
         "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1",
         "https://www.bbc.co.uk/news/articles/ckreed217w3zo#1",
         "https://www.bbc.co.uk/news/videos/ckgeedqwndrro#0",
@@ -337,9 +339,7 @@
         "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po#0",
         "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo#1",
         "https://www.bbc.co.uk/news/videos/cx9877qvz432o#1",
-        "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
-        "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#1",
-        "https://www.bbc.co.uk/news/articles/cvglrr7804rro#1"
+        "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261221de95107",
@@ -544,6 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93625"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/nitori-soundbar-sbr-31/",
         "https://www.gizmodo.jp/article/2612-ai-water-heater-gpu/",
         "https://www.gizmodo.jp/article/2612-meta-project-vellum-book-scanning-ai/",
         "https://www.gizmodo.jp/article/2612-warren-buffett-son-peter-memories-vnb/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/",
         "https://www.gizmodo.jp/article/nanban-kagomeran_ishigakijima/",
         "https://www.gizmodo.jp/article/2612-nothing-phone-3-airdrop/",
-        "https://www.gizmodo.jp/article/c0eedd4f-93aa-423b-ab5e-85c437389711/",
-        "https://www.gizmodo.jp/article/2612-amazon-family/"
+        "https://www.gizmodo.jp/article/c0eedd4f-93aa-423b-ab5e-85c437389711/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
