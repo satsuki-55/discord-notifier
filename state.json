@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94837",
         "https://news.web.nhk/newsweb/na/nd-20261221de94826",
         "https://news.web.nhk/newsweb/na/nd-20261221de94813",
         "https://news.web.nhk/newsweb/na/nd-20261221de94814",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de92105",
         "https://news.web.nhk/newsweb/na/nd-20261218de93451",
         "https://news.web.nhk/newsweb/na/nd-20261218de93445",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93313",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93369"
+        "https://news.web.nhk/newsweb/na/nd-20261217de93313"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-meta-muse-popup-roppongi/",
