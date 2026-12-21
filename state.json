@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cm7022219kl4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95373",
         "https://news.web.nhk/newsweb/na/nd-20261221de95055",
         "https://news.web.nhk/newsweb/na/nd-20261218de93588",
         "https://news.web.nhk/newsweb/na/nd-20261218de93753",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93929",
         "https://news.web.nhk/newsweb/na/nd-20261218de93912",
         "https://news.web.nhk/newsweb/na/nd-20261218de93744",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93759",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93694"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93759"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/pixel-11a-retail-leak-tensor-g6-battery/",
         "https://www.gizmodo.jp/article/2612-wikipedia-server-cost-ai/",
         "https://www.gizmodo.jp/article/2611-perixx-perimice-822ir-trackball/",
         "https://www.gizmodo.jp/article/2612-bitplay-magsafe-wallet-contents/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/minecraft-redstone-risc-v-cpu/",
         "https://www.gizmodo.jp/article/mazda-cx5-openai-ai-design/",
         "https://www.gizmodo.jp/article/2612-disneyland-sound-mechanic-job/",
-        "https://www.gizmodo.jp/article/2612-meta-muse-voice-call-japan/",
-        "https://www.gizmodo.jp/article/2612-telepath-silent-speech-glasses/"
+        "https://www.gizmodo.jp/article/2612-meta-muse-voice-call-japan/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
