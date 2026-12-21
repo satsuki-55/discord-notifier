@@ -342,6 +342,8 @@
         "https://www.bbc.co.uk/news/videos/c6205r54e8lqo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95269",
+        "https://news.web.nhk/newsweb/na/nd-20261221de95276",
         "https://news.web.nhk/newsweb/na/nd-20261221de95220",
         "https://news.web.nhk/newsweb/na/nd-20261221de95203",
         "https://news.web.nhk/newsweb/na/nd-20261221de95208",
@@ -539,9 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93686",
         "https://news.web.nhk/newsweb/na/nd-20261218de93707",
         "https://news.web.nhk/newsweb/na/nd-20261218de93680",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93691",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93685",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93658"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93691"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/mofu-mofu-gabu/",
