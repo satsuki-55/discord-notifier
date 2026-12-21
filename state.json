@@ -140,6 +140,10 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#0",
+        "https://www.bbc.co.uk/news/articles/c9n70004py6ko#1",
+        "https://www.bbc.co.uk/news/articles/c804wxv7nl65o#1",
+        "https://www.bbc.co.uk/news/videos/cke898jj03g8o#1",
         "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o#1",
         "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1",
         "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
@@ -335,11 +339,7 @@
         "https://www.bbc.co.uk/news/articles/c9n70004py6ko#0",
         "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#0",
         "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#1",
-        "https://www.bbc.co.uk/news/articles/cm9d77zz319xo#1",
-        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0",
-        "https://www.bbc.co.uk/news/articles/cr15ee24ll50o#1",
-        "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#1",
-        "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#0"
+        "https://www.bbc.co.uk/news/articles/cm9d77zz319xo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261221de95320",
@@ -934,6 +934,13 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        }
+    },
+    "youtube_pending:UCeDSyYlIqtR81YHVwGZ7tww": {
+        "zRfnNUFg3ns": {
+            "id": "zRfnNUFg3ns",
+            "title": "これを見れば決められるはず……！【無限大ANANTA ゆっくり実況 #01】",
+            "link": "https://youtu.be/zRfnNUFg3ns"
         }
     }
 }
