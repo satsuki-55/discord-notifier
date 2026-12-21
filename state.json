@@ -140,6 +140,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
+        "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o#0",
+        "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1",
         "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#1",
         "https://www.bbc.co.uk/news/articles/cq8e00j065nro#0",
         "https://www.bbc.co.uk/news/articles/cr15ee24ll50o#0",
@@ -336,12 +339,10 @@
         "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#1",
         "https://www.bbc.co.uk/news/articles/ckdd189m9q6do#0",
         "https://www.bbc.co.uk/news/articles/crn80qvw9dneo#1",
-        "https://www.bbc.co.uk/news/articles/cqdj11emnmpno#0",
-        "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo#0",
-        "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o#1",
-        "https://www.bbc.co.uk/news/articles/c5gm3327y983o#1"
+        "https://www.bbc.co.uk/news/articles/cqdj11emnmpno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74082",
         "https://news.web.nhk/newsweb/na/nd-20261221de94982",
         "https://news.web.nhk/newsweb/na/nd-20261221de94977",
         "https://news.web.nhk/newsweb/na/nd-20261221de94967",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261215de92164",
         "https://news.web.nhk/newsweb/na/nd-20261218de93458",
         "https://news.web.nhk/newsweb/na/nd-20261218de93464",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93459",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93475"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93459"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-youtube-ai-music-monetization-changes/",
