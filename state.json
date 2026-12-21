@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo#1",
         "https://www.bbc.co.uk/news/articles/cm0eve81dlxro#1",
         "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#1",
         "https://www.bbc.co.uk/news/articles/ck053336011zo#0",
@@ -338,10 +339,10 @@
         "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#1",
         "https://www.bbc.co.uk/news/articles/ck053336011zo#1",
         "https://www.bbc.co.uk/news/articles/cm7022219kl4o#0",
-        "https://www.bbc.co.uk/news/articles/cq8e00j065nro#1",
-        "https://www.bbc.co.uk/news/articles/cm7022219kl4o#1"
+        "https://www.bbc.co.uk/news/articles/cq8e00j065nro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95374",
         "https://news.web.nhk/newsweb/na/nd-20261221de95373",
         "https://news.web.nhk/newsweb/na/nd-20261221de95055",
         "https://news.web.nhk/newsweb/na/nd-20261218de93588",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93848",
         "https://news.web.nhk/newsweb/na/nd-20261218de93929",
         "https://news.web.nhk/newsweb/na/nd-20261218de93912",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93744",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93759"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93744"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/pixel-11a-retail-leak-tensor-g6-battery/",
