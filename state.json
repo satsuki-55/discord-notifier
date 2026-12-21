@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmr44019er32o#0",
         "https://www.bbc.co.uk/news/articles/c8y5542lpp35o#1",
         "https://www.bbc.co.uk/news/articles/c8y5542lpp35o#0",
         "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo#1",
@@ -338,10 +339,10 @@
         "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo#1",
         "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#1",
         "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#0",
-        "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#0",
-        "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o#0"
+        "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95379",
         "https://news.web.nhk/newsweb/na/nd-20261221de95381",
         "https://news.web.nhk/newsweb/na/nd-20261221de95382",
         "https://news.web.nhk/newsweb/na/nd-20261221de95052",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93934",
         "https://news.web.nhk/newsweb/na/nd-20261218de93954",
         "https://news.web.nhk/newsweb/na/nd-20261218de93932",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93936",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93848"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93936"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/dire-wolf_revival_colossal/",
         "https://www.gizmodo.jp/article/2612-iwo-jima-volcano-disappears/",
         "https://www.gizmodo.jp/article/pixel-11a-retail-leak-tensor-g6-battery/",
         "https://www.gizmodo.jp/article/2612-wikipedia-server-cost-ai/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-plantleaf-low-cost-ultrasonic-device-for-plants/",
         "https://www.gizmodo.jp/article/gta-6-mission-app-spitecoding/",
         "https://www.gizmodo.jp/article/minecraft-redstone-risc-v-cpu/",
-        "https://www.gizmodo.jp/article/mazda-cx5-openai-ai-design/",
-        "https://www.gizmodo.jp/article/2612-disneyland-sound-mechanic-job/"
+        "https://www.gizmodo.jp/article/mazda-cx5-openai-ai-design/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
