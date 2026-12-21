@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94851",
         "https://news.web.nhk/newsweb/na/nd-20261221de94837",
         "https://news.web.nhk/newsweb/na/nd-20261221de94826",
         "https://news.web.nhk/newsweb/na/nd-20261221de94813",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93436",
         "https://news.web.nhk/newsweb/na/nd-20261215de92105",
         "https://news.web.nhk/newsweb/na/nd-20261218de93451",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93445",
-        "https://news.web.nhk/newsweb/na/nd-20261217de93313"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93445"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/garmin-marq-gen-3/",
         "https://www.gizmodo.jp/article/2612-meta-muse-popup-roppongi/",
         "https://www.gizmodo.jp/article/b3062568-c021-4276-bc8d-6c9189e28246/",
         "https://www.gizmodo.jp/article/2612-elecom-usb-memory-cloud-storage/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-quantum-computer-bitcoin-security/",
         "https://www.gizmodo.jp/article/2612-galaxy-z-trifold-2-rumors/",
         "https://www.gizmodo.jp/article/2612-iphone-19-iphone-20-rumors-2027/",
-        "https://www.gizmodo.jp/article/2612-plugmate-pro-dongle-android/",
-        "https://www.gizmodo.jp/article/spigen_classic-ls-series/"
+        "https://www.gizmodo.jp/article/2612-plugmate-pro-dongle-android/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
