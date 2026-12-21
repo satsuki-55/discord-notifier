@@ -204,6 +204,33 @@ def youtube_publication_from_listing(channel_id, video_id):
     raise ValueError("YouTube publication could not be confirmed from watch page or channel listing")
 
 
+def verify_manual_youtube_video(video_id, channel_id):
+    """Validate an explicitly requested older video using official oEmbed metadata.
+
+    This validates identity, not playback status; automatic discoveries must still
+    use youtube_video_is_public. Only manually queued entries opt into this path.
+    """
+    author_urls = {f"https://www.youtube.com/channel/{channel_id}"}
+    handles = {
+        "UCC05bq9aihDQQFcw7VpRylA": "bokuwata_ch",
+        "UCJcyQ-N0sbvwjYpDNXP9tsw": "nonstyle4271",
+        "UCfhfIBo7PhDzpK_Yuyk2OXg": "yoshimotokogyo",
+    }
+    if channel_id in handles:
+        author_urls.add(f"https://www.youtube.com/@{handles[channel_id]}")
+    url = "https://www.youtube.com/oembed?" + urllib.parse.urlencode({
+        "format": "json", "url": f"https://www.youtube.com/watch?v={video_id}",
+    })
+    request = urllib.request.Request(url, headers=REQUEST_HEADERS)
+    with urllib.request.urlopen(request, timeout=30) as response:
+        metadata = json.load(response)
+    if metadata.get("author_url", "").rstrip("/") not in author_urls:
+        raise ValueError("Manually requested video belongs to a different channel")
+    if not metadata.get("title"):
+        raise ValueError("Manually requested video has no title")
+    return metadata["title"]
+
+
 def youtube_video_is_public(video_id, channel_id=None):
     """Require a playable public watch page; feed publication alone is insufficient."""
     url = "https://www.youtube.com/watch?" + urllib.parse.urlencode({"v": video_id})
@@ -432,7 +459,12 @@ def handle_youtube_source(source, state):
         pending[latest["id"]] = latest
         state[pending_key] = pending
         try:
-            is_public = youtube_video_is_public(latest["id"], channel_id)
+            if latest.get("manual_request") is True:
+                latest["title"] = verify_manual_youtube_video(latest["id"], channel_id)
+                latest["link"] = f"https://youtu.be/{latest['id']}"
+                is_public = True
+            else:
+                is_public = youtube_video_is_public(latest["id"], channel_id)
         except (urllib.error.URLError, OSError, ValueError, RuntimeError) as error:
             print(f"[{name}] Playback check failed ({type(error).__name__}: {error}); retry later: {latest['id']}")
             continue

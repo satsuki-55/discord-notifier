@@ -248,5 +248,44 @@ class PublicVideoTests(unittest.TestCase):
             self.assertNotIn('youtube_pending:channel', state)
 
 
+class ManualYouTubeTests(unittest.TestCase):
+    def test_oembed_rejects_wrong_author_and_missing_title(self):
+        for metadata in (
+            {'author_url': 'https://www.youtube.com/@someone_else', 'title': 'Title'},
+            {'author_url': 'https://www.youtube.com/@bokuwata_ch'},
+        ):
+            with self.subTest(metadata=metadata), patch('notify.urllib.request.urlopen', return_value=io.BytesIO(notify.json.dumps(metadata).encode())):
+                with self.assertRaises(ValueError):
+                    notify.verify_manual_youtube_video('UN4ayIR7FLs', 'UCC05bq9aihDQQFcw7VpRylA')
+
+    def test_manual_request_uses_official_metadata_and_is_sent_only_once(self):
+        cid = 'UCC05bq9aihDQQFcw7VpRylA'
+        vid = 'UN4ayIR7FLs'
+        source = {'name': 'Bokuwata', 'channel_id': cid, 'webhook': 'youtube'}
+        state = {'youtube:' + cid: ['old'], 'youtube_pending:' + cid: {
+            vid: {'id': vid, 'title': 'Unverified title', 'link': 'unverified', 'manual_request': True},
+        }}
+        metadata = {'author_url': 'https://www.youtube.com/@bokuwata_ch', 'title': 'Official title'}
+        with patch('notify.fetch_youtube_recent', return_value=[]), patch('notify.get_webhook_url', return_value='mock'), patch('notify.urllib.request.urlopen', return_value=io.BytesIO(notify.json.dumps(metadata).encode())), patch('notify.youtube_video_is_public') as playback, patch('notify.fetch_youtube_avatar', return_value='icon'), patch('notify.time.sleep'), patch('notify.send_discord') as send:
+            notify.handle_youtube_source(source, state)
+            send.assert_called_once_with('mock', 'Official title\nhttps://youtu.be/' + vid, username='Bokuwata', avatar_url='icon')
+            playback.assert_not_called()
+            self.assertIn(vid, state['youtube:' + cid])
+            self.assertNotIn('youtube_pending:' + cid, state)
+            notify.handle_youtube_source(source, state)
+            self.assertEqual(send.call_count, 1)
+
+    def test_manual_validation_failure_keeps_request_pending(self):
+        source = {'name': 'Test', 'channel_id': 'channel', 'webhook': 'youtube'}
+        state = {'youtube:channel': ['old'], 'youtube_pending:channel': {
+            'video': {'id': 'video', 'title': 'Title', 'link': 'link', 'manual_request': True},
+        }}
+        with patch('notify.fetch_youtube_recent', return_value=[]), patch('notify.get_webhook_url', return_value='mock'), patch('notify.verify_manual_youtube_video', side_effect=ValueError('wrong channel')), patch('notify.send_discord') as send:
+            notify.handle_youtube_source(source, state)
+            send.assert_not_called()
+            self.assertEqual(state['youtube:channel'], ['old'])
+            self.assertIn('video', state['youtube_pending:channel'])
+
+
 if __name__ == "__main__":
     unittest.main()
