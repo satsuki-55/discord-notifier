@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/crn80qvw9dneo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95045",
         "https://news.web.nhk/newsweb/na/nd-20261221de95028",
         "https://news.web.nhk/newsweb/na/nd-20261221de95027",
         "https://news.web.nhk/newsweb/na/nd-20261221de95050",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93535",
         "https://news.web.nhk/newsweb/na/nd-20261218de93486",
         "https://news.web.nhk/newsweb/na/nd-20261218de93515",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93504",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93487"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93504"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/iphone-18-18e-dummy-camera-differences/",
         "https://www.gizmodo.jp/article/2612-youtube-ai-music-monetization-changes/",
         "https://www.gizmodo.jp/article/2612-meta-muse-interests-connector-settings/",
         "https://www.gizmodo.jp/article/2612-ibiscut-voice-video-editing/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-amazon-family/",
         "https://www.gizmodo.jp/article/2612-keychron-b1-max-1/",
         "https://www.gizmodo.jp/article/jr-east-yamanote-joetsu-driverless-trains/",
-        "https://www.gizmodo.jp/article/2612-amazon-stair-climbing-delivery-robot/",
-        "https://www.gizmodo.jp/article/2612-illegal-iptv-subscription-ring-busted/"
+        "https://www.gizmodo.jp/article/2612-amazon-stair-climbing-delivery-robot/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
