@@ -342,6 +342,8 @@
         "https://www.bbc.co.uk/news/videos/c6205r54e8lqo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95293",
+        "https://news.web.nhk/newsweb/na/nd-20261221de95242",
         "https://news.web.nhk/newsweb/na/nd-20261221de95269",
         "https://news.web.nhk/newsweb/na/nd-20261221de95276",
         "https://news.web.nhk/newsweb/na/nd-20261221de95220",
@@ -539,11 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93738",
         "https://news.web.nhk/newsweb/na/nd-20261218de93735",
         "https://news.web.nhk/newsweb/na/nd-20261218de93686",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93707",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93680",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93691"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93707"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/chatgpt-astra-phone-passcode-privacy/",
         "https://www.gizmodo.jp/article/mofu-mofu-gabu/",
         "https://www.gizmodo.jp/article/2612-akira-hacker-salary-arrest/",
         "https://www.gizmodo.jp/article/2612-hanes-thermal-t-review/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-telepath-silent-speech-glasses/",
         "https://www.gizmodo.jp/article/chatgpt-dotmail-hands-on/",
         "https://www.gizmodo.jp/article/tacit-silent-speech-headphones/",
-        "https://www.gizmodo.jp/article/2612-silent-speech-recognition-earphone-river/",
-        "https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/"
+        "https://www.gizmodo.jp/article/2612-silent-speech-recognition-earphone-river/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
