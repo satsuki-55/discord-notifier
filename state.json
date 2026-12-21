@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94977",
         "https://news.web.nhk/newsweb/na/nd-20261221de94967",
         "https://news.web.nhk/newsweb/na/nd-20261221de94907",
         "https://news.web.nhk/newsweb/na/nd-20261221de94942",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93464",
         "https://news.web.nhk/newsweb/na/nd-20261218de93459",
         "https://news.web.nhk/newsweb/na/nd-20261218de93475",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93457",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93462"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93457"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-meta-teen-accounts-usage-limit/",
         "https://www.gizmodo.jp/article/2612-google-ai-memory-30-days-limit/",
         "https://www.gizmodo.jp/article/2612-openai-skydive-chatgpt-interface/",
         "https://www.gizmodo.jp/article/2612-infinite-mirror-box/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-illegal-iptv-subscription-ring-busted/",
         "https://www.gizmodo.jp/article/2612-netflix-price-increase-january/",
         "https://www.gizmodo.jp/article/2612-rokid-color-ai-glass/",
-        "https://www.gizmodo.jp/article/04b3cc72-dd1a-44af-a515-ea7a4e3c3e48/",
-        "https://www.gizmodo.jp/article/2612-high-five-shoelaces-review/"
+        "https://www.gizmodo.jp/article/04b3cc72-dd1a-44af-a515-ea7a4e3c3e48/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
