@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/videos/c6205r54e8lqo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95220",
         "https://news.web.nhk/newsweb/na/nd-20261221de95203",
         "https://news.web.nhk/newsweb/na/nd-20261221de95208",
         "https://news.web.nhk/newsweb/na/nd-20261216de92363",
@@ -540,10 +541,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93680",
         "https://news.web.nhk/newsweb/na/nd-20261218de93691",
         "https://news.web.nhk/newsweb/na/nd-20261218de93685",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93658",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93474"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93658"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/mofu-mofu-gabu/",
+        "https://www.gizmodo.jp/article/2612-akira-hacker-salary-arrest/",
         "https://www.gizmodo.jp/article/2612-hanes-thermal-t-review/",
         "https://www.gizmodo.jp/article/nitori-soundbar-sbr-31/",
         "https://www.gizmodo.jp/article/2612-ai-water-heater-gpu/",
@@ -741,9 +743,7 @@
         "https://www.gizmodo.jp/article/chatgpt-dotmail-hands-on/",
         "https://www.gizmodo.jp/article/tacit-silent-speech-headphones/",
         "https://www.gizmodo.jp/article/2612-silent-speech-recognition-earphone-river/",
-        "https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/",
-        "https://www.gizmodo.jp/article/nanban-kagomeran_ishigakijima/",
-        "https://www.gizmodo.jp/article/2612-nothing-phone-3-airdrop/"
+        "https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -896,6 +896,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "yV6Zt2fbuEo",
         "UN4ayIR7FLs",
         "AGezGqsItrg",
         "6q4AknMbndA",
@@ -932,11 +933,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        },
-        "yV6Zt2fbuEo": {
-            "id": "yV6Zt2fbuEo",
-            "title": "サンタが町にやってくる【1週間遅刻してる？ver.】",
-            "link": "https://youtu.be/yV6Zt2fbuEo"
         }
     },
     "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
