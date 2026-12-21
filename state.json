@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#0",
         "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#0",
         "https://www.bbc.co.uk/news/articles/c9n70004py6ko#1",
         "https://www.bbc.co.uk/news/articles/c804wxv7nl65o#1",
@@ -338,10 +339,11 @@
         "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo#0",
         "https://www.bbc.co.uk/news/articles/c9n70004py6ko#0",
         "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#0",
-        "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#1",
-        "https://www.bbc.co.uk/news/articles/cm9d77zz319xo#1"
+        "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95322",
+        "https://news.web.nhk/newsweb/na/nd-20261221de95332",
         "https://news.web.nhk/newsweb/na/nd-20261221de95320",
         "https://news.web.nhk/newsweb/na/nd-20261221de95327",
         "https://news.web.nhk/newsweb/na/nd-20261221de95330",
@@ -539,9 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93748",
         "https://news.web.nhk/newsweb/na/nd-20261216de92232",
         "https://news.web.nhk/newsweb/na/nd-20261218de93750",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93588",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93753",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93768"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93588"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-bitplay-magsafe-wallet-contents/",
@@ -854,6 +854,7 @@
         "EHcCMs0-SvM"
     ],
     "youtube:UCeDSyYlIqtR81YHVwGZ7tww": [
+        "zRfnNUFg3ns",
         "B18am4kJZA8",
         "myonlaYBKGk",
         "N6ERClwM_GE",
@@ -934,13 +935,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCeDSyYlIqtR81YHVwGZ7tww": {
-        "zRfnNUFg3ns": {
-            "id": "zRfnNUFg3ns",
-            "title": "これを見れば決められるはず……！【無限大ANANTA ゆっくり実況 #01】",
-            "link": "https://youtu.be/zRfnNUFg3ns"
         }
     }
 }
