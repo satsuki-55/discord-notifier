@@ -140,6 +140,11 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0",
+        "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
+        "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
+        "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#0",
+        "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#0",
         "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#1",
         "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro#1",
         "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o#1",
@@ -334,14 +339,10 @@
         "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o#1",
         "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
         "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#1",
-        "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o#1",
-        "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#0",
-        "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#0",
-        "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0",
-        "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#0",
-        "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#0"
+        "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95435",
         "https://news.web.nhk/newsweb/na/nd-20261222de95434",
         "https://news.web.nhk/newsweb/na/nd-20261221de95364",
         "https://news.web.nhk/newsweb/na/nd-20261221de95392",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93949",
         "https://news.web.nhk/newsweb/na/nd-20261218de93996",
         "https://news.web.nhk/newsweb/na/nd-20261218de93989",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93966",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93970"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93966"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-window-curtain-gap-solution/",
