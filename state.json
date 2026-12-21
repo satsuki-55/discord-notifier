@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95176",
         "https://news.web.nhk/newsweb/na/nd-20261221de95107",
         "https://news.web.nhk/newsweb/na/nd-20261221de94839",
         "https://news.web.nhk/newsweb/na/nd-20261220de94437",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93505",
         "https://news.web.nhk/newsweb/na/nd-20261218de93635",
         "https://news.web.nhk/newsweb/na/nd-20261218de93633",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93638",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93625"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93638"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nitori-soundbar-sbr-31/",
