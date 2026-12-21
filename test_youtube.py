@@ -89,12 +89,13 @@ class YouTubeHistoryTests(unittest.TestCase):
                 self.assertEqual(state["youtube:channel"], previous)
                 self.assertIn("B", state["youtube_pending:channel"])
 
-    def test_history_is_limited_to_200(self):
+    def test_history_is_retained_beyond_200(self):
         state = {"youtube:channel": [str(i) for i in range(200)]}
         self.assertEqual(self.handle(state, "new"), 1)
-        self.assertEqual(len(state["youtube:channel"]), 200)
+        self.assertEqual(len(state["youtube:channel"]), 201)
         self.assertEqual(state["youtube:channel"][0], "new")
-        self.assertNotIn("199", state["youtube:channel"])
+        self.assertIn("199", state["youtube:channel"])
+        self.assertEqual(self.handle(state, "199"), 0)
 
 
 class ChannelIdentityTests(unittest.TestCase):
@@ -123,7 +124,7 @@ class ChannelIdentityTests(unittest.TestCase):
             sources = [s for s in notify.json.load(file)["sources"] if s["type"] == "youtube"]
         self.assertEqual(len(sources), 9)
         state = {}
-        with patch("notify.fetch_youtube_recent", return_value=[{"id": "new", "title": "Title", "link": "mock"}]), patch("notify.get_webhook_url", return_value="mock") as webhook, patch("notify.fetch_youtube_avatar", side_effect=lambda cid: "https://example.com/" + cid), patch("notify.send_discord") as send:
+        with patch("notify.fetch_youtube_recent", side_effect=lambda cid, limit: [{"id": cid + "-new", "title": "Title", "link": "mock"}]), patch("notify.get_webhook_url", return_value="mock") as webhook, patch("notify.fetch_youtube_avatar", side_effect=lambda cid: "https://example.com/" + cid), patch("notify.send_discord") as send:
             for source in sources:
                 self.assertEqual(source["webhook"], "youtube")
                 notify.handle_youtube_source(source, state)

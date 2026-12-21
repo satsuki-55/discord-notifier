@@ -17,6 +17,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -32,6 +34,7 @@ jobs:
           DISCORD_WEBHOOK_GIZMODO: ${{ secrets.DISCORD_WEBHOOK_GIZMODO }}
 
       - name: Commit updated state
+        if: always()
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"

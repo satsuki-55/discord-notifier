@@ -6,10 +6,13 @@ import time
 import urllib.parse
 import urllib.request
 
-from notify import fetch_youtube_avatar, get_webhook_url, send_discord
+from notify import (STATE_FILE, fetch_youtube_avatar, get_webhook_url, send_discord,
+                    load_env_file, load_json, save_json, youtube_was_sent,
+                    record_youtube_sent)
 
 
 def main():
+    load_env_file()
     ids = json.loads(os.environ["SELECTED_VIDEO_IDS"])
     if not isinstance(ids, list) or not 1 <= len(ids) <= 25:
         raise ValueError("Supply a JSON array of 1 to 25 video IDs")
@@ -17,6 +20,14 @@ def main():
         raise ValueError("Invalid YouTube video ID")
     if len(set(ids)) != len(ids):
         raise ValueError("Duplicate video IDs")
+    state = load_json(STATE_FILE, {})
+    force_resend = os.environ.get("FORCE_RESEND", "false").lower() == "true"
+    for vid in ids:
+        if not force_resend and youtube_was_sent(state, vid):
+            print(f"Skipped already sent video: {vid}", flush=True)
+    ids = [vid for vid in ids if force_resend or not youtube_was_sent(state, vid)]
+    if not ids:
+        return
     webhook = get_webhook_url("youtube")
     if not webhook:
         raise RuntimeError("DISCORD_WEBHOOK_YOUTUBE is missing")
@@ -50,10 +61,12 @@ def main():
         else:
             channel_id = "UCJcyQ-N0sbvwjYpDNXP9tsw" if nonstyle_channel else "UCfhfIBo7PhDzpK_Yuyk2OXg"
         avatar = fetch_youtube_avatar(channel_id)
-        videos.append((vid, data["title"], data["author_name"], avatar))
+        videos.append((vid, data["title"], data["author_name"], avatar, channel_id))
 
-    for vid, title, name, avatar in videos:
+    for vid, title, name, avatar, channel_id in videos:
         send_discord(webhook, f"{title}\nhttps://youtu.be/{vid}", username=name, avatar_url=avatar)
+        record_youtube_sent(state, channel_id, vid, name)
+        save_json(STATE_FILE, state)
         print(f"Sent selected video: {vid} {title}", flush=True)
         time.sleep(1)
 

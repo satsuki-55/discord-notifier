@@ -405,7 +405,34 @@ def get_webhook_url(webhook_name):
     return os.environ.get(env_name)
 
 
-def handle_youtube_source(source, state):
+def youtube_sent_ids(state, channel_id, name=None):
+    """Merge current and legacy history without dropping any recorded IDs."""
+    ids = []
+    for key in (f"youtube:{channel_id}", f"youtube:{name}" if name else None):
+        previous = state.get(key, []) if key else []
+        ids.extend([previous] if isinstance(previous, str) else previous)
+    return list(dict.fromkeys(ids))
+
+
+def youtube_was_sent(state, video_id):
+    """Video IDs are global, so manual and automatic sends share history."""
+    return any(video_id in ([ids] if isinstance(ids, str) else ids)
+               for key, ids in state.items() if key.startswith("youtube:"))
+
+
+def record_youtube_sent(state, channel_id, video_id, name=None):
+    ids = youtube_sent_ids(state, channel_id, name)
+    state[f"youtube:{channel_id}"] = [video_id] + [vid for vid in ids if vid != video_id]
+    if name and name != channel_id:
+        state.pop(f"youtube:{name}", None)
+    pending_key = f"youtube_pending:{channel_id}"
+    pending = state.get(pending_key, {})
+    pending.pop(video_id, None)
+    if not pending:
+        state.pop(pending_key, None)
+
+
+def handle_youtube_source(source, state, checkpoint=None):
     name = source["name"]
     channel_id = source["channel_id"]
     webhook_name = source["webhook"]
@@ -424,24 +451,23 @@ def handle_youtube_source(source, state):
 
     state_key = f"youtube:{channel_id}"
     old_state_key = f"youtube:{name}"
-    sent_ids = state.get(state_key)
-
-    if sent_ids is None:
-        sent_ids = state.get(old_state_key, [])
-    # Migrate the previous single-video record to a notification history.
-    if isinstance(sent_ids, str):
-        sent_ids = [sent_ids]
-    sent_ids = list(sent_ids)
+    sent_ids = youtube_sent_ids(state, channel_id, name)
 
     # Retrieval returns newest first; send unseen entries oldest first.
     new_videos = []
     seen = set(sent_ids)
     for video in reversed(videos):
-        if video["id"] not in seen:
+        if video["id"] not in seen and not youtube_was_sent(state, video["id"]):
             new_videos.append(video)
             seen.add(video["id"])
+        elif youtube_was_sent(state, video["id"]):
+            pending.pop(video["id"], None)
+    if pending:
+        state[pending_key] = pending
+    else:
+        state.pop(pending_key, None)
     if not new_videos:
-        state[state_key] = sent_ids[:200]
+        state[state_key] = sent_ids
         state.pop(old_state_key, None)
         print(f"[{name}] No new video.")
         print(f"[{name}] Took {time.perf_counter() - start_time:.2f}s")
@@ -475,13 +501,9 @@ def handle_youtube_source(source, state):
             avatar_url = fetch_youtube_avatar(channel_id)
         content = f"{latest['title']}\n{latest['link']}"
         send_discord(webhook_url, content, username=name, avatar_url=avatar_url)
-        sent_ids.insert(0, latest["id"])
-        pending.pop(latest["id"], None)
-        if not pending:
-            state.pop(pending_key, None)
-        # Retain successful sends even if a later send fails in this batch.
-        state[state_key] = sent_ids[:200]
-        state.pop(old_state_key, None)
+        record_youtube_sent(state, channel_id, latest["id"], name)
+        if checkpoint:
+            checkpoint()
         print(f"[{name}] Sent: {latest['title']}")
         time.sleep(1)
 
@@ -560,7 +582,7 @@ def main():
 
         try:
             if source_type == "youtube":
-                handle_youtube_source(source, state)
+                handle_youtube_source(source, state, checkpoint=lambda: save_json(STATE_FILE, state))
             elif source_type == "rss":
                 handle_rss_source(source, state)
             else:
