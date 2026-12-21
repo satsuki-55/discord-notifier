@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95444",
         "https://news.web.nhk/newsweb/na/nd-20261221de95395",
         "https://news.web.nhk/newsweb/na/nd-20261221de95315",
         "https://news.web.nhk/newsweb/na/nd-20261222de95436",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93994",
         "https://news.web.nhk/newsweb/na/nd-20261218de94018",
         "https://news.web.nhk/newsweb/na/nd-20261218de94015",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93998",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93988"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93998"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-kodiak-ikea-driverless-truck/",
