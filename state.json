@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95123",
         "https://news.web.nhk/newsweb/na/nd-20261221de95119",
         "https://news.web.nhk/newsweb/na/nd-20261221de95062",
         "https://news.web.nhk/newsweb/na/nd-20261221de95088",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93625",
         "https://news.web.nhk/newsweb/na/nd-20261218de93602",
         "https://news.web.nhk/newsweb/na/nd-20261218de93577",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93478",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93481"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93478"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-ai-water-heater-gpu/",
         "https://www.gizmodo.jp/article/2612-meta-project-vellum-book-scanning-ai/",
         "https://www.gizmodo.jp/article/2612-warren-buffett-son-peter-memories-vnb/",
         "https://www.gizmodo.jp/article/iphone-18-18e-dummy-camera-differences/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/nanban-kagomeran_ishigakijima/",
         "https://www.gizmodo.jp/article/2612-nothing-phone-3-airdrop/",
         "https://www.gizmodo.jp/article/c0eedd4f-93aa-423b-ab5e-85c437389711/",
-        "https://www.gizmodo.jp/article/2612-amazon-family/",
-        "https://www.gizmodo.jp/article/2612-keychron-b1-max-1/"
+        "https://www.gizmodo.jp/article/2612-amazon-family/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
