@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/ckdd189m9q6do#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95057",
         "https://news.web.nhk/newsweb/na/nd-20261221de95048",
         "https://news.web.nhk/newsweb/na/nd-20261221de95045",
         "https://news.web.nhk/newsweb/na/nd-20261221de95028",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93481",
         "https://news.web.nhk/newsweb/na/nd-20261218de93517",
         "https://news.web.nhk/newsweb/na/nd-20261218de93535",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93486",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93515"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93486"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-meta-project-vellum-book-scanning-ai/",
