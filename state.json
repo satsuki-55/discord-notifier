@@ -140,6 +140,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c64ggqk4122wo#0",
         "https://www.bbc.co.uk/news/articles/cwm22n3r0575o#0",
         "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo#1",
         "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1",
@@ -338,10 +339,10 @@
         "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#1",
         "https://www.bbc.co.uk/news/articles/c60747znxpkro#1",
         "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo#0",
-        "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#1",
-        "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o#1"
+        "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95384",
         "https://news.web.nhk/newsweb/na/nd-20261221de95367",
         "https://news.web.nhk/newsweb/na/nd-20261221de95411",
         "https://news.web.nhk/newsweb/na/nd-20261221de95396",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93988",
         "https://news.web.nhk/newsweb/na/nd-20261218de94006",
         "https://news.web.nhk/newsweb/na/nd-20261218de94000",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94002",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93991"
+        "https://news.web.nhk/newsweb/na/nd-20261218de94002"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-window-curtain-gap-solution/",
