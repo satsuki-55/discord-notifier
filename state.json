@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95388",
         "https://news.web.nhk/newsweb/na/nd-20261221de95362",
         "https://news.web.nhk/newsweb/na/nd-20261221de95379",
         "https://news.web.nhk/newsweb/na/nd-20261221de95381",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93976",
         "https://news.web.nhk/newsweb/na/nd-20261218de93984",
         "https://news.web.nhk/newsweb/na/nd-20261218de93934",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93954",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93932"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93954"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/dire-wolf_revival_colossal/",
