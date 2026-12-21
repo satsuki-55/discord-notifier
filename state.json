@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94907",
         "https://news.web.nhk/newsweb/na/nd-20261221de94942",
         "https://news.web.nhk/newsweb/na/nd-20261221de94898",
         "https://news.web.nhk/newsweb/na/nd-20261221de94860",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93475",
         "https://news.web.nhk/newsweb/na/nd-20261218de93457",
         "https://news.web.nhk/newsweb/na/nd-20261218de93462",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93417",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93436"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93417"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-3coins-flexible-multi-stand-review/",
         "https://www.gizmodo.jp/article/garmin-marq-gen-3/",
         "https://www.gizmodo.jp/article/2612-meta-muse-popup-roppongi/",
         "https://www.gizmodo.jp/article/b3062568-c021-4276-bc8d-6c9189e28246/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-high-five-shoelaces-review/",
         "https://www.gizmodo.jp/article/2612-quantum-computer-bitcoin-security/",
         "https://www.gizmodo.jp/article/2612-galaxy-z-trifold-2-rumors/",
-        "https://www.gizmodo.jp/article/2612-iphone-19-iphone-20-rumors-2027/",
-        "https://www.gizmodo.jp/article/2612-plugmate-pro-dongle-android/"
+        "https://www.gizmodo.jp/article/2612-iphone-19-iphone-20-rumors-2027/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
