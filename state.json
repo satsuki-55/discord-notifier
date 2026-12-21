@@ -342,6 +342,8 @@
         "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94839",
+        "https://news.web.nhk/newsweb/na/nd-20261220de94437",
         "https://news.web.nhk/newsweb/na/nd-20261221de95123",
         "https://news.web.nhk/newsweb/na/nd-20261221de95119",
         "https://news.web.nhk/newsweb/na/nd-20261221de95062",
@@ -539,9 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93633",
         "https://news.web.nhk/newsweb/na/nd-20261218de93638",
         "https://news.web.nhk/newsweb/na/nd-20261218de93625",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93602",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93577",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93478"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93602"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ai-water-heater-gpu/",
