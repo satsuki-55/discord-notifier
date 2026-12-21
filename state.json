@@ -342,6 +342,10 @@
         "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95055",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93588",
+        "https://news.web.nhk/newsweb/na/nd-20261218de93753",
+        "https://news.web.nhk/newsweb/na/nd-20261221de95314",
         "https://news.web.nhk/newsweb/na/nd-20261221de95322",
         "https://news.web.nhk/newsweb/na/nd-20261221de95332",
         "https://news.web.nhk/newsweb/na/nd-20261221de95320",
@@ -537,11 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de93912",
         "https://news.web.nhk/newsweb/na/nd-20261218de93744",
         "https://news.web.nhk/newsweb/na/nd-20261218de93759",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93694",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93748",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92232",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93750",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93588"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93694"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-bitplay-magsafe-wallet-contents/",
