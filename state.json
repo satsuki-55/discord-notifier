@@ -88,6 +88,7 @@
         "RrosFjCHyHg"
     ],
     "youtube:UCjJmYy279ehSYSwR1A3fXtA": [
+        "XtepaTxujgg",
         "zzs1i5Y4X5E",
         "RagayRulj4U",
         "QDWDTR_3Iv8",
@@ -142,6 +143,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0",
+        "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
         "https://www.bbc.co.uk/news/articles/cmn003y2p407o#1",
         "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#1",
         "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o#0",
@@ -339,9 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o#1",
         "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#2",
         "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#0",
-        "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#0",
-        "https://www.bbc.co.uk/news/articles/c617478zl2q8o#1",
-        "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo#1"
+        "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261222de95967",
@@ -872,6 +873,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "07UO-Rj0938",
         "zLcnvOkQx3w",
         "gz2JR77mTlk",
         "PqPKGm1vd6U",
@@ -901,6 +903,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "rd2DHJxZw-w",
         "62um2K9PzoE",
         "yV6Zt2fbuEo",
         "UN4ayIR7FLs",
@@ -939,18 +942,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        },
-        "rd2DHJxZw-w": {
-            "id": "rd2DHJxZw-w",
-            "title": "全都道府県にご当地蛇口を！",
-            "link": "https://youtu.be/rd2DHJxZw-w"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "07UO-Rj0938": {
-            "id": "07UO-Rj0938",
-            "title": "風通しのいい家庭",
-            "link": "https://youtu.be/07UO-Rj0938"
         }
     }
 }
