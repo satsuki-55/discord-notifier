@@ -344,6 +344,7 @@
         "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95902",
         "https://news.web.nhk/newsweb/na/nd-20261222de95919",
         "https://news.web.nhk/newsweb/na/nd-20261222de95914",
         "https://news.web.nhk/newsweb/na/nd-20261219de94281",
@@ -542,8 +543,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94366",
         "https://news.web.nhk/newsweb/na/nd-20261219de94350",
         "https://news.web.nhk/newsweb/na/nd-20261219de94354",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94305",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94297"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94305"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ugreen-nexode-pro-160w-charger/",
