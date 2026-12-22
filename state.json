@@ -345,6 +345,7 @@
         "https://www.bbc.co.uk/news/articles/cqp8686d0k52o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96043",
         "https://news.web.nhk/newsweb/na/nd-20261223de96019",
         "https://news.web.nhk/newsweb/na/nd-20261223de96039",
         "https://news.web.nhk/newsweb/na/nd-20261223de96041",
@@ -543,8 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94690",
         "https://news.web.nhk/newsweb/na/nd-20261220de94520",
         "https://news.web.nhk/newsweb/na/nd-20261220de94668",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94618",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94643"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94618"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/8bitdo_riviera-keyboard-mouse-set/",
@@ -766,6 +766,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "ql-uBrXWPQQ",
         "hbU3RKAeKGs",
         "Y963dIpQFtY",
         "PNDXsW_ogQk",
