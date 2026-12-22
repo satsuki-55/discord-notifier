@@ -344,6 +344,8 @@
         "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95934",
+        "https://news.web.nhk/newsweb/na/nd-20261222de95684",
         "https://news.web.nhk/newsweb/na/nd-20261222de95756",
         "https://news.web.nhk/newsweb/na/nd-20261222de95927",
         "https://news.web.nhk/newsweb/na/nd-20261222de95926",
@@ -541,9 +543,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261217de93109",
         "https://news.web.nhk/newsweb/na/nd-20261219de94380",
         "https://news.web.nhk/newsweb/na/nd-20261219de94303",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94376",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94353",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94369"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94376"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/boox-picco-review/",
