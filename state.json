@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95515",
         "https://news.web.nhk/newsweb/na/nd-20261218de93975",
         "https://news.web.nhk/newsweb/na/nd-20261222de95567",
         "https://news.web.nhk/newsweb/na/nd-20261222de95507",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de94007",
         "https://news.web.nhk/newsweb/na/nd-20261218de94073",
         "https://news.web.nhk/newsweb/na/nd-20261218de94083",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94020",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94017"
+        "https://news.web.nhk/newsweb/na/nd-20261218de94020"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-nothing-7-models-release-2027/",
         "https://www.gizmodo.jp/article/2612-samsung-smart-glasses-display-2027/",
         "https://www.gizmodo.jp/article/2612-toto-portable-washlet-new-model/",
         "https://www.gizmodo.jp/article/2612-iphone-18-thinner-back-glass-cost-cut/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/netflix-japan-extra-member/",
         "https://www.gizmodo.jp/article/ai-road-sense_chassis-control/",
         "https://www.gizmodo.jp/article/microsoft_ai-datacenter_noise_lawsuit/",
-        "https://www.gizmodo.jp/article/2612-finger-massage-ring-review/",
-        "https://www.gizmodo.jp/article/2612-mac-mini-benq-ma270s-5k-monitor/"
+        "https://www.gizmodo.jp/article/2612-finger-massage-ring-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
