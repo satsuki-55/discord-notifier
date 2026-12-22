@@ -343,6 +343,7 @@
         "https://www.bbc.co.uk/news/articles/cqn0d03ywprro#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74083",
         "https://news.web.nhk/newsweb/na/nd-20261222de95691",
         "https://news.web.nhk/newsweb/na/nd-20261222de95710",
         "https://news.web.nhk/newsweb/na/nd-20261222de95651",
@@ -541,10 +542,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94179",
         "https://news.web.nhk/newsweb/na/nd-20261219de94165",
         "https://news.web.nhk/newsweb/na/nd-20261218de93974",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94142",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94105"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94142"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-daiso-hanger-stopper-review/",
         "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/",
         "https://www.gizmodo.jp/article/2612-texas-ai-data-centers-ercot-audit-ownership-customers-xsh/",
         "https://www.gizmodo.jp/article/2612-p-touch-cube-food-loss/",
@@ -743,8 +744,7 @@
         "https://www.gizmodo.jp/article/2612-retro-mini-digital-camera/",
         "https://www.gizmodo.jp/article/2612-xiaomi-ai-glasses-pro-specs/",
         "https://www.gizmodo.jp/article/2612-ios-28-multitasking-iphone/",
-        "https://www.gizmodo.jp/article/iphone-air-2-discontinued-rumor/",
-        "https://www.gizmodo.jp/article/plant_powered_seed_sowing_robot/"
+        "https://www.gizmodo.jp/article/iphone-air-2-discontinued-rumor/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
