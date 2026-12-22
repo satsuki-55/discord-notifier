@@ -342,6 +342,8 @@
         "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95586",
+        "https://news.web.nhk/newsweb/na/nd-20261222de95596",
         "https://news.web.nhk/newsweb/na/nd-20261222de95515",
         "https://news.web.nhk/newsweb/na/nd-20261218de93975",
         "https://news.web.nhk/newsweb/na/nd-20261222de95567",
@@ -539,9 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de94086",
         "https://news.web.nhk/newsweb/na/nd-20261218de94095",
         "https://news.web.nhk/newsweb/na/nd-20261218de94007",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94073",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94083",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94020"
+        "https://news.web.nhk/newsweb/na/nd-20261218de94073"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nothing-7-models-release-2027/",
