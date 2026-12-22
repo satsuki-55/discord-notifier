@@ -141,6 +141,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo#0",
+        "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#0",
+        "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no#1",
         "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po#1",
         "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo#1",
         "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#0",
@@ -337,10 +340,7 @@
         "https://www.bbc.co.uk/news/articles/credq33yx69vo#2",
         "https://www.bbc.co.uk/news/articles/c65y110zw4xwo#0",
         "https://www.bbc.co.uk/news/articles/cq98x89164weo#1",
-        "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o#1",
-        "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#0",
-        "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#1",
-        "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko#1"
+        "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261222de95845",
@@ -545,6 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94230"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-ugreen-nexode-pro-160w-charger/",
         "https://www.gizmodo.jp/article/2612-diy-anemometer-blower-test/",
         "https://www.gizmodo.jp/article/2612-daiso-hanger-stopper-review/",
         "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/",
@@ -743,8 +744,7 @@
         "https://www.gizmodo.jp/article/2612-cio-wearhack2-usb-c-warmer/",
         "https://www.gizmodo.jp/article/2612-laifen-p3-compact-shaver/",
         "https://www.gizmodo.jp/article/2612-retro-mini-digital-camera/",
-        "https://www.gizmodo.jp/article/2612-xiaomi-ai-glasses-pro-specs/",
-        "https://www.gizmodo.jp/article/2612-ios-28-multitasking-iphone/"
+        "https://www.gizmodo.jp/article/2612-xiaomi-ai-glasses-pro-specs/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
