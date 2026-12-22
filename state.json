@@ -140,6 +140,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po#1",
+        "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#1",
         "https://www.bbc.co.uk/news/articles/c5y44dn09g93o#1",
         "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0",
         "https://www.bbc.co.uk/news/articles/ckddd7d41nljo#1",
@@ -337,9 +339,7 @@
         "https://www.bbc.co.uk/news/articles/cqn0d03ywprro#2",
         "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o#1",
         "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
-        "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0",
-        "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#0",
-        "https://www.bbc.co.uk/news/articles/c6y80857zv9no#1"
+        "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261222de95646",
@@ -544,6 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de94093"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/",
         "https://www.gizmodo.jp/article/2612-texas-ai-data-centers-ercot-audit-ownership-customers-xsh/",
         "https://www.gizmodo.jp/article/2612-p-touch-cube-food-loss/",
         "https://www.gizmodo.jp/article/2612-newmo-autonomous-driving-instructor-osaka-jobs/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/2612-xiaomi-ai-glasses-pro-specs/",
         "https://www.gizmodo.jp/article/2612-ios-28-multitasking-iphone/",
         "https://www.gizmodo.jp/article/iphone-air-2-discontinued-rumor/",
-        "https://www.gizmodo.jp/article/plant_powered_seed_sowing_robot/",
-        "https://www.gizmodo.jp/article/2612-treedix-usb-cable-tester/"
+        "https://www.gizmodo.jp/article/plant_powered_seed_sowing_robot/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
