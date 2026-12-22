@@ -343,6 +343,7 @@
         "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95490",
         "https://news.web.nhk/newsweb/na/nd-20261222de95845",
         "https://news.web.nhk/newsweb/na/nd-20261222de95780",
         "https://news.web.nhk/newsweb/na/nd-20261222de95802",
@@ -541,8 +542,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94281",
         "https://news.web.nhk/newsweb/na/nd-20261219de94268",
         "https://news.web.nhk/newsweb/na/nd-20261219de94259",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94228",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94230"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94228"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ugreen-nexode-pro-160w-charger/",
@@ -937,6 +937,13 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        }
+    },
+    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
+        "07UO-Rj0938": {
+            "id": "07UO-Rj0938",
+            "title": "風通しのいい家庭",
+            "link": "https://youtu.be/07UO-Rj0938"
         }
     }
 }
