@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95629",
         "https://news.web.nhk/newsweb/na/nd-20261222de95632",
         "https://news.web.nhk/newsweb/na/nd-20261222de95619",
         "https://news.web.nhk/newsweb/na/nd-20261222de95625",
@@ -540,10 +541,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94141",
         "https://news.web.nhk/newsweb/na/nd-20261218de94065",
         "https://news.web.nhk/newsweb/na/nd-20261218de94035",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94090",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94102"
+        "https://news.web.nhk/newsweb/na/nd-20261218de94090"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-newmo-autonomous-driving-instructor-osaka-jobs/",
         "https://www.gizmodo.jp/article/2612-gta6-ps2-emulator-mod/",
         "https://www.gizmodo.jp/article/2612-nothing-7-models-release-2027/",
         "https://www.gizmodo.jp/article/2612-samsung-smart-glasses-display-2027/",
@@ -742,8 +743,7 @@
         "https://www.gizmodo.jp/article/plant_powered_seed_sowing_robot/",
         "https://www.gizmodo.jp/article/2612-treedix-usb-cable-tester/",
         "https://www.gizmodo.jp/article/netflix-japan-extra-member/",
-        "https://www.gizmodo.jp/article/ai-road-sense_chassis-control/",
-        "https://www.gizmodo.jp/article/microsoft_ai-datacenter_noise_lawsuit/"
+        "https://www.gizmodo.jp/article/ai-road-sense_chassis-control/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
