@@ -345,6 +345,7 @@
         "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95983",
         "https://news.web.nhk/newsweb/na/nd-20261222de95971",
         "https://news.web.nhk/newsweb/na/nd-20261222de95982",
         "https://news.web.nhk/newsweb/na/nd-20261222de95967",
@@ -543,8 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94443",
         "https://news.web.nhk/newsweb/na/nd-20261220de94441",
         "https://news.web.nhk/newsweb/na/nd-20261219de94391",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94390",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94382"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94390"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/what-will-it-take-to-pull-enough-co2-from-the-sky-to-reverse-global-warming/",
