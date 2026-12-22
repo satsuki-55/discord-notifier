@@ -131,8 +131,8 @@ def fetch_youtube_latest_from_page(channel_id):
     return videos[0] if videos else None
 
 
-def fetch_youtube_recent_from_page(channel_id, limit=5, include_publication=False):
-    url = f"https://www.youtube.com/channel/{channel_id}/videos"
+def fetch_youtube_recent_from_page(channel_id, limit=5, include_publication=False, tab="videos"):
+    url = f"https://www.youtube.com/channel/{channel_id}/{tab}"
     request = urllib.request.Request(url, headers=REQUEST_HEADERS)
     with urllib.request.urlopen(request, timeout=30) as response:
         page = response.read().decode("utf-8")
@@ -143,13 +143,40 @@ def fetch_youtube_recent_from_page(channel_id, limit=5, include_publication=Fals
     tabs = data.get("contents", {}).get("twoColumnBrowseResultsRenderer", {}).get("tabs", [])
     videos = []
     seen = set()
-    for tab in tabs:
-        renderer = tab.get("tabRenderer", {})
+    for tab_item in tabs:
+        renderer = tab_item.get("tabRenderer", {})
         if not renderer.get("selected"):
             continue
+        if tab == "shorts":
+            tab_url = renderer.get("endpoint", {}).get("commandMetadata", {}).get("webCommandMetadata", {}).get("url", "")
+            if tab_url and urllib.parse.urlparse(tab_url).path.rstrip("/").split("/")[-1] != "shorts":
+                continue
         items = renderer.get("content", {}).get("richGridRenderer", {}).get("contents", [])
         for item in items:
             content = item.get("richItemRenderer", {}).get("content", {})
+            if tab == "shorts":
+                short = content.get("shortsLockupViewModel", {})
+                reel = content.get("reelItemRenderer", {})
+                if short:
+                    endpoint = short.get("onTap", {}).get("innertubeCommand", {}).get("reelWatchEndpoint", {})
+                    video_id = endpoint.get("videoId")
+                    title = short.get("overlayMetadata", {}).get("primaryText", {}).get("content")
+                    renderer_data = short
+                elif reel:
+                    video_id = reel.get("videoId")
+                    title = youtube_label(reel.get("headline", {}))
+                    renderer_data = reel
+                else:
+                    continue
+                if isinstance(video_id, str) and re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id) and video_id not in seen:
+                    seen.add(video_id)
+                    entry = {"id": video_id, "title": title, "link": f"https://youtu.be/{video_id}"}
+                    if include_publication:
+                        entry["published"] = youtube_shorts_listing_is_published(renderer_data)
+                    videos.append(entry)
+                    if len(videos) >= limit:
+                        return videos
+                continue
             video = content.get("videoRenderer", {})
             video_id = video.get("videoId")
             title_data = video.get("title", {})
@@ -195,13 +222,48 @@ def youtube_listing_is_published(video):
     return None
 
 
+def youtube_label(value):
+    return value.get("simpleText") or "".join(run.get("text", "") for run in value.get("runs", []))
+
+
+def youtube_shorts_listing_is_published(short):
+    # Shorts cards usually carry a view count instead of a publication age.
+    # A positive view count on the exact card is evidence; a bare ID is not.
+    badges = json.dumps({
+        "badges": short.get("badges", []),
+        "overlays": short.get("thumbnailOverlays", []),
+        "thumbnail": short.get("thumbnailViewModel", {}),
+    }, ensure_ascii=False)
+    if short.get("isUpcoming") or short.get("isPrivate") or short.get("upcomingEventData") or re.search(
+        r"UPCOMING|MEMBERS.?ONLY|SPONSOR|PRIVATE|メンバー限定|公開予定|プレミア公開待機中|非公開", badges, re.I
+    ):
+        return False
+    if youtube_listing_is_published(short) is True:
+        return True
+    overlay = short.get("overlayMetadata", {})
+    second_row = overlay.get("secondRow", {}).get("metadataParts", [])
+    counts = [overlay.get("secondaryText", {}).get("content", ""), youtube_label(short.get("viewCountText", {}))]
+    counts.extend(part.get("text", {}).get("content", "") for part in second_row)
+    for count_text in counts:
+        count = re.fullmatch(r"\s*([0-9][0-9,.]*)\s*(?:[KMB万億]|million|billion)?\s*(?:views?|回視聴|回の視聴)\s*", count_text, re.I)
+        if count and any(digit in "123456789" for digit in count.group(1)):
+            return True
+    return None
+
+
 def youtube_publication_from_listing(channel_id, video_id):
     if channel_id:
-        for video in fetch_youtube_recent_from_page(channel_id, limit=30, include_publication=True):
-            if video["id"] == video_id and video.get("published") is not None:
-                print(f"Publication confirmed from channel listing: {video_id} published={video['published']}")
-                return video["published"]
-    raise ValueError("YouTube publication could not be confirmed from watch page or channel listing")
+        for tab in ("videos", "shorts"):
+            try:
+                videos = fetch_youtube_recent_from_page(channel_id, limit=30, include_publication=True, tab=tab)
+            except (urllib.error.URLError, OSError, ValueError, RuntimeError) as error:
+                print(f"YouTube channel {tab} listing unavailable for {video_id}: {type(error).__name__}")
+                continue
+            for video in videos:
+                if video["id"] == video_id and video.get("published") is not None:
+                    print(f"Publication determined from channel {tab} listing: {video_id} published={video['published']}")
+                    return video["published"]
+    raise ValueError("YouTube publication could not be confirmed from watch page or channel listings")
 
 
 def verify_manual_youtube_video(video_id, channel_id):
