@@ -342,6 +342,8 @@
         "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95456",
+        "https://news.web.nhk/newsweb/na/nd-20261222de95458",
         "https://news.web.nhk/newsweb/na/nd-20261222de95448",
         "https://news.web.nhk/newsweb/na/nd-20261222de95449",
         "https://news.web.nhk/newsweb/na/nd-20261222de95451",
@@ -539,9 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de94034",
         "https://news.web.nhk/newsweb/na/nd-20261218de94031",
         "https://news.web.nhk/newsweb/na/nd-20261216de92707",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94029",
-        "https://news.web.nhk/newsweb/na/nd-20261216de92713",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94026"
+        "https://news.web.nhk/newsweb/na/nd-20261218de94029"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/cado-foehn-cleaner-review/",
