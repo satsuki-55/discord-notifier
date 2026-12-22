@@ -344,6 +344,7 @@
         "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95967",
         "https://news.web.nhk/newsweb/na/nd-20261222de95672",
         "https://news.web.nhk/newsweb/na/nd-20261222de95920",
         "https://news.web.nhk/newsweb/na/nd-20261222de95960",
@@ -542,8 +543,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94390",
         "https://news.web.nhk/newsweb/na/nd-20261219de94382",
         "https://news.web.nhk/newsweb/na/nd-20261220de94449",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94409",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94400"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94409"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ios-27-3-1-security-update/",
