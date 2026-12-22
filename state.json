@@ -342,6 +342,7 @@
         "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95509",
         "https://news.web.nhk/newsweb/na/nd-20261222de95471",
         "https://news.web.nhk/newsweb/na/nd-20261222de95455",
         "https://news.web.nhk/newsweb/na/nd-20261222de95456",
@@ -540,8 +541,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261218de94066",
         "https://news.web.nhk/newsweb/na/nd-20261218de94027",
         "https://news.web.nhk/newsweb/na/nd-20261218de94016",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94034",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94031"
+        "https://news.web.nhk/newsweb/na/nd-20261218de94034"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iphone-18-thinner-back-glass-cost-cut/",
