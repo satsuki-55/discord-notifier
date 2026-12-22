@@ -345,6 +345,7 @@
         "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95982",
         "https://news.web.nhk/newsweb/na/nd-20261222de95967",
         "https://news.web.nhk/newsweb/na/nd-20261222de95672",
         "https://news.web.nhk/newsweb/na/nd-20261222de95920",
@@ -543,8 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94391",
         "https://news.web.nhk/newsweb/na/nd-20261219de94390",
         "https://news.web.nhk/newsweb/na/nd-20261219de94382",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94449",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94409"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94449"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ai_japanese_sycophancy_experiment/",
