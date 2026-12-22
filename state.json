@@ -345,6 +345,8 @@
         "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96040",
+        "https://news.web.nhk/newsweb/na/nd-20261222de95835",
         "https://news.web.nhk/newsweb/na/nd-20261223de96029",
         "https://news.web.nhk/newsweb/na/nd-20261223de96036",
         "https://news.web.nhk/newsweb/na/nd-20261223de96013",
@@ -542,9 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94647",
         "https://news.web.nhk/newsweb/na/nd-20261220de94532",
         "https://news.web.nhk/newsweb/na/nd-20261220de94537",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94527",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94539",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94495"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94527"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-unplug-laptop-charger/",
