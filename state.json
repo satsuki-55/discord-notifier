@@ -141,6 +141,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo#1",
         "https://www.bbc.co.uk/news/articles/c8n500k4694wo#0",
         "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#1",
         "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po#1",
@@ -339,10 +340,10 @@
         "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo#1",
         "https://www.bbc.co.uk/news/articles/ck9872g0z686o#1",
         "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#2",
-        "https://www.bbc.co.uk/news/articles/cqn0d03ywprro#2",
-        "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o#1"
+        "https://www.bbc.co.uk/news/articles/cqn0d03ywprro#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95691",
         "https://news.web.nhk/newsweb/na/nd-20261222de95710",
         "https://news.web.nhk/newsweb/na/nd-20261222de95651",
         "https://news.web.nhk/newsweb/na/nd-20261222de95647",
@@ -541,8 +542,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94165",
         "https://news.web.nhk/newsweb/na/nd-20261218de93974",
         "https://news.web.nhk/newsweb/na/nd-20261219de94142",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94105",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94146"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94105"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/",
