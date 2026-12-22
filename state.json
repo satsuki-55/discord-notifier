@@ -345,6 +345,7 @@
         "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96023",
         "https://news.web.nhk/newsweb/na/nd-20261223de96018",
         "https://news.web.nhk/newsweb/na/nd-20261223de96015",
         "https://news.web.nhk/newsweb/na/nd-20261222de95973",
@@ -543,8 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94473",
         "https://news.web.nhk/newsweb/na/nd-20261220de94472",
         "https://news.web.nhk/newsweb/na/nd-20261220de94455",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94336",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94414"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94336"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-unplug-laptop-charger/",
