@@ -343,6 +343,7 @@
         "https://www.bbc.co.uk/news/articles/cqn0d03ywprro#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95692",
         "https://news.web.nhk/newsweb/na/nd-20261222de95698",
         "https://news.web.nhk/newsweb/na/nd-20261111de74083",
         "https://news.web.nhk/newsweb/na/nd-20261222de95691",
@@ -541,8 +542,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94198",
         "https://news.web.nhk/newsweb/na/nd-20261219de94100",
         "https://news.web.nhk/newsweb/na/nd-20261219de94179",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94165",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93974"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94165"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-daiso-hanger-stopper-review/",
