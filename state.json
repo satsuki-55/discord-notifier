@@ -141,6 +141,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#0",
+        "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#1",
         "https://www.bbc.co.uk/news/articles/cwlym70y08n7o#1",
         "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo#0",
         "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#0",
@@ -338,11 +340,10 @@
         "https://www.bbc.co.uk/news/articles/cmd616794yp6o#0",
         "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0",
         "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#1",
-        "https://www.bbc.co.uk/news/articles/credq33yx69vo#2",
-        "https://www.bbc.co.uk/news/articles/c65y110zw4xwo#0",
-        "https://www.bbc.co.uk/news/articles/cq98x89164weo#1"
+        "https://www.bbc.co.uk/news/articles/credq33yx69vo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95914",
         "https://news.web.nhk/newsweb/na/nd-20261219de94281",
         "https://news.web.nhk/newsweb/na/nd-20261222de95906",
         "https://news.web.nhk/newsweb/na/nd-20261222de95887",
@@ -541,8 +542,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94354",
         "https://news.web.nhk/newsweb/na/nd-20261219de94305",
         "https://news.web.nhk/newsweb/na/nd-20261219de94297",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94294",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94293"
+        "https://news.web.nhk/newsweb/na/nd-20261219de94294"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ugreen-nexode-pro-160w-charger/",
