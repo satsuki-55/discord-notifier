@@ -146,6 +146,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo#0",
+        "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o#1",
         "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o#1",
         "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o#0",
         "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po#1",
@@ -343,9 +345,7 @@
         "https://www.bbc.co.uk/news/articles/c804wxv7nl65o#1",
         "https://www.bbc.co.uk/news/videos/cke898jj03g8o#1",
         "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o#1",
-        "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1",
-        "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
-        "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o#1"
+        "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261223de96466",
@@ -550,6 +550,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95027"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-colo-avva-exhibition/",
         "https://www.gizmodo.jp/article/2612-zelda-movie-trailer/",
         "https://www.gizmodo.jp/article/griplus_iphone_grip-sticker/",
         "https://www.gizmodo.jp/article/2612-iris-futon-dryer-kararie-twin/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/2612-spigen-magsafe-mini-pouch/",
         "https://www.gizmodo.jp/article/2612-apple-watch-ecg-diabetes-ai/",
         "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/",
-        "https://www.gizmodo.jp/article/muji_jersey-blouson/",
-        "https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/"
+        "https://www.gizmodo.jp/article/muji_jersey-blouson/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
