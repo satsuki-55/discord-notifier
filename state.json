@@ -146,6 +146,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po#1",
         "https://www.bbc.co.uk/news/articles/cqm22902kn23o#0",
         "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo#1",
         "https://www.bbc.co.uk/news/articles/cm200p74pq3eo#0",
@@ -344,10 +345,12 @@
         "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
         "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o#1",
         "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo#0",
-        "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
-        "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0"
+        "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96464",
+        "https://news.web.nhk/newsweb/na/nd-20261223de96457",
+        "https://news.web.nhk/newsweb/na/nd-20261223de96477",
         "https://news.web.nhk/newsweb/na/nd-20261126de81829",
         "https://news.web.nhk/newsweb/na/nd-20261223de96362",
         "https://news.web.nhk/newsweb/na/nd-20261223de96461",
@@ -544,10 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95045",
         "https://news.web.nhk/newsweb/na/nd-20261221de95028",
         "https://news.web.nhk/newsweb/na/nd-20261221de95027",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95050",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95009",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74082",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94982"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95050"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/griplus_iphone_grip-sticker/",
