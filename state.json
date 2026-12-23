@@ -348,6 +348,8 @@
         "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96516",
+        "https://news.web.nhk/newsweb/na/nd-20261223de96534",
         "https://news.web.nhk/newsweb/na/nd-20261223de96519",
         "https://news.web.nhk/newsweb/na/nd-20261223de96520",
         "https://news.web.nhk/newsweb/na/nd-20261223de96533",
@@ -545,9 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95305",
         "https://news.web.nhk/newsweb/na/nd-20261221de95313",
         "https://news.web.nhk/newsweb/na/nd-20261221de95255",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95281",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95293",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95242"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95281"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-rare-14k-gold-lego-auction/",
