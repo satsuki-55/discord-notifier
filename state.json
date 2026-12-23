@@ -144,6 +144,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#0",
         "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#0",
         "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
         "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo#0",
@@ -342,10 +343,10 @@
         "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#1",
         "https://www.bbc.co.uk/news/articles/cm879zv1v791o#1",
         "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#1",
-        "https://www.bbc.co.uk/news/articles/cm879zv1v791o#0",
-        "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0"
+        "https://www.bbc.co.uk/news/articles/cm879zv1v791o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96180",
         "https://news.web.nhk/newsweb/na/nd-20261223de96213",
         "https://news.web.nhk/newsweb/na/nd-20261223de96202",
         "https://news.web.nhk/newsweb/na/nd-20261223de96196",
@@ -544,8 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94743",
         "https://news.web.nhk/newsweb/na/nd-20261220de94765",
         "https://news.web.nhk/newsweb/na/nd-20261220de94754",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94717",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94722"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94717"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-lht-cmf-phone-2-pro-review-adq/",
