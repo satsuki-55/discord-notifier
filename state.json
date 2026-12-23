@@ -346,6 +346,7 @@
         "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96202",
         "https://news.web.nhk/newsweb/na/nd-20261223de96196",
         "https://news.web.nhk/newsweb/na/nd-20261223de96184",
         "https://news.web.nhk/newsweb/na/nd-20261223de96176",
@@ -544,8 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94754",
         "https://news.web.nhk/newsweb/na/nd-20261220de94717",
         "https://news.web.nhk/newsweb/na/nd-20261220de94722",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94756",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94791"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94756"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-meta-ray-ban-display-hologram/",
