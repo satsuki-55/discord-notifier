@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/cmy88x125nz7o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96529",
         "https://news.web.nhk/newsweb/na/nd-20261223de96521",
         "https://news.web.nhk/newsweb/na/nd-20261223de96484",
         "https://news.web.nhk/newsweb/na/nd-20261223de96511",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95176",
         "https://news.web.nhk/newsweb/na/nd-20261221de95107",
         "https://news.web.nhk/newsweb/na/nd-20261221de94839",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94437",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95123"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94437"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/us-government-santa-reindeer-nose-spaceweather/",
