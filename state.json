@@ -348,6 +348,9 @@
         "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96519",
+        "https://news.web.nhk/newsweb/na/nd-20261223de96520",
+        "https://news.web.nhk/newsweb/na/nd-20261223de96533",
         "https://news.web.nhk/newsweb/na/nd-20261223de96517",
         "https://news.web.nhk/newsweb/na/nd-20261223de96518",
         "https://news.web.nhk/newsweb/na/nd-20261223de96512",
@@ -544,12 +547,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95255",
         "https://news.web.nhk/newsweb/na/nd-20261221de95281",
         "https://news.web.nhk/newsweb/na/nd-20261221de95293",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95242",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95269",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95276",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95220"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95242"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-rare-14k-gold-lego-auction/",
         "https://www.gizmodo.jp/article/us-government-santa-reindeer-nose-spaceweather/",
         "https://www.gizmodo.jp/article/movie_y2k_kyle_mooney_interview/",
         "https://www.gizmodo.jp/article/2612-ai-agent-college-degree/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/meta-muse-carplay/",
         "https://www.gizmodo.jp/article/2612-antarctic-christmas-lifestyle/",
         "https://www.gizmodo.jp/article/apple-1-steve-jobs-50-auction/",
-        "https://www.gizmodo.jp/article/belgium_google_datacenter_construction_halt/",
-        "https://www.gizmodo.jp/article/2612-spigen-magsafe-mini-pouch/"
+        "https://www.gizmodo.jp/article/belgium_google_datacenter_construction_halt/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
