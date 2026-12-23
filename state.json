@@ -346,6 +346,9 @@
         "https://www.bbc.co.uk/news/videos/ckgeedqwndrro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96158",
+        "https://news.web.nhk/newsweb/na/nd-20261222de95600",
+        "https://news.web.nhk/newsweb/na/nd-20261223de96149",
         "https://news.web.nhk/newsweb/na/nd-20261223de96066",
         "https://news.web.nhk/newsweb/na/nd-20261223de96063",
         "https://news.web.nhk/newsweb/na/nd-20261223de96117",
@@ -542,12 +545,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de94791",
         "https://news.web.nhk/newsweb/na/nd-20261221de94794",
         "https://news.web.nhk/newsweb/na/nd-20261221de94802",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94789",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94753",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94747",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94758"
+        "https://news.web.nhk/newsweb/na/nd-20261221de94789"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-mit-meridian-gps-free-navigation/",
         "https://www.gizmodo.jp/article/ps5-reliability-testing/",
         "https://www.gizmodo.jp/article/2612-brabus-big-boy-1200/",
         "https://www.gizmodo.jp/article/fender_loog_childrens_guitar/",
@@ -746,8 +747,7 @@
         "https://www.gizmodo.jp/article/gadget-prices-memory-shortage-2027/",
         "https://www.gizmodo.jp/article/sans-ai-font-ai-scraping/",
         "https://www.gizmodo.jp/article/philadelphia-bridge-renovation-delay-datacenter/",
-        "https://www.gizmodo.jp/article/2612-australia-sns-ban-one-year-later/",
-        "https://www.gizmodo.jp/article/iphone-duo_folding-test_1million/"
+        "https://www.gizmodo.jp/article/2612-australia-sns-ban-one-year-later/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
