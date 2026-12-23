@@ -144,6 +144,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#0",
+        "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#1",
         "https://www.bbc.co.uk/news/articles/c9m228z88rgdo#1",
         "https://www.bbc.co.uk/news/articles/c8n500k4694wo#1",
         "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0",
@@ -341,11 +343,11 @@
         "https://www.bbc.co.uk/news/articles/cw800exm3ldzo#1",
         "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo#0",
         "https://www.bbc.co.uk/news/articles/c9ly4820d441o#1",
-        "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1",
-        "https://www.bbc.co.uk/news/articles/ckreed217w3zo#1",
-        "https://www.bbc.co.uk/news/videos/ckgeedqwndrro#0"
+        "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96295",
+        "https://news.web.nhk/newsweb/na/nd-20261202de85331",
         "https://news.web.nhk/newsweb/na/nd-20261223de96261",
         "https://news.web.nhk/newsweb/na/nd-20261223de96256",
         "https://news.web.nhk/newsweb/na/nd-20261111de74084",
@@ -543,9 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de94813",
         "https://news.web.nhk/newsweb/na/nd-20261221de94814",
         "https://news.web.nhk/newsweb/na/nd-20261221de94819",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94693",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94803",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94721"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94693"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-wood-to-plastic-stronger-than-nylon/",
