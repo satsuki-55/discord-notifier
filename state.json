@@ -346,6 +346,7 @@
         "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96250",
         "https://news.web.nhk/newsweb/na/nd-20261222de95614",
         "https://news.web.nhk/newsweb/na/nd-20261223de96234",
         "https://news.web.nhk/newsweb/na/nd-20261223de96180",
@@ -544,8 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94721",
         "https://news.web.nhk/newsweb/na/nd-20261220de94730",
         "https://news.web.nhk/newsweb/na/nd-20261218de93410",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94743",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94765"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94743"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-digital-cassette-mtr-4-track/",
