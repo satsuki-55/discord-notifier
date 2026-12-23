@@ -346,6 +346,7 @@
         "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96355",
         "https://news.web.nhk/newsweb/na/nd-20261223de96383",
         "https://news.web.nhk/newsweb/na/nd-20261223de96389",
         "https://news.web.nhk/newsweb/na/nd-20261223de96299",
@@ -544,8 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de94942",
         "https://news.web.nhk/newsweb/na/nd-20261221de94898",
         "https://news.web.nhk/newsweb/na/nd-20261221de94860",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94851",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94837"
+        "https://news.web.nhk/newsweb/na/nd-20261221de94851"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iris-futon-dryer-kararie-twin/",
@@ -946,6 +946,11 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        },
+        "dEpJ4x1Xiig": {
+            "id": "dEpJ4x1Xiig",
+            "title": "韻踏みインスピゲーム【あそび部】",
+            "link": "https://youtu.be/dEpJ4x1Xiig"
         }
     }
 }
