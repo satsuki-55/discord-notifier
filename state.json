@@ -346,6 +346,7 @@
         "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96389",
         "https://news.web.nhk/newsweb/na/nd-20261223de96299",
         "https://news.web.nhk/newsweb/na/nd-20261223de96294",
         "https://news.web.nhk/newsweb/na/nd-20261223de96338",
@@ -544,10 +545,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de94860",
         "https://news.web.nhk/newsweb/na/nd-20261221de94851",
         "https://news.web.nhk/newsweb/na/nd-20261221de94837",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94826",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94813"
+        "https://news.web.nhk/newsweb/na/nd-20261221de94826"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-iris-futon-dryer-kararie-twin/",
         "https://www.gizmodo.jp/article/2612-wood-to-plastic-stronger-than-nylon/",
         "https://www.gizmodo.jp/article/2612-poketalk-x-counter-translator/",
         "https://www.gizmodo.jp/article/2612-digital-cassette-mtr-4-track/",
@@ -746,8 +747,7 @@
         "https://www.gizmodo.jp/article/muji_jersey-blouson/",
         "https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/",
         "https://www.gizmodo.jp/article/ibasso-audio_exemplar_10-driver_earphones/",
-        "https://www.gizmodo.jp/article/iphone-privacy-display-rumor/",
-        "https://www.gizmodo.jp/article/web-meeting-camera-off-obs/"
+        "https://www.gizmodo.jp/article/iphone-privacy-display-rumor/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
