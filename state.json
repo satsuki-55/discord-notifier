@@ -146,6 +146,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#0",
         "https://www.bbc.co.uk/news/articles/ckgjj77x61neo#1",
         "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o#0",
         "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o#1",
@@ -344,8 +345,7 @@
         "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#1",
         "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo#1",
         "https://www.bbc.co.uk/news/videos/cqkgg13ydzleo#1",
-        "https://www.bbc.co.uk/weather/articles/c6742x7npkywo#0",
-        "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo#0"
+        "https://www.bbc.co.uk/weather/articles/c6742x7npkywo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261224de96602",
@@ -550,6 +550,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95379"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-remove-google-ai-overview-just-the-links/",
         "https://www.gizmodo.jp/article/2612-germany-market-ai-christmas-music-copyright/",
         "https://www.gizmodo.jp/article/2612-rare-14k-gold-lego-auction/",
         "https://www.gizmodo.jp/article/us-government-santa-reindeer-nose-spaceweather/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/",
         "https://www.gizmodo.jp/article/2612-chatgpt-skydive-mac-nissan-skyline/",
         "https://www.gizmodo.jp/article/meta-muse-carplay/",
-        "https://www.gizmodo.jp/article/2612-antarctic-christmas-lifestyle/",
-        "https://www.gizmodo.jp/article/apple-1-steve-jobs-50-auction/"
+        "https://www.gizmodo.jp/article/2612-antarctic-christmas-lifestyle/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
