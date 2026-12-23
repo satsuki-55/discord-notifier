@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/c9n70004py6ko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96508",
         "https://news.web.nhk/newsweb/na/nd-20261223de96515",
         "https://news.web.nhk/newsweb/na/nd-20261223de96510",
         "https://news.web.nhk/newsweb/na/nd-20261223de96472",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95119",
         "https://news.web.nhk/newsweb/na/nd-20261221de95062",
         "https://news.web.nhk/newsweb/na/nd-20261221de95088",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95057",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95048"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95057"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ai-agent-college-degree/",
