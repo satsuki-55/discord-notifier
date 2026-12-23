@@ -144,6 +144,15 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o#0",
+        "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego#0",
+        "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#0",
+        "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o#0",
+        "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o#0",
+        "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo#1",
+        "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo#1",
+        "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1",
+        "https://www.bbc.co.uk/news/articles/crlyy52jqxydo#1",
         "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego#1",
         "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo#1",
         "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#1",
@@ -334,18 +343,10 @@
         "https://www.bbc.co.uk/news/articles/c9ly4820d441o#0",
         "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o#1",
         "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#1",
-        "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0",
-        "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
-        "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o#0",
-        "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1",
-        "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#1",
-        "https://www.bbc.co.uk/news/articles/cq8e00j065nro#0",
-        "https://www.bbc.co.uk/news/articles/cr15ee24ll50o#0",
-        "https://www.bbc.co.uk/news/articles/c607441zejvjo#0",
-        "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#0",
-        "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#1"
+        "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74084",
         "https://news.web.nhk/newsweb/na/nd-20261223de96250",
         "https://news.web.nhk/newsweb/na/nd-20261222de95614",
         "https://news.web.nhk/newsweb/na/nd-20261223de96234",
@@ -544,8 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de94803",
         "https://news.web.nhk/newsweb/na/nd-20261220de94721",
         "https://news.web.nhk/newsweb/na/nd-20261220de94730",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93410",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94743"
+        "https://news.web.nhk/newsweb/na/nd-20261218de93410"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-digital-cassette-mtr-4-track/",
