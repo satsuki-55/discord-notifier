@@ -346,6 +346,7 @@
         "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96299",
         "https://news.web.nhk/newsweb/na/nd-20261223de96294",
         "https://news.web.nhk/newsweb/na/nd-20261223de96338",
         "https://news.web.nhk/newsweb/na/nd-20261223de96295",
@@ -544,8 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de94851",
         "https://news.web.nhk/newsweb/na/nd-20261221de94837",
         "https://news.web.nhk/newsweb/na/nd-20261221de94826",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94813",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94814"
+        "https://news.web.nhk/newsweb/na/nd-20261221de94813"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-wood-to-plastic-stronger-than-nylon/",
