@@ -146,6 +146,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqm22902kn23o#0",
+        "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo#1",
         "https://www.bbc.co.uk/news/articles/cm200p74pq3eo#0",
         "https://www.bbc.co.uk/news/articles/cqlymmdy7djko#1",
         "https://www.bbc.co.uk/news/articles/cqy00g67lxndo#1",
@@ -343,11 +345,10 @@
         "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o#1",
         "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo#0",
         "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
-        "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0",
-        "https://www.bbc.co.uk/news/articles/cq6228l377mdo#1",
-        "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#1"
+        "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96461",
         "https://news.web.nhk/newsweb/na/nd-20261223de96395",
         "https://news.web.nhk/newsweb/na/nd-20261223de96300",
         "https://news.web.nhk/newsweb/na/nd-20261223de96409",
@@ -546,10 +547,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261111de74082",
         "https://news.web.nhk/newsweb/na/nd-20261221de94982",
         "https://news.web.nhk/newsweb/na/nd-20261221de94977",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94967",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94907"
+        "https://news.web.nhk/newsweb/na/nd-20261221de94967"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/griplus_iphone_grip-sticker/",
         "https://www.gizmodo.jp/article/2612-iris-futon-dryer-kararie-twin/",
         "https://www.gizmodo.jp/article/2612-wood-to-plastic-stronger-than-nylon/",
         "https://www.gizmodo.jp/article/2612-poketalk-x-counter-translator/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/",
         "https://www.gizmodo.jp/article/muji_jersey-blouson/",
         "https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/",
-        "https://www.gizmodo.jp/article/ibasso-audio_exemplar_10-driver_earphones/",
-        "https://www.gizmodo.jp/article/iphone-privacy-display-rumor/"
+        "https://www.gizmodo.jp/article/ibasso-audio_exemplar_10-driver_earphones/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -769,6 +769,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "Hn3I7NS9T8U",
         "ql-uBrXWPQQ",
         "hbU3RKAeKGs",
         "Y963dIpQFtY",
