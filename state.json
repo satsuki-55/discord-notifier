@@ -146,6 +146,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c3x22ller1dno#1",
         "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0",
         "https://www.bbc.co.uk/news/articles/c9m228j70d4go#1",
         "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o#1",
@@ -344,10 +345,10 @@
         "https://www.bbc.co.uk/news/articles/c6d99dp90v28o#1",
         "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o#1",
         "https://www.bbc.co.uk/news/videos/c9144zv6ej3xo#1",
-        "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#0",
-        "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o#0"
+        "https://www.bbc.co.uk/news/articles/cqe87xknz10wo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96602",
         "https://news.web.nhk/newsweb/na/nd-20261224de96601",
         "https://news.web.nhk/newsweb/na/nd-20261223de96408",
         "https://news.web.nhk/newsweb/na/nd-20261224de96596",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95385",
         "https://news.web.nhk/newsweb/na/nd-20261221de95388",
         "https://news.web.nhk/newsweb/na/nd-20261221de95362",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95379",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95381"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95379"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-germany-market-ai-christmas-music-copyright/",
