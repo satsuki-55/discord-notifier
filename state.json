@@ -144,6 +144,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#1",
         "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#0",
         "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#0",
         "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
@@ -342,8 +343,7 @@
         "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#0",
         "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#1",
         "https://www.bbc.co.uk/news/articles/cm879zv1v791o#1",
-        "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#1",
-        "https://www.bbc.co.uk/news/articles/cm879zv1v791o#0"
+        "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261223de96180",
@@ -548,6 +548,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94717"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-digital-cassette-mtr-4-track/",
+        "https://www.gizmodo.jp/article/orico_magnetic-ssd-dock_iphone/",
         "https://www.gizmodo.jp/article/2612-lht-cmf-phone-2-pro-review-adq/",
         "https://www.gizmodo.jp/article/2612-meta-ray-ban-display-hologram/",
         "https://www.gizmodo.jp/article/2612-muse-mercari-support/",
@@ -745,9 +747,7 @@
         "https://www.gizmodo.jp/article/iphone-privacy-display-rumor/",
         "https://www.gizmodo.jp/article/web-meeting-camera-off-obs/",
         "https://www.gizmodo.jp/article/2612-rema-switch-smart-sunglasses/",
-        "https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review/",
-        "https://www.gizmodo.jp/article/2612-bmw-pixelwerks-ai-wheelchair/",
-        "https://www.gizmodo.jp/article/2612-microwave-ramen-maker/"
+        "https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
