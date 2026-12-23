@@ -144,6 +144,12 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#0",
+        "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
+        "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo#0",
+        "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo#0",
+        "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko#1",
+        "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o#1",
         "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#1",
         "https://www.bbc.co.uk/news/articles/cqgkk722013zo#1",
         "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#0",
@@ -337,13 +343,7 @@
         "https://www.bbc.co.uk/news/articles/cm879zv1v791o#1",
         "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#1",
         "https://www.bbc.co.uk/news/articles/cm879zv1v791o#0",
-        "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0",
-        "https://www.bbc.co.uk/news/articles/cw98859qnl0do#0",
-        "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o#0",
-        "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#0",
-        "https://www.bbc.co.uk/news/videos/c8zxx613qq41o#1",
-        "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo#1",
-        "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o#0"
+        "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261223de96202",
@@ -548,6 +548,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94756"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-lht-cmf-phone-2-pro-review-adq/",
         "https://www.gizmodo.jp/article/2612-meta-ray-ban-display-hologram/",
         "https://www.gizmodo.jp/article/2612-muse-mercari-support/",
         "https://www.gizmodo.jp/article/2612-nvidia-leaves-sbti-after-meeting-emissions-goals-early/",
@@ -746,8 +747,7 @@
         "https://www.gizmodo.jp/article/2612-rema-switch-smart-sunglasses/",
         "https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review/",
         "https://www.gizmodo.jp/article/2612-bmw-pixelwerks-ai-wheelchair/",
-        "https://www.gizmodo.jp/article/2612-microwave-ramen-maker/",
-        "https://www.gizmodo.jp/article/2612-apple-audio-intelligence-delay/"
+        "https://www.gizmodo.jp/article/2612-microwave-ramen-maker/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
