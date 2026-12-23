@@ -346,6 +346,7 @@
         "https://www.bbc.co.uk/news/videos/ckgeedqwndrro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96063",
         "https://news.web.nhk/newsweb/na/nd-20261223de96117",
         "https://news.web.nhk/newsweb/na/nd-20261223de96070",
         "https://news.web.nhk/newsweb/na/nd-20261222de95588",
@@ -544,8 +545,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94753",
         "https://news.web.nhk/newsweb/na/nd-20261220de94747",
         "https://news.web.nhk/newsweb/na/nd-20261220de94758",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74048",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94735"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74048"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ps5-reliability-testing/",
