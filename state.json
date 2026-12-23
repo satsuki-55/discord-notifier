@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261126de81829",
         "https://news.web.nhk/newsweb/na/nd-20261223de96362",
         "https://news.web.nhk/newsweb/na/nd-20261223de96461",
         "https://news.web.nhk/newsweb/na/nd-20261223de96395",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95050",
         "https://news.web.nhk/newsweb/na/nd-20261221de95009",
         "https://news.web.nhk/newsweb/na/nd-20261111de74082",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94982",
-        "https://news.web.nhk/newsweb/na/nd-20261221de94977"
+        "https://news.web.nhk/newsweb/na/nd-20261221de94982"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/griplus_iphone_grip-sticker/",
