@@ -345,6 +345,7 @@
         "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96070",
         "https://news.web.nhk/newsweb/na/nd-20261222de95588",
         "https://news.web.nhk/newsweb/na/nd-20261223de96050",
         "https://news.web.nhk/newsweb/na/nd-20261223de96055",
@@ -543,8 +544,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261220de94758",
         "https://news.web.nhk/newsweb/na/nd-20261111de74048",
         "https://news.web.nhk/newsweb/na/nd-20261220de94735",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94740",
-        "https://news.web.nhk/newsweb/na/nd-20261220de94638"
+        "https://news.web.nhk/newsweb/na/nd-20261220de94740"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ikko_mindone-2/",
