@@ -348,6 +348,9 @@
         "https://www.bbc.co.uk/news/videos/cqg77970yn5lo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97053",
+        "https://news.web.nhk/newsweb/na/nd-20261224de97040",
+        "https://news.web.nhk/newsweb/na/nd-20261224de97011",
         "https://news.web.nhk/newsweb/na/nd-20261224de97066",
         "https://news.web.nhk/newsweb/na/nd-20261224de97039",
         "https://news.web.nhk/newsweb/na/nd-20261224de96990",
@@ -544,10 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95656",
         "https://news.web.nhk/newsweb/na/nd-20261222de95646",
         "https://news.web.nhk/newsweb/na/nd-20261222de95643",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74047",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74046",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95627",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95611"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74047"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/interstellar-rocket-factory-job/",
@@ -960,6 +960,13 @@
             "id": "hyswQDjdfa4",
             "title": "【難解】問題文の中にワープポイントが設置されました【瞬間移動】",
             "link": "https://youtu.be/hyswQDjdfa4"
+        }
+    },
+    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
+        "wfqLd-jJxuc": {
+            "id": "wfqLd-jJxuc",
+            "title": "形に残る仕事をする医者",
+            "link": "https://youtu.be/wfqLd-jJxuc"
         }
     }
 }
