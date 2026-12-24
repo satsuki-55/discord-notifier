@@ -352,6 +352,8 @@
         "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97212",
+        "https://news.web.nhk/newsweb/na/nd-20261224de97213",
         "https://news.web.nhk/newsweb/na/nd-20261224de97208",
         "https://news.web.nhk/newsweb/na/nd-20261224de97205",
         "https://news.web.nhk/newsweb/na/nd-20261224de97203",
@@ -549,9 +551,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95960",
         "https://news.web.nhk/newsweb/na/nd-20261222de95944",
         "https://news.web.nhk/newsweb/na/nd-20261222de95901",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95934",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95684",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95756"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95934"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/",
