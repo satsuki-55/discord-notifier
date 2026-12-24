@@ -146,6 +146,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#1",
         "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko#0",
         "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo#0",
         "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo#0",
@@ -344,10 +345,10 @@
         "https://www.bbc.co.uk/news/articles/cqkgr84npymno#0",
         "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo#0",
         "https://www.bbc.co.uk/news/videos/cqg77970yn5lo#1",
-        "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo#1",
-        "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#0"
+        "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96899",
         "https://news.web.nhk/newsweb/na/nd-20261224de96902",
         "https://news.web.nhk/newsweb/na/nd-20261224de96882",
         "https://news.web.nhk/newsweb/na/nd-20261224de96831",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95467",
         "https://news.web.nhk/newsweb/na/nd-20261222de95586",
         "https://news.web.nhk/newsweb/na/nd-20261222de95596",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95515",
-        "https://news.web.nhk/newsweb/na/nd-20261218de93975"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95515"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/sanwa-180-degree-rotating-power-adapter/",
