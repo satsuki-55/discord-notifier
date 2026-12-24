@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/cwm22n3r0575o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96766",
         "https://news.web.nhk/newsweb/na/nd-20261224de96784",
         "https://news.web.nhk/newsweb/na/nd-20261224de96791",
         "https://news.web.nhk/newsweb/na/nd-20261224de96780",
@@ -546,10 +547,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95458",
         "https://news.web.nhk/newsweb/na/nd-20261222de95448",
         "https://news.web.nhk/newsweb/na/nd-20261222de95449",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95451",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95387"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95451"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-adobe-camera-raw-negative-conversion/",
         "https://www.gizmodo.jp/article/meta-data-center-teacher-bonuses-louisiana/",
         "https://www.gizmodo.jp/article/b2b8df75-1ab2-4c9d-a07d-d9ef01bf9c74/",
         "https://www.gizmodo.jp/article/nothing_phone-5a-lite/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/2612-iphone-20-titanium-camera-module/",
         "https://www.gizmodo.jp/article/samsung-galaxy-z-9-imei-2027/",
         "https://www.gizmodo.jp/article/2612-motorola-razr-flex-price/",
-        "https://www.gizmodo.jp/article/meta_eu_court_targeted_ads_ruling/",
-        "https://www.gizmodo.jp/article/2612-apple-ai-products-2027/"
+        "https://www.gizmodo.jp/article/meta_eu_court_targeted_ads_ruling/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
