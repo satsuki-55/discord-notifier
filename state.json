@@ -1,5 +1,6 @@
 {
     "youtube:UCQ_MqAw18jFTlBB-f8BP7dw": [
+        "hyswQDjdfa4",
         "h5sGuFLdMI4",
         "7GQwUa_nkKo",
         "jR_csW3DQMQ",
@@ -550,6 +551,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261111de74047"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-bag-cleaning-ball/",
         "https://www.gizmodo.jp/article/interstellar-rocket-factory-job/",
         "https://www.gizmodo.jp/article/2612-ces-2027-gizmodo-coverage/",
         "https://www.gizmodo.jp/article/sanwa-180-degree-rotating-power-adapter/",
@@ -748,8 +750,7 @@
         "https://www.gizmodo.jp/article/google-lyria-4-ai-music-editing/",
         "https://www.gizmodo.jp/article/us_water-facility_cyber-attack/",
         "https://www.gizmodo.jp/article/amazon_datacenter_water-cooling_sustainability/",
-        "https://www.gizmodo.jp/article/2612-gizmart-winter-fair-2026/",
-        "https://www.gizmodo.jp/article/2612-dunkin-kosmos-space-franchise/"
+        "https://www.gizmodo.jp/article/2612-gizmart-winter-fair-2026/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -769,6 +770,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "6GsZd93JGqk",
         "Hn3I7NS9T8U",
         "ql-uBrXWPQQ",
         "hbU3RKAeKGs",
@@ -881,6 +883,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "wfqLd-jJxuc",
         "aADsWPV18DA",
         "07UO-Rj0938",
         "zLcnvOkQx3w",
@@ -953,20 +956,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
-        "hyswQDjdfa4": {
-            "id": "hyswQDjdfa4",
-            "title": "【難解】問題文の中にワープポイントが設置されました【瞬間移動】",
-            "link": "https://youtu.be/hyswQDjdfa4"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "wfqLd-jJxuc": {
-            "id": "wfqLd-jJxuc",
-            "title": "形に残る仕事をする医者",
-            "link": "https://youtu.be/wfqLd-jJxuc"
         }
     }
 }
