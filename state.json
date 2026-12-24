@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96621",
         "https://news.web.nhk/newsweb/na/nd-20261111de74085",
         "https://news.web.nhk/newsweb/na/nd-20261224de96612",
         "https://news.web.nhk/newsweb/na/nd-20261224de96611",
@@ -546,10 +547,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95431",
         "https://news.web.nhk/newsweb/na/nd-20261222de95435",
         "https://news.web.nhk/newsweb/na/nd-20261222de95434",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95364",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95392"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95364"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/8bitdo-gamecube-retro-68he-keyboard/",
         "https://www.gizmodo.jp/article/2612-suno-studio-2-1-update/",
         "https://www.gizmodo.jp/article/2612-anthropic-ceo-ai-cybersecurity-future/",
         "https://www.gizmodo.jp/article/2612-remove-google-ai-overview-just-the-links/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/2612-gemini-agent-news/",
         "https://www.gizmodo.jp/article/datacenter_waste_heat_swimming-pool/",
         "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/",
-        "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/",
-        "https://www.gizmodo.jp/article/2612-chatgpt-skydive-mac-nissan-skyline/"
+        "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
