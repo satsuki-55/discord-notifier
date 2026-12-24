@@ -146,6 +146,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#1",
         "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o#0",
         "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko#1",
         "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o#1",
@@ -344,8 +345,7 @@
         "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#0",
         "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#0",
         "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#1",
-        "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro#1",
-        "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o#1"
+        "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261224de96629",
@@ -550,6 +550,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95435"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/us-cyber-insurance-claims-surge-due-to-ai/",
         "https://www.gizmodo.jp/article/8bitdo-gamecube-retro-68he-keyboard/",
         "https://www.gizmodo.jp/article/2612-suno-studio-2-1-update/",
         "https://www.gizmodo.jp/article/2612-anthropic-ceo-ai-cybersecurity-future/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/doritos-bag-mistaken-for-gun-ai-lawsuit/",
         "https://www.gizmodo.jp/article/2612-gemini-agent-news/",
         "https://www.gizmodo.jp/article/datacenter_waste_heat_swimming-pool/",
-        "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/",
-        "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/"
+        "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
