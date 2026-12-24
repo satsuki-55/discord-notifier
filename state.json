@@ -350,6 +350,7 @@
         "https://www.bbc.co.uk/news/videos/crwy445pv089o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97176",
         "https://news.web.nhk/newsweb/na/nd-20261224de97137",
         "https://news.web.nhk/newsweb/na/nd-20261224de97134",
         "https://news.web.nhk/newsweb/na/nd-20261224de96890",
@@ -548,8 +549,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95490",
         "https://news.web.nhk/newsweb/na/nd-20261222de95845",
         "https://news.web.nhk/newsweb/na/nd-20261222de95780",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95802",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95787"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95802"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/china-space-weapon-experiment/",
