@@ -352,6 +352,8 @@
         "https://www.bbc.co.uk/news/articles/ckg558lj0m70o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97202",
+        "https://news.web.nhk/newsweb/na/nd-20261224de97198",
         "https://news.web.nhk/newsweb/na/nd-20261224de97195",
         "https://news.web.nhk/newsweb/na/nd-20261224de97196",
         "https://news.web.nhk/newsweb/na/nd-20261224de97187",
@@ -549,9 +551,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95919",
         "https://news.web.nhk/newsweb/na/nd-20261222de95914",
         "https://news.web.nhk/newsweb/na/nd-20261219de94281",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95906",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95887",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95886"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95906"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ridgeline-datacenter-coal-town/",
