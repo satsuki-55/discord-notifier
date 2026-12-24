@@ -151,6 +151,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmkggzp653n9o#1",
         "https://www.bbc.co.uk/news/articles/cmkggzp653n9o#0",
         "https://www.bbc.co.uk/news/articles/c96228krg7leo#0",
         "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#0",
@@ -349,10 +350,10 @@
         "https://www.bbc.co.uk/news/articles/cwy7780gjj2do#1",
         "https://www.bbc.co.uk/news/articles/cm0eve81dlxro#0",
         "https://www.bbc.co.uk/news/articles/c933gxxexlkpo#0",
-        "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#0",
-        "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#1"
+        "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97251",
         "https://news.web.nhk/newsweb/na/nd-20261225de97270",
         "https://news.web.nhk/newsweb/na/nd-20261225de97260",
         "https://news.web.nhk/newsweb/na/nd-20261225de97243",
@@ -551,8 +552,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96040",
         "https://news.web.nhk/newsweb/na/nd-20261222de95835",
         "https://news.web.nhk/newsweb/na/nd-20261223de96029",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96036",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96013"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96036"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-daisharin-libymo-electric-mobility/",
