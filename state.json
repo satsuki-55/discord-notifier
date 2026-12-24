@@ -146,6 +146,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo#1",
         "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo#0",
         "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o#1",
         "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#1",
@@ -344,10 +345,10 @@
         "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0",
         "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
         "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
-        "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#0",
-        "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#0"
+        "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96686",
         "https://news.web.nhk/newsweb/na/nd-20261224de96620",
         "https://news.web.nhk/newsweb/na/nd-20261224de96629",
         "https://news.web.nhk/newsweb/na/nd-20261224de96582",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95422",
         "https://news.web.nhk/newsweb/na/nd-20261222de95429",
         "https://news.web.nhk/newsweb/na/nd-20261222de95430",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95428",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95431"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95428"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/fde1c19e-2d50-49e6-ae0a-fedafd6f5059/",
