@@ -151,6 +151,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c96228krg7leo#0",
         "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#0",
         "https://www.bbc.co.uk/news/videos/cm5yyx78dqego#0",
         "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0",
@@ -349,8 +350,7 @@
         "https://www.bbc.co.uk/news/articles/c933gxxexlkpo#0",
         "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#0",
         "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#1",
-        "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#1",
-        "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#1"
+        "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261225de97260",
@@ -555,6 +555,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96025"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-daisharin-libymo-electric-mobility/",
         "https://www.gizmodo.jp/article/2612-lawson-parking-lot-car-camping/",
         "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/",
         "https://www.gizmodo.jp/article/ridgeline-datacenter-coal-town/",
@@ -753,8 +754,7 @@
         "https://www.gizmodo.jp/article/softbank_esim_transfer_iphone_android/",
         "https://www.gizmodo.jp/article/-anker-solix-s2000-freezer-blackout/",
         "https://www.gizmodo.jp/article/algae_powered_micro-robot/",
-        "https://www.gizmodo.jp/article/2612-invisible-ai-ads-security/",
-        "https://www.gizmodo.jp/article/2612-bitplay-gizmart-countdown/"
+        "https://www.gizmodo.jp/article/2612-invisible-ai-ads-security/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
