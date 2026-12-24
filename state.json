@@ -350,6 +350,8 @@
         "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97131",
+        "https://news.web.nhk/newsweb/na/nd-20261224de97139",
         "https://news.web.nhk/newsweb/na/nd-20261224de97130",
         "https://news.web.nhk/newsweb/na/nd-20261224de96834",
         "https://news.web.nhk/newsweb/na/nd-20261224de97122",
@@ -547,9 +549,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95787",
         "https://news.web.nhk/newsweb/na/nd-20261222de95753",
         "https://news.web.nhk/newsweb/na/nd-20261222de95746",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95677",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95717",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95692"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95677"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/pmaos-2g-phone-ai/",
