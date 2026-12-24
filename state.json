@@ -353,6 +353,7 @@
         "https://www.bbc.co.uk/news/articles/cm0eve81dlxro#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97283",
         "https://news.web.nhk/newsweb/na/nd-20261224de97166",
         "https://news.web.nhk/newsweb/na/nd-20261225de97279",
         "https://news.web.nhk/newsweb/na/nd-20261219de94222",
@@ -551,8 +552,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96019",
         "https://news.web.nhk/newsweb/na/nd-20261223de96039",
         "https://news.web.nhk/newsweb/na/nd-20261223de96041",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96034",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96040"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96034"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iphone-20-anniversary-glass-design-rumors/",
