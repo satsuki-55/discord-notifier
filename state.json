@@ -146,6 +146,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/programmes/p0pvtx80#0",
+        "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o#1",
         "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo#1",
         "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo#0",
         "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o#1",
@@ -343,11 +345,11 @@
         "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo#1",
         "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1",
         "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0",
-        "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
-        "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
-        "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#0"
+        "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96713",
+        "https://news.web.nhk/newsweb/na/nd-20261224de96644",
         "https://news.web.nhk/newsweb/na/nd-20261224de96686",
         "https://news.web.nhk/newsweb/na/nd-20261224de96620",
         "https://news.web.nhk/newsweb/na/nd-20261224de96629",
@@ -545,9 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95396",
         "https://news.web.nhk/newsweb/na/nd-20261222de95425",
         "https://news.web.nhk/newsweb/na/nd-20261222de95422",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95429",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95430",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95428"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95429"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-fujifilm-1-inch-fixed-lens-camera-rumor/",
