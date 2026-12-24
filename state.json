@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96851",
         "https://news.web.nhk/newsweb/na/nd-20261224de96857",
         "https://news.web.nhk/newsweb/na/nd-20261224de96849",
         "https://news.web.nhk/newsweb/na/nd-20261224de96630",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95521",
         "https://news.web.nhk/newsweb/na/nd-20261222de95556",
         "https://news.web.nhk/newsweb/na/nd-20261222de95500",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95509",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95471"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95509"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nine-pbs-cloud-archive-recovery/",
