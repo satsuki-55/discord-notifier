@@ -353,6 +353,8 @@
         "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97243",
+        "https://news.web.nhk/newsweb/na/nd-20261224de97163",
         "https://news.web.nhk/newsweb/na/nd-20261225de97245",
         "https://news.web.nhk/newsweb/na/nd-20261225de97250",
         "https://news.web.nhk/newsweb/na/nd-20261225de97246",
@@ -550,9 +552,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96036",
         "https://news.web.nhk/newsweb/na/nd-20261223de96013",
         "https://news.web.nhk/newsweb/na/nd-20261223de96025",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96014",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96024",
-        "https://news.web.nhk/newsweb/na/nd-20261222de96010"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96014"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-lawson-parking-lot-car-camping/",
