@@ -146,6 +146,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o#1",
         "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#0",
         "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#1",
         "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o#1",
@@ -344,10 +345,10 @@
         "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o#1",
         "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo#1",
         "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo#0",
-        "https://www.bbc.co.uk/news/articles/crjee28d0pn8o#1",
-        "https://www.bbc.co.uk/news/videos/cmwyy3znn471o#1"
+        "https://www.bbc.co.uk/news/articles/crjee28d0pn8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96612",
         "https://news.web.nhk/newsweb/na/nd-20261224de96611",
         "https://news.web.nhk/newsweb/na/nd-20261224de96608",
         "https://news.web.nhk/newsweb/na/nd-20261224de96609",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95434",
         "https://news.web.nhk/newsweb/na/nd-20261221de95364",
         "https://news.web.nhk/newsweb/na/nd-20261221de95392",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95389",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95393"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95389"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-suno-studio-2-1-update/",
