@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96744",
         "https://news.web.nhk/newsweb/na/nd-20261224de96718",
         "https://news.web.nhk/newsweb/na/nd-20261224de96725",
         "https://news.web.nhk/newsweb/na/nd-20261224de96713",
@@ -546,10 +547,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261221de95384",
         "https://news.web.nhk/newsweb/na/nd-20261221de95367",
         "https://news.web.nhk/newsweb/na/nd-20261221de95411",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95396",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95425"
+        "https://news.web.nhk/newsweb/na/nd-20261221de95396"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-supermoon-december-24/",
         "https://www.gizmodo.jp/article/ios-27_find_my-temporary_sharing/",
         "https://www.gizmodo.jp/article/2612-fujifilm-1-inch-fixed-lens-camera-rumor/",
         "https://www.gizmodo.jp/article/2612-us-decline-in-foreign-tourists/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/2612-apple-ai-products-2027/",
         "https://www.gizmodo.jp/article/lenovo_thinkbook-vertiflex_laptop_productization/",
         "https://www.gizmodo.jp/article/2612-mobile-battery-flight-rules-100wh/",
-        "https://www.gizmodo.jp/article/35-years-old-starts-invest-with-meta-muse-1/",
-        "https://www.gizmodo.jp/article/2612-apple-neuromancer-bridge-teaser/"
+        "https://www.gizmodo.jp/article/35-years-old-starts-invest-with-meta-muse-1/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
