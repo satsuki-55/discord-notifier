@@ -353,6 +353,7 @@
         "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94222",
         "https://news.web.nhk/newsweb/na/nd-20261225de97251",
         "https://news.web.nhk/newsweb/na/nd-20261225de97270",
         "https://news.web.nhk/newsweb/na/nd-20261225de97260",
@@ -551,10 +552,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96034",
         "https://news.web.nhk/newsweb/na/nd-20261223de96040",
         "https://news.web.nhk/newsweb/na/nd-20261222de95835",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96029",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96036"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96029"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/infobar-zero-review/",
         "https://www.gizmodo.jp/article/2612-daisharin-libymo-electric-mobility/",
         "https://www.gizmodo.jp/article/2612-lawson-parking-lot-car-camping/",
         "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/",
@@ -753,8 +754,7 @@
         "https://www.gizmodo.jp/article/2612-tomica-electric-garage/",
         "https://www.gizmodo.jp/article/softbank_esim_transfer_iphone_android/",
         "https://www.gizmodo.jp/article/-anker-solix-s2000-freezer-blackout/",
-        "https://www.gizmodo.jp/article/algae_powered_micro-robot/",
-        "https://www.gizmodo.jp/article/2612-invisible-ai-ads-security/"
+        "https://www.gizmodo.jp/article/algae_powered_micro-robot/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
