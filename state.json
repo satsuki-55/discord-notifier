@@ -349,6 +349,7 @@
         "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96834",
         "https://news.web.nhk/newsweb/na/nd-20261224de97122",
         "https://news.web.nhk/newsweb/na/nd-20261224de96638",
         "https://news.web.nhk/newsweb/na/nd-20261224de97117",
@@ -547,10 +548,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95677",
         "https://news.web.nhk/newsweb/na/nd-20261222de95717",
         "https://news.web.nhk/newsweb/na/nd-20261222de95692",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95698",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74083"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95698"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/pmaos-2g-phone-ai/",
         "https://www.gizmodo.jp/article/2612-bag-cleaning-ball/",
         "https://www.gizmodo.jp/article/interstellar-rocket-factory-job/",
         "https://www.gizmodo.jp/article/2612-ces-2027-gizmodo-coverage/",
@@ -749,8 +750,7 @@
         "https://www.gizmodo.jp/article/2612-memory-price-trend-2028/",
         "https://www.gizmodo.jp/article/google-lyria-4-ai-music-editing/",
         "https://www.gizmodo.jp/article/us_water-facility_cyber-attack/",
-        "https://www.gizmodo.jp/article/amazon_datacenter_water-cooling_sustainability/",
-        "https://www.gizmodo.jp/article/2612-gizmart-winter-fair-2026/"
+        "https://www.gizmodo.jp/article/amazon_datacenter_water-cooling_sustainability/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
