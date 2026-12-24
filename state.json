@@ -150,6 +150,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo#0",
+        "https://www.bbc.co.uk/news/articles/cm200p74pq3eo#1",
+        "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo#1",
         "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo#1",
         "https://www.bbc.co.uk/news/articles/cqdrrd642v36o#1",
         "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#1",
@@ -346,12 +349,10 @@
         "https://www.bbc.co.uk/news/articles/cwlym70y08n7o#1",
         "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo#0",
         "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#0",
-        "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no#1",
-        "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po#1",
-        "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo#1",
-        "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#0"
+        "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97211",
         "https://news.web.nhk/newsweb/na/nd-20261224de97212",
         "https://news.web.nhk/newsweb/na/nd-20261224de97213",
         "https://news.web.nhk/newsweb/na/nd-20261224de97208",
@@ -550,8 +551,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95920",
         "https://news.web.nhk/newsweb/na/nd-20261222de95960",
         "https://news.web.nhk/newsweb/na/nd-20261222de95944",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95901",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95934"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95901"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/",
