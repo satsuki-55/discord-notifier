@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/cwm22n3r0575o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96830",
         "https://news.web.nhk/newsweb/na/nd-20261224de96824",
         "https://news.web.nhk/newsweb/na/nd-20261224de96746",
         "https://news.web.nhk/newsweb/na/nd-20261224de96766",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95471",
         "https://news.web.nhk/newsweb/na/nd-20261222de95455",
         "https://news.web.nhk/newsweb/na/nd-20261222de95456",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95458",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95448"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95458"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-yamazakijitsugyo-range-guard/",
