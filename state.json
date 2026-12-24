@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96835",
         "https://news.web.nhk/newsweb/na/nd-20261224de96845",
         "https://news.web.nhk/newsweb/na/nd-20261224de96627",
         "https://news.web.nhk/newsweb/na/nd-20261224de96851",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95567",
         "https://news.web.nhk/newsweb/na/nd-20261222de95507",
         "https://news.web.nhk/newsweb/na/nd-20261222de95485",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95521",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95556"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95521"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/sanwa-180-degree-rotating-power-adapter/",
