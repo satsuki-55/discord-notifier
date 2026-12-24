@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96629",
         "https://news.web.nhk/newsweb/na/nd-20261224de96582",
         "https://news.web.nhk/newsweb/na/nd-20261224de96621",
         "https://news.web.nhk/newsweb/na/nd-20261111de74085",
@@ -546,8 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95430",
         "https://news.web.nhk/newsweb/na/nd-20261222de95428",
         "https://news.web.nhk/newsweb/na/nd-20261222de95431",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95435",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95434"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95435"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/8bitdo-gamecube-retro-68he-keyboard/",
