@@ -149,6 +149,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o#0",
         "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo#0",
         "https://www.bbc.co.uk/news/articles/cqpvv2wezz1po#1",
         "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo#0",
@@ -347,8 +348,7 @@
         "https://www.bbc.co.uk/news/articles/ckg558lj0m70o#0",
         "https://www.bbc.co.uk/news/articles/ckg558lj0m70o#1",
         "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo#1",
-        "https://www.bbc.co.uk/news/articles/c8n500k4694wo#0",
-        "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#1"
+        "https://www.bbc.co.uk/news/articles/c8n500k4694wo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261224de96898",
@@ -961,6 +961,13 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        }
+    },
+    "youtube_pending:UCjJmYy279ehSYSwR1A3fXtA": {
+        "XMZnTt0bJuE": {
+            "id": "XMZnTt0bJuE",
+            "title": "【原神】6年分のストーリーがすぐ分かる！\"あの\"ラストとver8.Xについても話します。",
+            "link": "https://youtu.be/XMZnTt0bJuE"
         }
     }
 }
