@@ -353,6 +353,7 @@
         "https://www.bbc.co.uk/news/articles/cm0eve81dlxro#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97279",
         "https://news.web.nhk/newsweb/na/nd-20261219de94222",
         "https://news.web.nhk/newsweb/na/nd-20261225de97251",
         "https://news.web.nhk/newsweb/na/nd-20261225de97270",
@@ -551,8 +552,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96041",
         "https://news.web.nhk/newsweb/na/nd-20261223de96034",
         "https://news.web.nhk/newsweb/na/nd-20261223de96040",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95835",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96029"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95835"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/infobar-zero-review/",
