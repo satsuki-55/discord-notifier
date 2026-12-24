@@ -149,6 +149,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6y88941pj2vo#0",
+        "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#0",
+        "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#1",
         "https://www.bbc.co.uk/news/articles/crpddvjpyx50o#0",
         "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o#0",
         "https://www.bbc.co.uk/news/videos/crwy445pv089o#0",
@@ -345,10 +348,7 @@
         "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#1",
         "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po#1",
         "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#1",
-        "https://www.bbc.co.uk/news/articles/c5y44dn09g93o#1",
-        "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#0",
-        "https://www.bbc.co.uk/news/articles/ckddd7d41nljo#1",
-        "https://www.bbc.co.uk/news/articles/c6y88941pj2vo#0"
+        "https://www.bbc.co.uk/news/articles/c5y44dn09g93o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261224de97176",
@@ -553,6 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95802"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today/",
         "https://www.gizmodo.jp/article/china-space-weapon-experiment/",
         "https://www.gizmodo.jp/article/pmaos-2g-phone-ai/",
         "https://www.gizmodo.jp/article/2612-bag-cleaning-ball/",
@@ -751,8 +752,7 @@
         "https://www.gizmodo.jp/article/ikea_matter_smart-lighting_leak/",
         "https://www.gizmodo.jp/article/2612-why-oil-prices-have-plunged-strait-of-hormuz-closed-jxo/",
         "https://www.gizmodo.jp/article/2612-memory-price-trend-2028/",
-        "https://www.gizmodo.jp/article/google-lyria-4-ai-music-editing/",
-        "https://www.gizmodo.jp/article/us_water-facility_cyber-attack/"
+        "https://www.gizmodo.jp/article/google-lyria-4-ai-music-editing/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
