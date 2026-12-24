@@ -151,6 +151,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmd77n2q87qno#1",
         "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo#0",
         "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#0",
         "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#1",
@@ -349,10 +350,10 @@
         "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#0",
         "https://www.bbc.co.uk/news/articles/cwy7780gjj2do#0",
         "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0",
-        "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
-        "https://www.bbc.co.uk/news/articles/cmn003y2p407o#1"
+        "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97246",
         "https://news.web.nhk/newsweb/na/nd-20261224de97220",
         "https://news.web.nhk/newsweb/na/nd-20261225de97244",
         "https://news.web.nhk/newsweb/na/nd-20261224de97242",
@@ -551,8 +552,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96024",
         "https://news.web.nhk/newsweb/na/nd-20261222de96010",
         "https://news.web.nhk/newsweb/na/nd-20261223de96023",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96018",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96015"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96018"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-lawson-parking-lot-car-camping/",
