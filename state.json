@@ -348,6 +348,8 @@
         "https://www.bbc.co.uk/news/articles/cwm22n3r0575o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96763",
+        "https://news.web.nhk/newsweb/na/nd-20261224de96761",
         "https://news.web.nhk/newsweb/na/nd-20261224de96758",
         "https://news.web.nhk/newsweb/na/nd-20261224de96747",
         "https://news.web.nhk/newsweb/na/nd-20261224de96744",
@@ -545,9 +547,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95444",
         "https://news.web.nhk/newsweb/na/nd-20261221de95395",
         "https://news.web.nhk/newsweb/na/nd-20261221de95315",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95436",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95384",
-        "https://news.web.nhk/newsweb/na/nd-20261221de95367"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95436"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nothing_phone-5a-lite/",
