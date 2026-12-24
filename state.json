@@ -348,6 +348,7 @@
         "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96849",
         "https://news.web.nhk/newsweb/na/nd-20261224de96630",
         "https://news.web.nhk/newsweb/na/nd-20261224de96830",
         "https://news.web.nhk/newsweb/na/nd-20261224de96824",
@@ -546,10 +547,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95500",
         "https://news.web.nhk/newsweb/na/nd-20261222de95509",
         "https://news.web.nhk/newsweb/na/nd-20261222de95471",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95455",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95456"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95455"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-nine-pbs-cloud-archive-recovery/",
         "https://www.gizmodo.jp/article/2612-yamazakijitsugyo-range-guard/",
         "https://www.gizmodo.jp/article/2612-adobe-camera-raw-negative-conversion/",
         "https://www.gizmodo.jp/article/meta-data-center-teacher-bonuses-louisiana/",
@@ -748,8 +749,7 @@
         "https://www.gizmodo.jp/article/2612-dunkin-kosmos-space-franchise/",
         "https://www.gizmodo.jp/article/2612-workman-skill-innersocks/",
         "https://www.gizmodo.jp/article/2612-iphone-20-titanium-camera-module/",
-        "https://www.gizmodo.jp/article/samsung-galaxy-z-9-imei-2027/",
-        "https://www.gizmodo.jp/article/2612-motorola-razr-flex-price/"
+        "https://www.gizmodo.jp/article/samsung-galaxy-z-9-imei-2027/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
