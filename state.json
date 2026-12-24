@@ -349,6 +349,7 @@
         "https://www.bbc.co.uk/news/videos/cqg77970yn5lo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97079",
         "https://news.web.nhk/newsweb/na/nd-20261224de97053",
         "https://news.web.nhk/newsweb/na/nd-20261224de97040",
         "https://news.web.nhk/newsweb/na/nd-20261224de97011",
@@ -547,8 +548,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261222de95647",
         "https://news.web.nhk/newsweb/na/nd-20261222de95656",
         "https://news.web.nhk/newsweb/na/nd-20261222de95646",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95643",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74047"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95643"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-bag-cleaning-ball/",
