@@ -355,6 +355,7 @@
         "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97845",
         "https://news.web.nhk/newsweb/na/nd-20261225de97576",
         "https://news.web.nhk/newsweb/na/nd-20261218de93957",
         "https://news.web.nhk/newsweb/na/nd-20261225de97758",
@@ -553,10 +554,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96576",
         "https://news.web.nhk/newsweb/na/nd-20261224de96579",
         "https://news.web.nhk/newsweb/na/nd-20261224de96568",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96580",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96584"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96580"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-apple-patent-infringement-damages-reduced/",
         "https://www.gizmodo.jp/article/infobar-zero-lawson/",
         "https://www.gizmodo.jp/article/2612-thea1200-amiga-1200-megademo/",
         "https://www.gizmodo.jp/article/2612-spigen-airtag-keyholder/",
@@ -755,8 +756,7 @@
         "https://www.gizmodo.jp/article/2612-g-shock-j-balvin-gm-5600jb-9jr/",
         "https://www.gizmodo.jp/article/galaxy-z-flex_slidable_smartphone/",
         "https://www.gizmodo.jp/article/2612-nitori-tension-curtain-rail/",
-        "https://www.gizmodo.jp/article/twin-peaks-the-game_announced/",
-        "https://www.gizmodo.jp/article/2612-spacex-custom-ai-chip-rumor/"
+        "https://www.gizmodo.jp/article/twin-peaks-the-game_announced/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "fZkqE5qTbLc",
