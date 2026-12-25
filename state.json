@@ -357,6 +357,8 @@
         "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97748",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97897",
         "https://news.web.nhk/newsweb/na/nd-20261225de97878",
         "https://news.web.nhk/newsweb/na/nd-20261225de97879",
         "https://news.web.nhk/newsweb/na/nd-20261225de97280",
@@ -554,9 +556,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96583",
         "https://news.web.nhk/newsweb/na/nd-20261224de96578",
         "https://news.web.nhk/newsweb/na/nd-20261224de96586",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96581",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96565"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96588"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/103-year-old-man-keeps-getting-mistaken-for-a-toddler-by-computers/",
