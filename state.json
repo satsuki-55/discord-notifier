@@ -151,6 +151,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
+        "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#1",
         "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#1",
         "https://www.bbc.co.uk/news/articles/cmd66vw04228o#1",
         "https://www.bbc.co.uk/news/articles/crz66j8wze87o#1",
@@ -348,11 +350,10 @@
         "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#0",
         "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o#1",
         "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#1",
-        "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo#1",
-        "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo#0",
-        "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o#1"
+        "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97449",
         "https://news.web.nhk/newsweb/na/nd-20261225de97402",
         "https://news.web.nhk/newsweb/na/nd-20261225de97426",
         "https://news.web.nhk/newsweb/na/nd-20261225de97438",
@@ -551,8 +552,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96180",
         "https://news.web.nhk/newsweb/na/nd-20261223de96213",
         "https://news.web.nhk/newsweb/na/nd-20261223de96202",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96196",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96184"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96196"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/apple-watch-chatgpt-dot/",
