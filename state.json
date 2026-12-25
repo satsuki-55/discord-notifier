@@ -152,6 +152,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o#2",
+        "https://www.bbc.co.uk/news/articles/crq88298l0nlo#2",
         "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo#1",
         "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o#2",
         "https://www.bbc.co.uk/news/articles/c6n839e57d0no#2",
@@ -349,11 +351,10 @@
         "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo#0",
         "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
         "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o#1",
-        "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0",
-        "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#1",
-        "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0"
+        "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97648",
         "https://news.web.nhk/newsweb/na/nd-20261225de97628",
         "https://news.web.nhk/newsweb/na/nd-20261225de97630",
         "https://news.web.nhk/newsweb/na/nd-20261225de97570",
@@ -552,8 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96472",
         "https://news.web.nhk/newsweb/na/nd-20261223de96466",
         "https://news.web.nhk/newsweb/na/nd-20261223de96464",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96457",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96477"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96457"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/shure-mv360/",
@@ -775,6 +775,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "dwHEV4w-8E0",
         "_JUpdpvVqPw",
         "6GsZd93JGqk",
         "Hn3I7NS9T8U",
