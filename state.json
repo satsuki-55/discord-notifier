@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97564",
         "https://news.web.nhk/newsweb/na/nd-20261225de97538",
         "https://news.web.nhk/newsweb/na/nd-20261225de97513",
         "https://news.web.nhk/newsweb/na/nd-20261225de97531",
@@ -552,10 +553,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96430",
         "https://news.web.nhk/newsweb/na/nd-20261223de96355",
         "https://news.web.nhk/newsweb/na/nd-20261223de96383",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96389",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96299"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96389"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/data-center-noise-heat-measures/",
         "https://www.gizmodo.jp/article/lego_star-destroyer_guinness-record/",
         "https://www.gizmodo.jp/article/2612-galaxy-s27-series-case-leak/",
         "https://www.gizmodo.jp/article/2612-tombow-monograph-fine-pencil/",
@@ -754,8 +755,7 @@
         "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/",
         "https://www.gizmodo.jp/article/a1278de0-8dde-467a-8ebc-a5e34baaf548/",
         "https://www.gizmodo.jp/article/meta-irl-app/",
-        "https://www.gizmodo.jp/article/v-sido-bilateral-topodualarm-robot-kit/",
-        "https://www.gizmodo.jp/article/2612-ai-research-new-questions/"
+        "https://www.gizmodo.jp/article/v-sido-bilateral-topodualarm-robot-kit/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
