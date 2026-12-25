@@ -353,6 +353,7 @@
         "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97434",
         "https://news.web.nhk/newsweb/na/nd-20261225de97415",
         "https://news.web.nhk/newsweb/na/nd-20261225de97378",
         "https://news.web.nhk/newsweb/na/nd-20261225de97370",
@@ -551,10 +552,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96184",
         "https://news.web.nhk/newsweb/na/nd-20261223de96176",
         "https://news.web.nhk/newsweb/na/nd-20261223de96158",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95600",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96149"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95600"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-waymo-robotaxi-minors-fine-california/",
+        "https://www.gizmodo.jp/article/iphone-duo-2-camera-plateau-rumor/",
         "https://www.gizmodo.jp/article/2612-ai-data-center-tomato-fukui/",
         "https://www.gizmodo.jp/article/cow_shade_gpu_datacenter_texas/",
         "https://www.gizmodo.jp/article/2612-iphone-duo-screen-protector-warning/",
@@ -752,9 +754,7 @@
         "https://www.gizmodo.jp/article/antarctic-sea_ice_record_low/",
         "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/",
         "https://www.gizmodo.jp/article/wearable_stethoscope_health-care/",
-        "https://www.gizmodo.jp/article/ray-ban_meta_muse_ai/",
-        "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review/",
-        "https://www.gizmodo.jp/article/2612-bitplay-review/"
+        "https://www.gizmodo.jp/article/ray-ban_meta_muse_ai/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -963,6 +963,13 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        }
+    },
+    "youtube_pending:UCqfyBJL2SvZ_QqqrpCjcwSA": {
+        "I0deEdMQTtM": {
+            "id": "I0deEdMQTtM",
+            "title": "12時間超え！須貝＆山本の都市伝説解体センタープレイ動画一気見まとめ！",
+            "link": "https://youtu.be/I0deEdMQTtM"
         }
     }
 }
