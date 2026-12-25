@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97538",
         "https://news.web.nhk/newsweb/na/nd-20261225de97513",
         "https://news.web.nhk/newsweb/na/nd-20261225de97531",
         "https://news.web.nhk/newsweb/na/nd-20261225de97535",
@@ -552,8 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96355",
         "https://news.web.nhk/newsweb/na/nd-20261223de96383",
         "https://news.web.nhk/newsweb/na/nd-20261223de96389",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96299",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96294"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96299"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/lego_star-destroyer_guinness-record/",
