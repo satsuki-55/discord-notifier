@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97817",
         "https://news.web.nhk/newsweb/na/nd-20261225de97523",
         "https://news.web.nhk/newsweb/na/nd-20261225de97797",
         "https://news.web.nhk/newsweb/na/nd-20261225de97668",
@@ -552,8 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96512",
         "https://news.web.nhk/newsweb/na/nd-20261223de96494",
         "https://news.web.nhk/newsweb/na/nd-20261223de96527",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96526",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96509"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96526"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-spigen-airtag-keyholder/",
