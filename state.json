@@ -155,6 +155,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo#1",
+        "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#2",
         "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o#2",
         "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo#1",
         "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo#1",
@@ -352,9 +354,7 @@
         "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#1",
         "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo#0",
         "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo#0",
-        "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo#1",
-        "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o#1",
-        "https://www.bbc.co.uk/news/articles/c8755641ylxeo#0"
+        "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261225de97874",
@@ -559,6 +559,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96576"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/nagano_traffic-manner/",
         "https://www.gizmodo.jp/article/10-movies-about-ai-gone-rogue/",
         "https://www.gizmodo.jp/article/meta-ray-ban-smart-glasses-muse-review/",
         "https://www.gizmodo.jp/article/xreal-neo-jp-release-canceled/",
@@ -757,8 +758,7 @@
         "https://www.gizmodo.jp/article/2612-rayneo-io-plus-full-color-smart-glasses/",
         "https://www.gizmodo.jp/article/2612-iphone-18-camera-bump-removal/",
         "https://www.gizmodo.jp/article/2612-apple-music-selfie-sing/",
-        "https://www.gizmodo.jp/article/2612-mantis-construction-robot/",
-        "https://www.gizmodo.jp/article/2612-g-shock-j-balvin-gm-5600jb-9jr/"
+        "https://www.gizmodo.jp/article/2612-mantis-construction-robot/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "fZkqE5qTbLc",
