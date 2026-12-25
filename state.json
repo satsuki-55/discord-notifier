@@ -353,6 +353,8 @@
         "https://www.bbc.co.uk/news/articles/crlyy52jqxydo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97415",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97378",
         "https://news.web.nhk/newsweb/na/nd-20261225de97370",
         "https://news.web.nhk/newsweb/na/nd-20261225de97329",
         "https://news.web.nhk/newsweb/na/nd-20261225de97313",
@@ -550,9 +552,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96176",
         "https://news.web.nhk/newsweb/na/nd-20261223de96158",
         "https://news.web.nhk/newsweb/na/nd-20261222de95600",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96149",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96066",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96063"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96149"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/cow_shade_gpu_datacenter_texas/",
