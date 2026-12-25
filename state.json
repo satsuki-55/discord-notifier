@@ -556,6 +556,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96477"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/shure-mv360/",
         "https://www.gizmodo.jp/article/2612-ray-ban-meta-sales-ban-netherlands/",
         "https://www.gizmodo.jp/article/data-center-noise-heat-measures/",
         "https://www.gizmodo.jp/article/lego_star-destroyer_guinness-record/",
@@ -754,8 +755,7 @@
         "https://www.gizmodo.jp/article/2612-spacex-custom-ai-chip-rumor/",
         "https://www.gizmodo.jp/article/2612-roblox-reality-real-time-ai-rendering/",
         "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/",
-        "https://www.gizmodo.jp/article/a1278de0-8dde-467a-8ebc-a5e34baaf548/",
-        "https://www.gizmodo.jp/article/meta-irl-app/"
+        "https://www.gizmodo.jp/article/a1278de0-8dde-467a-8ebc-a5e34baaf548/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
@@ -972,6 +972,13 @@
             "id": "fZkqE5qTbLc",
             "title": "ツアー「無頼」でのフリートーク「NON STYLEのライブについて」",
             "link": "https://youtu.be/fZkqE5qTbLc"
+        }
+    },
+    "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
+        "JgnKqnvx1sw": {
+            "id": "JgnKqnvx1sw",
+            "title": "QuizKnockと90分集中しよう！【26冬：須貝・東問】",
+            "link": "https://youtu.be/JgnKqnvx1sw"
         }
     }
 }
