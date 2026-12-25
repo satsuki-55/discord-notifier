@@ -353,6 +353,7 @@
         "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97402",
         "https://news.web.nhk/newsweb/na/nd-20261225de97426",
         "https://news.web.nhk/newsweb/na/nd-20261225de97438",
         "https://news.web.nhk/newsweb/na/nd-20261225de97434",
@@ -551,10 +552,11 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96213",
         "https://news.web.nhk/newsweb/na/nd-20261223de96202",
         "https://news.web.nhk/newsweb/na/nd-20261223de96196",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96184",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96176"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96184"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/apple-watch-chatgpt-dot/",
+        "https://www.gizmodo.jp/article/2612-dont-photograph-self-driving-cars-smartphone-lidar-damage/",
         "https://www.gizmodo.jp/article/2612-waymo-robotaxi-minors-fine-california/",
         "https://www.gizmodo.jp/article/iphone-duo-2-camera-plateau-rumor/",
         "https://www.gizmodo.jp/article/2612-ai-data-center-tomato-fukui/",
@@ -752,9 +754,7 @@
         "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
         "https://www.gizmodo.jp/article/sunspot_collision_solar-flare-simulation/",
         "https://www.gizmodo.jp/article/antarctic-sea_ice_record_low/",
-        "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/",
-        "https://www.gizmodo.jp/article/wearable_stethoscope_health-care/",
-        "https://www.gizmodo.jp/article/ray-ban_meta_muse_ai/"
+        "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
