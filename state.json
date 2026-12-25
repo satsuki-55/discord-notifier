@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97500",
         "https://news.web.nhk/newsweb/na/nd-20261111de74086",
         "https://news.web.nhk/newsweb/na/nd-20261225de97397",
         "https://news.web.nhk/newsweb/na/nd-20261225de97443",
@@ -552,10 +553,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96256",
         "https://news.web.nhk/newsweb/na/nd-20261111de74084",
         "https://news.web.nhk/newsweb/na/nd-20261223de96250",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95614",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96234"
+        "https://news.web.nhk/newsweb/na/nd-20261222de95614"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-tombow-monograph-fine-pencil/",
         "https://www.gizmodo.jp/article/2612-moto-ai-pin/",
         "https://www.gizmodo.jp/article/the-north-face_vectiv-forward_running-shoe_review/",
         "https://www.gizmodo.jp/article/apple-watch-chatgpt-dot/",
@@ -754,8 +755,7 @@
         "https://www.gizmodo.jp/article/v-sido-bilateral-topodualarm-robot-kit/",
         "https://www.gizmodo.jp/article/2612-ai-research-new-questions/",
         "https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/",
-        "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
-        "https://www.gizmodo.jp/article/sunspot_collision_solar-flare-simulation/"
+        "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
