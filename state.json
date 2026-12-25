@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97687",
         "https://news.web.nhk/newsweb/na/nd-20261225de97637",
         "https://news.web.nhk/newsweb/na/nd-20261225de97517",
         "https://news.web.nhk/newsweb/na/nd-20261225de97648",
@@ -552,10 +553,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96508",
         "https://news.web.nhk/newsweb/na/nd-20261223de96515",
         "https://news.web.nhk/newsweb/na/nd-20261223de96510",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96472",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96466"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96472"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-spigen-airtag-keyholder/",
         "https://www.gizmodo.jp/article/shure-mv360/",
         "https://www.gizmodo.jp/article/2612-ray-ban-meta-sales-ban-netherlands/",
         "https://www.gizmodo.jp/article/data-center-noise-heat-measures/",
@@ -754,8 +755,7 @@
         "https://www.gizmodo.jp/article/twin-peaks-the-game_announced/",
         "https://www.gizmodo.jp/article/2612-spacex-custom-ai-chip-rumor/",
         "https://www.gizmodo.jp/article/2612-roblox-reality-real-time-ai-rendering/",
-        "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/",
-        "https://www.gizmodo.jp/article/a1278de0-8dde-467a-8ebc-a5e34baaf548/"
+        "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
