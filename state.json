@@ -153,6 +153,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo#1",
         "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo#1",
         "https://www.bbc.co.uk/news/videos/cmrlln9283p4o#0",
         "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o#2",
@@ -351,10 +352,10 @@
         "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo#1",
         "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o#1",
         "https://www.bbc.co.uk/news/articles/c8755641ylxeo#0",
-        "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo#0",
-        "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1"
+        "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97840",
         "https://news.web.nhk/newsweb/na/nd-20261225de97845",
         "https://news.web.nhk/newsweb/na/nd-20261225de97576",
         "https://news.web.nhk/newsweb/na/nd-20261218de93957",
@@ -553,8 +554,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96560",
         "https://news.web.nhk/newsweb/na/nd-20261224de96576",
         "https://news.web.nhk/newsweb/na/nd-20261224de96579",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96568",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96580"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96568"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/meta-ray-ban-smart-glasses-muse-review/",
