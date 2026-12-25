@@ -357,6 +357,7 @@
         "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de97932",
         "https://news.web.nhk/newsweb/na/nd-20261225de97913",
         "https://news.web.nhk/newsweb/na/nd-20261225de97916",
         "https://news.web.nhk/newsweb/na/nd-20261226de97918",
@@ -555,8 +556,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96582",
         "https://news.web.nhk/newsweb/na/nd-20261224de96621",
         "https://news.web.nhk/newsweb/na/nd-20261111de74085",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96612",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96611"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96612"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-georgia-data-center-water-use/",
