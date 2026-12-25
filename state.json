@@ -155,6 +155,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo#0",
+        "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#1",
+        "https://www.bbc.co.uk/news/articles/cmd77n2q87qno#2",
         "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
         "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo#1",
         "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#2",
@@ -351,12 +354,10 @@
         "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
         "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0",
         "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1",
-        "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
-        "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#1",
-        "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo#0",
-        "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo#0"
+        "https://www.bbc.co.uk/news/videos/cq988yn96773o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97879",
         "https://news.web.nhk/newsweb/na/nd-20261225de97280",
         "https://news.web.nhk/newsweb/na/nd-20261225de97874",
         "https://news.web.nhk/newsweb/na/nd-20261225de97862",
@@ -555,8 +556,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96588",
         "https://news.web.nhk/newsweb/na/nd-20261224de96581",
         "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96575",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96560"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96575"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nagano_traffic-manner/",
