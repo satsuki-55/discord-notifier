@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97630",
         "https://news.web.nhk/newsweb/na/nd-20261225de97570",
         "https://news.web.nhk/newsweb/na/nd-20261225de97604",
         "https://news.web.nhk/newsweb/na/nd-20261225de97581",
@@ -552,8 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96464",
         "https://news.web.nhk/newsweb/na/nd-20261223de96457",
         "https://news.web.nhk/newsweb/na/nd-20261223de96477",
-        "https://news.web.nhk/newsweb/na/nd-20261126de81829",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96362"
+        "https://news.web.nhk/newsweb/na/nd-20261126de81829"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ray-ban-meta-sales-ban-netherlands/",
