@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97517",
         "https://news.web.nhk/newsweb/na/nd-20261225de97648",
         "https://news.web.nhk/newsweb/na/nd-20261225de97628",
         "https://news.web.nhk/newsweb/na/nd-20261225de97630",
@@ -552,8 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96510",
         "https://news.web.nhk/newsweb/na/nd-20261223de96472",
         "https://news.web.nhk/newsweb/na/nd-20261223de96466",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96464",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96457"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96464"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/shure-mv360/",
