@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97813",
         "https://news.web.nhk/newsweb/na/nd-20261225de97816",
         "https://news.web.nhk/newsweb/na/nd-20261225de97653",
         "https://news.web.nhk/newsweb/na/nd-20261225de97738",
@@ -552,8 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96534",
         "https://news.web.nhk/newsweb/na/nd-20261223de96519",
         "https://news.web.nhk/newsweb/na/nd-20261223de96520",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96533",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96517"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96533"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-thea1200-amiga-1200-megademo/",
@@ -758,6 +758,7 @@
         "https://www.gizmodo.jp/article/2612-roblox-reality-real-time-ai-rendering/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
+        "fZkqE5qTbLc",
         "YGq6PhvdGD8",
         "ZAba0lfus_U",
         "WW7anoG4LNU",
@@ -891,6 +892,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "Ko-9A8xf2DU",
         "V_ts-AojvK4",
         "wfqLd-jJxuc",
         "aADsWPV18DA",
@@ -968,13 +970,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCJcyQ-N0sbvwjYpDNXP9tsw": {
-        "fZkqE5qTbLc": {
-            "id": "fZkqE5qTbLc",
-            "title": "ツアー「無頼」でのフリートーク「NON STYLEのライブについて」",
-            "link": "https://youtu.be/fZkqE5qTbLc"
         }
     },
     "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
