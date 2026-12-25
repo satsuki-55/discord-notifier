@@ -355,6 +355,8 @@
         "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97827",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97721",
         "https://news.web.nhk/newsweb/na/nd-20261225de97790",
         "https://news.web.nhk/newsweb/na/nd-20261225de97806",
         "https://news.web.nhk/newsweb/na/nd-20261225de97819",
@@ -552,9 +554,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96584",
         "https://news.web.nhk/newsweb/na/nd-20261223de96524",
         "https://news.web.nhk/newsweb/na/nd-20261223de96554",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96571",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96516",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96534"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96571"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/infobar-zero-lawson/",
@@ -978,6 +978,13 @@
             "id": "JgnKqnvx1sw",
             "title": "QuizKnockと90分集中しよう！【26冬：須貝・東問】",
             "link": "https://youtu.be/JgnKqnvx1sw"
+        }
+    },
+    "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
+        "mHNuy-ShUJI": {
+            "id": "mHNuy-ShUJI",
+            "title": "QuizKnock9人で朝からそれ正解！【#44】",
+            "link": "https://youtu.be/mHNuy-ShUJI"
         }
     }
 }
