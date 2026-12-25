@@ -354,6 +354,9 @@
         "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97724",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97681",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97683",
         "https://news.web.nhk/newsweb/na/nd-20261225de97687",
         "https://news.web.nhk/newsweb/na/nd-20261225de97637",
         "https://news.web.nhk/newsweb/na/nd-20261225de97517",
@@ -550,10 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96484",
         "https://news.web.nhk/newsweb/na/nd-20261223de96511",
         "https://news.web.nhk/newsweb/na/nd-20261223de96498",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96508",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96515",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96510",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96472"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96508"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-spigen-airtag-keyholder/",
@@ -891,6 +891,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "V_ts-AojvK4",
         "wfqLd-jJxuc",
         "aADsWPV18DA",
         "07UO-Rj0938",
