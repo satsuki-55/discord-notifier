@@ -354,6 +354,7 @@
         "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97397",
         "https://news.web.nhk/newsweb/na/nd-20261225de97443",
         "https://news.web.nhk/newsweb/na/nd-20261225de97311",
         "https://news.web.nhk/newsweb/na/nd-20261225de97449",
@@ -552,8 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96250",
         "https://news.web.nhk/newsweb/na/nd-20261222de95614",
         "https://news.web.nhk/newsweb/na/nd-20261223de96234",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96180",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96213"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96180"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-moto-ai-pin/",
