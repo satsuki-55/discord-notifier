@@ -354,6 +354,8 @@
         "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97588",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97577",
         "https://news.web.nhk/newsweb/na/nd-20261225de97572",
         "https://news.web.nhk/newsweb/na/nd-20261225de97564",
         "https://news.web.nhk/newsweb/na/nd-20261225de97538",
@@ -551,9 +553,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96395",
         "https://news.web.nhk/newsweb/na/nd-20261223de96300",
         "https://news.web.nhk/newsweb/na/nd-20261223de96409",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96430",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96355",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96383"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96430"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/data-center-noise-heat-measures/",
