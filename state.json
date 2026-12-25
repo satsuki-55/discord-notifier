@@ -355,6 +355,8 @@
         "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93957",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97758",
         "https://news.web.nhk/newsweb/na/nd-20261225de97827",
         "https://news.web.nhk/newsweb/na/nd-20261225de97721",
         "https://news.web.nhk/newsweb/na/nd-20261225de97790",
@@ -552,9 +554,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96568",
         "https://news.web.nhk/newsweb/na/nd-20261224de96580",
         "https://news.web.nhk/newsweb/na/nd-20261224de96584",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96524",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96554",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96571"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96524"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/infobar-zero-lawson/",
