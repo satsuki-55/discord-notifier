@@ -354,6 +354,9 @@
         "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97738",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97508",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97442",
         "https://news.web.nhk/newsweb/na/nd-20261225de97817",
         "https://news.web.nhk/newsweb/na/nd-20261225de97523",
         "https://news.web.nhk/newsweb/na/nd-20261225de97797",
@@ -550,12 +553,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261223de96533",
         "https://news.web.nhk/newsweb/na/nd-20261223de96517",
         "https://news.web.nhk/newsweb/na/nd-20261223de96518",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96512",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96494",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96527",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96526"
+        "https://news.web.nhk/newsweb/na/nd-20261223de96512"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-thea1200-amiga-1200-megademo/",
         "https://www.gizmodo.jp/article/2612-spigen-airtag-keyholder/",
         "https://www.gizmodo.jp/article/shure-mv360/",
         "https://www.gizmodo.jp/article/2612-ray-ban-meta-sales-ban-netherlands/",
@@ -754,8 +755,7 @@
         "https://www.gizmodo.jp/article/2612-nitori-tension-curtain-rail/",
         "https://www.gizmodo.jp/article/twin-peaks-the-game_announced/",
         "https://www.gizmodo.jp/article/2612-spacex-custom-ai-chip-rumor/",
-        "https://www.gizmodo.jp/article/2612-roblox-reality-real-time-ai-rendering/",
-        "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/"
+        "https://www.gizmodo.jp/article/2612-roblox-reality-real-time-ai-rendering/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "YGq6PhvdGD8",
