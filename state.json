@@ -155,6 +155,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqy778zkn448o#1",
         "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0",
         "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo#1",
         "https://www.bbc.co.uk/news/articles/cqy778zkn448o#0",
@@ -353,10 +354,11 @@
         "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#0",
         "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#1",
         "https://www.bbc.co.uk/news/articles/cw0740mk59ydo#0",
-        "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo#1",
-        "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo#1"
+        "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97913",
+        "https://news.web.nhk/newsweb/na/nd-20261225de97916",
         "https://news.web.nhk/newsweb/na/nd-20261226de97918",
         "https://news.web.nhk/newsweb/na/nd-20261225de97917",
         "https://news.web.nhk/newsweb/na/nd-20261225de97901",
@@ -554,9 +556,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96621",
         "https://news.web.nhk/newsweb/na/nd-20261111de74085",
         "https://news.web.nhk/newsweb/na/nd-20261224de96612",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96611",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96608",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96609"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96611"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-georgia-data-center-water-use/",
