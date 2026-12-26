@@ -360,6 +360,7 @@
         "https://www.bbc.co.uk/news/articles/cw200m0pekdro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98377",
         "https://news.web.nhk/newsweb/na/nd-20261226de98270",
         "https://news.web.nhk/newsweb/na/nd-20261227de98389",
         "https://news.web.nhk/newsweb/na/nd-20261227de98365",
@@ -558,8 +559,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97039",
         "https://news.web.nhk/newsweb/na/nd-20261224de96990",
         "https://news.web.nhk/newsweb/na/nd-20261224de96997",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96967",
-        "https://news.web.nhk/newsweb/na/nd-20261223de96480"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96967"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-anker-laptop-charger-pro-battery-life/",
