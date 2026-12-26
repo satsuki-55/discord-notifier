@@ -360,6 +360,7 @@
         "https://www.bbc.co.uk/news/articles/crd66qdx25e7o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98348",
         "https://news.web.nhk/newsweb/na/nd-20261226de98299",
         "https://news.web.nhk/newsweb/na/nd-20261226de98310",
         "https://news.web.nhk/newsweb/na/nd-20261226de98281",
@@ -558,8 +559,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96882",
         "https://news.web.nhk/newsweb/na/nd-20261224de96831",
         "https://news.web.nhk/newsweb/na/nd-20261224de96852",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96835",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96845"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96835"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/apple-hatsuuri-2027-daruma/",
