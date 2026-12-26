@@ -156,6 +156,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#2",
         "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0",
         "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
         "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#0",
@@ -354,8 +355,7 @@
         "https://www.bbc.co.uk/news/articles/cqy00g67lxndo#1",
         "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o#0",
         "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#0",
-        "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#1",
-        "https://www.bbc.co.uk/news/articles/c9m228z88rgdo#1"
+        "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261226de98038",
@@ -937,6 +937,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "uGVONG5kS7o",
         "BvJ1L592_w0",
         "0nTSykHmnGc",
         "m5NDI6GFEQ8",
@@ -982,11 +983,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        },
-        "uGVONG5kS7o": {
-            "id": "uGVONG5kS7o",
-            "title": "サンタさんからの手紙、長い",
-            "link": "https://youtu.be/uGVONG5kS7o"
         }
     }
 }
