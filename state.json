@@ -357,6 +357,7 @@
         "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98022",
         "https://news.web.nhk/newsweb/na/nd-20261226de98011",
         "https://news.web.nhk/newsweb/na/nd-20261226de97940",
         "https://news.web.nhk/newsweb/na/nd-20261225de97603",
@@ -555,10 +556,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96776",
         "https://news.web.nhk/newsweb/na/nd-20261224de96763",
         "https://news.web.nhk/newsweb/na/nd-20261224de96761",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96758",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96747"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96758"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/jensen-huang_lookalike-contest/",
         "https://www.gizmodo.jp/article/space-and-deep-sea-technology-techgala2026/",
         "https://www.gizmodo.jp/article/2612-apple-weather-app-unauthorized-forecast/",
         "https://www.gizmodo.jp/article/lavino-hotmoist/",
@@ -757,8 +758,7 @@
         "https://www.gizmodo.jp/article/2612-ransomware-recovery-fraud-fbi-investigation/",
         "https://www.gizmodo.jp/article/casio-sadokei-sauna-watch-review/",
         "https://www.gizmodo.jp/article/2612-keychron-b1-max-us-layout-cursor-keys/",
-        "https://www.gizmodo.jp/article/2612-ugreen-finetrack-pro-e-paper-item-tracker/",
-        "https://www.gizmodo.jp/article/2612-buffalo-ssd-price-reduction/"
+        "https://www.gizmodo.jp/article/2612-ugreen-finetrack-pro-e-paper-item-tracker/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "fZkqE5qTbLc",
