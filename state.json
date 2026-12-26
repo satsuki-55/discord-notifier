@@ -158,6 +158,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o#1",
+        "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#0",
         "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo#0",
         "https://www.bbc.co.uk/news/articles/cvy00939y8ydo#1",
         "https://www.bbc.co.uk/news/articles/ck5yyx31z25do#1",
@@ -355,9 +357,7 @@
         "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo#1",
         "https://www.bbc.co.uk/news/videos/cqlyyl719d34o#1",
         "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
-        "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo#0",
-        "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o#1",
-        "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o#1"
+        "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261226de98310",
@@ -562,6 +562,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96627"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/",
         "https://www.gizmodo.jp/article/delorean-watch-back-to-the-future/",
         "https://www.gizmodo.jp/article/silicon-valley-ai-astrology-trend/",
         "https://www.gizmodo.jp/article/lenovo-yoga-foldable-concept-windows-pc/",
@@ -760,8 +761,7 @@
         "https://www.gizmodo.jp/article/2612-cio-car-charger-review/",
         "https://www.gizmodo.jp/article/2612-swiss-microverdi-electric-micro-suv/",
         "https://www.gizmodo.jp/article/2612-greenvize-hydrogen-cooking-stove/",
-        "https://www.gizmodo.jp/article/silent-speech-ai-gadgets/",
-        "https://www.gizmodo.jp/article/2612-shinagawa-garbage-collection-realtime/"
+        "https://www.gizmodo.jp/article/silent-speech-ai-gadgets/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
