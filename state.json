@@ -357,6 +357,7 @@
         "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98026",
         "https://news.web.nhk/newsweb/na/nd-20261226de98037",
         "https://news.web.nhk/newsweb/na/nd-20261226de98022",
         "https://news.web.nhk/newsweb/na/nd-20261226de98011",
@@ -555,8 +556,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96791",
         "https://news.web.nhk/newsweb/na/nd-20261224de96780",
         "https://news.web.nhk/newsweb/na/nd-20261224de96776",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96763",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96761"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96763"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-switch-2-osusowake-tsushin/",
