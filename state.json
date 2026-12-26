@@ -1,5 +1,6 @@
 {
     "youtube:UCQ_MqAw18jFTlBB-f8BP7dw": [
+        "mHNuy-ShUJI",
         "0aNVWYAGjyI",
         "EJw-nQYIQWM",
         "2FO8bXF0e4U",
@@ -155,6 +156,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0",
+        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
         "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#0",
         "https://www.bbc.co.uk/news/articles/c35yydj582kvo#1",
         "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo#1",
@@ -352,9 +355,7 @@
         "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o#0",
         "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#0",
         "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#1",
-        "https://www.bbc.co.uk/news/articles/c9m228z88rgdo#1",
-        "https://www.bbc.co.uk/news/articles/c8n500k4694wo#1",
-        "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0"
+        "https://www.bbc.co.uk/news/articles/c9m228z88rgdo#1"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261226de98038",
@@ -981,13 +982,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
-        "mHNuy-ShUJI": {
-            "id": "mHNuy-ShUJI",
-            "title": "QuizKnock9人で朝からそれ正解！【#44】",
-            "link": "https://youtu.be/mHNuy-ShUJI"
         }
     }
 }
