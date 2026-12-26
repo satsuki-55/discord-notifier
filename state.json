@@ -360,6 +360,7 @@
         "https://www.bbc.co.uk/news/articles/cw200m0pekdro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98389",
         "https://news.web.nhk/newsweb/na/nd-20261227de98365",
         "https://news.web.nhk/newsweb/na/nd-20261227de98336",
         "https://news.web.nhk/newsweb/na/nd-20261227de98338",
@@ -558,10 +559,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96997",
         "https://news.web.nhk/newsweb/na/nd-20261224de96967",
         "https://news.web.nhk/newsweb/na/nd-20261223de96480",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96945",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96827"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96945"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-anker-laptop-charger-pro-battery-life/",
         "https://www.gizmodo.jp/article/apple-hatsuuri-2027-daruma/",
         "https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/",
         "https://www.gizmodo.jp/article/delorean-watch-back-to-the-future/",
@@ -760,8 +761,7 @@
         "https://www.gizmodo.jp/article/2612-xiaomi-cordless-vacuum-4-max/",
         "https://www.gizmodo.jp/article/astro-ninjaman-ex/",
         "https://www.gizmodo.jp/article/2612-cio-car-charger-review/",
-        "https://www.gizmodo.jp/article/2612-swiss-microverdi-electric-micro-suv/",
-        "https://www.gizmodo.jp/article/2612-greenvize-hydrogen-cooking-stove/"
+        "https://www.gizmodo.jp/article/2612-swiss-microverdi-electric-micro-suv/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
