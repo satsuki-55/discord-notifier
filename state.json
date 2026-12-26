@@ -359,6 +359,7 @@
         "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98272",
         "https://news.web.nhk/newsweb/na/nd-20261226de98257",
         "https://news.web.nhk/newsweb/na/nd-20261226de98240",
         "https://news.web.nhk/newsweb/na/nd-20261226de98038",
@@ -557,8 +558,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96627",
         "https://news.web.nhk/newsweb/na/nd-20261224de96851",
         "https://news.web.nhk/newsweb/na/nd-20261224de96857",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96849",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96630"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96849"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/silicon-valley-ai-astrology-trend/",
