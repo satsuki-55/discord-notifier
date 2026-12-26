@@ -156,6 +156,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#0",
         "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1",
         "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#2",
         "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0",
@@ -354,10 +355,10 @@
         "https://www.bbc.co.uk/news/articles/cm200p74pq3eo#0",
         "https://www.bbc.co.uk/news/articles/cqlymmdy7djko#1",
         "https://www.bbc.co.uk/news/articles/cqy00g67lxndo#1",
-        "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o#0",
-        "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#0"
+        "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98240",
         "https://news.web.nhk/newsweb/na/nd-20261226de98038",
         "https://news.web.nhk/newsweb/na/nd-20261226de98196",
         "https://news.web.nhk/newsweb/na/nd-20261226de98176",
@@ -556,8 +557,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96857",
         "https://news.web.nhk/newsweb/na/nd-20261224de96849",
         "https://news.web.nhk/newsweb/na/nd-20261224de96630",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96830",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96824"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96830"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/meanswhile_bungee-cord-holder-review/",
