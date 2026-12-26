@@ -559,6 +559,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96780"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-us-data-centers-by-state-ranking/",
         "https://www.gizmodo.jp/article/2612-meta-muse-sentinel-ai-security/",
         "https://www.gizmodo.jp/article/toto-bath-speaker-system/",
         "https://www.gizmodo.jp/article/2612-zhiyun-fiveray-m60-ultra-rgb-review/",
@@ -757,8 +758,7 @@
         "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
         "https://www.gizmodo.jp/article/2612-kantan-sampler-review/",
         "https://www.gizmodo.jp/article/2612-muse-stock-characters/",
-        "https://www.gizmodo.jp/article/apple-vision-pro-struggles-vr-industry/",
-        "https://www.gizmodo.jp/article/2612-fluxcam-minimal-vision-surveillance-camera/"
+        "https://www.gizmodo.jp/article/apple-vision-pro-struggles-vr-industry/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "fZkqE5qTbLc",
@@ -779,6 +779,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "JgnKqnvx1sw",
         "dwHEV4w-8E0",
         "_JUpdpvVqPw",
         "6GsZd93JGqk",
@@ -973,13 +974,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        }
-    },
-    "youtube_pending:UCuG5vlhQYE5VE-pTTxINi3g": {
-        "JgnKqnvx1sw": {
-            "id": "JgnKqnvx1sw",
-            "title": "QuizKnockと90分集中しよう！【26冬：須貝・東問】",
-            "link": "https://youtu.be/JgnKqnvx1sw"
         }
     },
     "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
