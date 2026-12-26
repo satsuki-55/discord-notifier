@@ -357,6 +357,7 @@
         "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98038",
         "https://news.web.nhk/newsweb/na/nd-20261226de98196",
         "https://news.web.nhk/newsweb/na/nd-20261226de98176",
         "https://news.web.nhk/newsweb/na/nd-20261226de98140",
@@ -555,8 +556,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96849",
         "https://news.web.nhk/newsweb/na/nd-20261224de96630",
         "https://news.web.nhk/newsweb/na/nd-20261224de96830",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96824",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96746"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96824"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/epeios_flow-m900_electric-kettle_review/",
