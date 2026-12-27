@@ -360,6 +360,8 @@
         "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98537",
+        "https://news.web.nhk/newsweb/na/nd-20261227de98542",
         "https://news.web.nhk/newsweb/na/nd-20261227de98440",
         "https://news.web.nhk/newsweb/na/nd-20261227de98430",
         "https://news.web.nhk/newsweb/na/nd-20261226de98304",
@@ -557,9 +559,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96833",
         "https://news.web.nhk/newsweb/na/nd-20261224de96826",
         "https://news.web.nhk/newsweb/na/nd-20261224de97079",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97053",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97040",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97011"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97053"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/chrome_dino-game_real-life-recreation/",
