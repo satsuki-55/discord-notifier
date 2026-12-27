@@ -360,6 +360,7 @@
         "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98588",
         "https://news.web.nhk/newsweb/na/nd-20261227de98478",
         "https://news.web.nhk/newsweb/na/nd-20261227de98562",
         "https://news.web.nhk/newsweb/na/nd-20261227de98548",
@@ -558,8 +559,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97122",
         "https://news.web.nhk/newsweb/na/nd-20261224de96638",
         "https://news.web.nhk/newsweb/na/nd-20261224de97117",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97110",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97112"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97110"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/slow-convex-measure/",
