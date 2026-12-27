@@ -361,6 +361,7 @@
         "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98729",
         "https://news.web.nhk/newsweb/na/nd-20261227de98664",
         "https://news.web.nhk/newsweb/na/nd-20261227de98594",
         "https://news.web.nhk/newsweb/na/nd-20261227de98682",
@@ -559,8 +560,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97212",
         "https://news.web.nhk/newsweb/na/nd-20261224de97213",
         "https://news.web.nhk/newsweb/na/nd-20261224de97208",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97205",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97203"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97205"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-waterless-datacenter-cooling-co2/",
