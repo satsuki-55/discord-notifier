@@ -159,6 +159,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c3y0085rxvlko#0",
+        "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo#0",
         "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#0",
         "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#1",
         "https://www.bbc.co.uk/news/articles/cvrllk3l9598o#3",
@@ -356,9 +358,7 @@
         "https://www.bbc.co.uk/news/articles/c6200j57zdqxo#1",
         "https://www.bbc.co.uk/news/articles/cwm22n3r0575o#0",
         "https://www.bbc.co.uk/news/articles/c9m228j70d4go#0",
-        "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0",
-        "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#0",
-        "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo#1"
+        "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261227de98675",
@@ -563,6 +563,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97176"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/claude_leaks_user_secret_email/",
         "https://www.gizmodo.jp/article/climate-change_adaptation_limits_experts/",
         "https://www.gizmodo.jp/article/modular-left-hand-device/",
         "https://www.gizmodo.jp/article/2612-gameboy-car-engine-tuning/",
@@ -761,8 +762,7 @@
         "https://www.gizmodo.jp/article/2612-indoor-hydroponics-rice-technology/",
         "https://www.gizmodo.jp/article/2612-diy-color-pen-printer/",
         "https://www.gizmodo.jp/article/iphone18pro-oshikatsu-camera-review/",
-        "https://www.gizmodo.jp/article/3coins-spiral-hanger-review/",
-        "https://www.gizmodo.jp/article/2612-fukushima-golf-course-solar-panel-amazon/"
+        "https://www.gizmodo.jp/article/3coins-spiral-hanger-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
