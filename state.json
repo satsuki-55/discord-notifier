@@ -159,6 +159,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o#3",
         "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#0",
         "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo#3",
         "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o#0",
@@ -357,10 +358,10 @@
         "https://www.bbc.co.uk/news/articles/cm200pv5kye5o#1",
         "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro#1",
         "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#1",
-        "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko#0",
-        "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo#0"
+        "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98701",
         "https://news.web.nhk/newsweb/na/nd-20261228de98710",
         "https://news.web.nhk/newsweb/na/nd-20261227de98675",
         "https://news.web.nhk/newsweb/na/nd-20261227de98665",
@@ -559,8 +560,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97195",
         "https://news.web.nhk/newsweb/na/nd-20261224de97196",
         "https://news.web.nhk/newsweb/na/nd-20261224de97187",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97199",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96898"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97199"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nintendo-switch-2-vs-ps4-image-quality/",
