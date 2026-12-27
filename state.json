@@ -361,6 +361,7 @@
         "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98575",
         "https://news.web.nhk/newsweb/na/nd-20261227de98490",
         "https://news.web.nhk/newsweb/na/nd-20261227de98483",
         "https://news.web.nhk/newsweb/na/nd-20261227de98617",
@@ -559,10 +560,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97137",
         "https://news.web.nhk/newsweb/na/nd-20261224de97134",
         "https://news.web.nhk/newsweb/na/nd-20261224de96890",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97131",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97139"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97131"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/modular-left-hand-device/",
         "https://www.gizmodo.jp/article/2612-gameboy-car-engine-tuning/",
         "https://www.gizmodo.jp/article/binance-hack-north-korea-fake-interview/",
         "https://www.gizmodo.jp/article/dungeon-torch-sensor-light/",
@@ -761,8 +762,7 @@
         "https://www.gizmodo.jp/article/iphone18pro-oshikatsu-camera-review/",
         "https://www.gizmodo.jp/article/3coins-spiral-hanger-review/",
         "https://www.gizmodo.jp/article/2612-fukushima-golf-course-solar-panel-amazon/",
-        "https://www.gizmodo.jp/article/2612-dots-ai-learning-email-privacy/",
-        "https://www.gizmodo.jp/article/2612-chatgpt-iphone-integration/"
+        "https://www.gizmodo.jp/article/2612-dots-ai-learning-email-privacy/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
