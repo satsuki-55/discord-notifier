@@ -361,6 +361,7 @@
         "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98586",
         "https://news.web.nhk/newsweb/na/nd-20261227de98575",
         "https://news.web.nhk/newsweb/na/nd-20261227de98490",
         "https://news.web.nhk/newsweb/na/nd-20261227de98483",
@@ -559,8 +560,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97176",
         "https://news.web.nhk/newsweb/na/nd-20261224de97137",
         "https://news.web.nhk/newsweb/na/nd-20261224de97134",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96890",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97131"
+        "https://news.web.nhk/newsweb/na/nd-20261224de96890"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/modular-left-hand-device/",
