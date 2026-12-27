@@ -159,6 +159,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#0",
+        "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#1",
         "https://www.bbc.co.uk/news/articles/cvrllk3l9598o#3",
         "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo#1",
         "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o#2",
@@ -356,11 +358,10 @@
         "https://www.bbc.co.uk/news/articles/c9m228j70d4go#0",
         "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0",
         "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#0",
-        "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo#1",
-        "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o#0",
-        "https://www.bbc.co.uk/programmes/p0pvtx80#0"
+        "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98000",
         "https://news.web.nhk/newsweb/na/nd-20261227de98586",
         "https://news.web.nhk/newsweb/na/nd-20261227de98575",
         "https://news.web.nhk/newsweb/na/nd-20261227de98490",
@@ -559,8 +560,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de96898",
         "https://news.web.nhk/newsweb/na/nd-20261224de97176",
         "https://news.web.nhk/newsweb/na/nd-20261224de97137",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97134",
-        "https://news.web.nhk/newsweb/na/nd-20261224de96890"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97134"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/climate-change_adaptation_limits_experts/",
