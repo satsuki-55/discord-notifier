@@ -365,6 +365,9 @@
         "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99152",
+        "https://news.web.nhk/newsweb/na/nd-20261229de99142",
+        "https://news.web.nhk/newsweb/na/nd-20261228de99121",
         "https://news.web.nhk/newsweb/na/nd-20261229de99143",
         "https://news.web.nhk/newsweb/na/nd-20261228de99130",
         "https://news.web.nhk/newsweb/na/nd-20261228de99129",
@@ -561,10 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97489",
         "https://news.web.nhk/newsweb/na/nd-20261225de97497",
         "https://news.web.nhk/newsweb/na/nd-20261225de97500",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74086",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97397",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97443",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97311"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74086"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-tsmc-kumamoto-kikuyo-fab-report/",
