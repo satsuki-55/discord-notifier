@@ -362,6 +362,7 @@
         "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98884",
         "https://news.web.nhk/newsweb/na/nd-20261111de74089",
         "https://news.web.nhk/newsweb/na/nd-20261228de98860",
         "https://news.web.nhk/newsweb/na/nd-20261227de98438",
@@ -560,8 +561,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97163",
         "https://news.web.nhk/newsweb/na/nd-20261225de97245",
         "https://news.web.nhk/newsweb/na/nd-20261225de97250",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97246",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97220"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97246"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-japan-limited-powerbook-170-auction/",
