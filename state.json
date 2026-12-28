@@ -160,6 +160,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/cm5yyx78dqego#0",
+        "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0",
+        "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo#1",
         "https://www.bbc.co.uk/news/articles/cv5yyewknr3go#1",
         "https://www.bbc.co.uk/news/articles/c6n88g99jy72o#0",
         "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro#0",
@@ -356,12 +359,10 @@
         "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o#0",
         "https://www.bbc.co.uk/news/articles/cmkggzp653n9o#1",
         "https://www.bbc.co.uk/news/articles/cmkggzp653n9o#0",
-        "https://www.bbc.co.uk/news/articles/c96228krg7leo#0",
-        "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#0",
-        "https://www.bbc.co.uk/news/videos/cm5yyx78dqego#0",
-        "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0"
+        "https://www.bbc.co.uk/news/articles/c96228krg7leo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98995",
         "https://news.web.nhk/newsweb/na/nd-20261228de98999",
         "https://news.web.nhk/newsweb/na/nd-20261228de98967",
         "https://news.web.nhk/newsweb/na/nd-20261228de98990",
@@ -560,8 +561,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97288",
         "https://news.web.nhk/newsweb/na/nd-20261225de97287",
         "https://news.web.nhk/newsweb/na/nd-20261225de97284",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97285",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97283"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97285"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-bitplay-gizmart-gadget-gear-cd1/",
@@ -990,6 +990,11 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
+        },
+        "tHPDTI6_uBk": {
+            "id": "tHPDTI6_uBk",
+            "title": "靴下は何故片方だけなくなるのか",
+            "link": "https://youtu.be/tHPDTI6_uBk"
         }
     },
     "youtube_pending:UCjJmYy279ehSYSwR1A3fXtA": {
