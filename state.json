@@ -361,6 +361,8 @@
         "https://www.bbc.co.uk/news/articles/cq5yy013x02jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98845",
+        "https://news.web.nhk/newsweb/na/nd-20261228de98850",
         "https://news.web.nhk/newsweb/na/nd-20261228de98840",
         "https://news.web.nhk/newsweb/na/nd-20261228de98745",
         "https://news.web.nhk/newsweb/na/nd-20261228de98767",
@@ -558,9 +560,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97220",
         "https://news.web.nhk/newsweb/na/nd-20261225de97244",
         "https://news.web.nhk/newsweb/na/nd-20261224de97242",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97241",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97225",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97235"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97241"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-urbanista-san-francisco-review/",
