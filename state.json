@@ -361,6 +361,7 @@
         "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98767",
         "https://news.web.nhk/newsweb/na/nd-20261228de98746",
         "https://news.web.nhk/newsweb/na/nd-20261228de98735",
         "https://news.web.nhk/newsweb/na/nd-20261228de98730",
@@ -559,8 +560,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97225",
         "https://news.web.nhk/newsweb/na/nd-20261224de97235",
         "https://news.web.nhk/newsweb/na/nd-20261224de97232",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97221",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97159"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97221"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-3coins-silicone-umbrella-holder/",
