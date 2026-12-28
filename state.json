@@ -361,6 +361,7 @@
         "https://www.bbc.co.uk/news/videos/c37004k7zk2ro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98438",
         "https://news.web.nhk/newsweb/na/nd-20261228de98845",
         "https://news.web.nhk/newsweb/na/nd-20261228de98850",
         "https://news.web.nhk/newsweb/na/nd-20261228de98840",
@@ -559,10 +560,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97246",
         "https://news.web.nhk/newsweb/na/nd-20261224de97220",
         "https://news.web.nhk/newsweb/na/nd-20261225de97244",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97242",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97241"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97242"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/instaxpal2-fujifilm-review/",
         "https://www.gizmodo.jp/article/2612-urbanista-san-francisco-review/",
         "https://www.gizmodo.jp/article/2612-apple-watch-alternatives-features-open/",
         "https://www.gizmodo.jp/article/2612-casio-f91ws-review-plasticlove/",
@@ -761,8 +762,7 @@
         "https://www.gizmodo.jp/article/2612-elecom-semi-solid-mobile-battery/",
         "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/",
         "https://www.gizmodo.jp/article/7f1e72c9-9346-4007-bd5c-1f7628cd36d2/",
-        "https://www.gizmodo.jp/article/astronomers-watch-a-giant-dying-star-devour-its-smaller-companion/",
-        "https://www.gizmodo.jp/article/michelin-chef-physical-ai-robot/"
+        "https://www.gizmodo.jp/article/astronomers-watch-a-giant-dying-star-devour-its-smaller-companion/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
