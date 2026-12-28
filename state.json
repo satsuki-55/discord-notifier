@@ -364,6 +364,8 @@
         "https://www.bbc.co.uk/news/articles/c6n839e57d0no#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de99071",
+        "https://news.web.nhk/newsweb/na/nd-20261228de98877",
         "https://news.web.nhk/newsweb/na/nd-20261228de99060",
         "https://news.web.nhk/newsweb/na/nd-20261111de74088",
         "https://news.web.nhk/newsweb/na/nd-20261111de74087",
@@ -561,9 +563,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97312",
         "https://news.web.nhk/newsweb/na/nd-20261225de97315",
         "https://news.web.nhk/newsweb/na/nd-20261225de97266",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97272",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97273",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97288"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97272"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-ac-chemical-high-performance-sponge/",
