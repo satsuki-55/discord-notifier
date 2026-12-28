@@ -361,6 +361,7 @@
         "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98730",
         "https://news.web.nhk/newsweb/na/nd-20261210de89519",
         "https://news.web.nhk/newsweb/na/nd-20261228de98720",
         "https://news.web.nhk/newsweb/na/nd-20261228de98712",
@@ -559,8 +560,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97221",
         "https://news.web.nhk/newsweb/na/nd-20261224de97159",
         "https://news.web.nhk/newsweb/na/nd-20261224de97215",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97175",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97211"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97175"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center/",
