@@ -159,6 +159,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo#1",
         "https://www.bbc.co.uk/news/articles/crpddvjpyx50o#1",
         "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo#1",
         "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo#0",
@@ -357,10 +358,10 @@
         "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#0",
         "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#1",
         "https://www.bbc.co.uk/news/videos/c37004k7zk2ro#1",
-        "https://www.bbc.co.uk/news/articles/cq5yy013x02jo#1",
-        "https://www.bbc.co.uk/weather/articles/c6eqqngr533po#1"
+        "https://www.bbc.co.uk/news/articles/cq5yy013x02jo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98840",
         "https://news.web.nhk/newsweb/na/nd-20261228de98745",
         "https://news.web.nhk/newsweb/na/nd-20261228de98767",
         "https://news.web.nhk/newsweb/na/nd-20261228de98746",
@@ -559,10 +560,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97242",
         "https://news.web.nhk/newsweb/na/nd-20261224de97241",
         "https://news.web.nhk/newsweb/na/nd-20261224de97225",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97235",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97232"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97235"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-apple-watch-alternatives-features-open/",
         "https://www.gizmodo.jp/article/2612-casio-f91ws-review-plasticlove/",
         "https://www.gizmodo.jp/article/camp-snap-110d/",
         "https://www.gizmodo.jp/article/2612-gameboy-lossless-audio-anyway/",
@@ -761,8 +762,7 @@
         "https://www.gizmodo.jp/article/7f1e72c9-9346-4007-bd5c-1f7628cd36d2/",
         "https://www.gizmodo.jp/article/astronomers-watch-a-giant-dying-star-devour-its-smaller-companion/",
         "https://www.gizmodo.jp/article/michelin-chef-physical-ai-robot/",
-        "https://www.gizmodo.jp/article/best-tech-gifts-2026/",
-        "https://www.gizmodo.jp/article/keyboard-keychain-toy-camera/"
+        "https://www.gizmodo.jp/article/best-tech-gifts-2026/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
