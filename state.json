@@ -361,6 +361,7 @@
         "https://www.bbc.co.uk/weather/articles/c6eqqngr533po#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98745",
         "https://news.web.nhk/newsweb/na/nd-20261228de98767",
         "https://news.web.nhk/newsweb/na/nd-20261228de98746",
         "https://news.web.nhk/newsweb/na/nd-20261228de98735",
@@ -559,10 +560,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261224de97241",
         "https://news.web.nhk/newsweb/na/nd-20261224de97225",
         "https://news.web.nhk/newsweb/na/nd-20261224de97235",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97232",
-        "https://news.web.nhk/newsweb/na/nd-20261224de97221"
+        "https://news.web.nhk/newsweb/na/nd-20261224de97232"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-casio-f91ws-review-plasticlove/",
         "https://www.gizmodo.jp/article/camp-snap-110d/",
         "https://www.gizmodo.jp/article/2612-gameboy-lossless-audio-anyway/",
         "https://www.gizmodo.jp/article/2612-3coins-silicone-umbrella-holder/",
@@ -761,8 +762,7 @@
         "https://www.gizmodo.jp/article/astronomers-watch-a-giant-dying-star-devour-its-smaller-companion/",
         "https://www.gizmodo.jp/article/michelin-chef-physical-ai-robot/",
         "https://www.gizmodo.jp/article/best-tech-gifts-2026/",
-        "https://www.gizmodo.jp/article/keyboard-keychain-toy-camera/",
-        "https://www.gizmodo.jp/article/2612-tecno-future-lens-2026-turret-camera/"
+        "https://www.gizmodo.jp/article/keyboard-keychain-toy-camera/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
