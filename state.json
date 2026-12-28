@@ -362,6 +362,7 @@
         "https://www.bbc.co.uk/news/articles/cmd77n2q87qno#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98953",
         "https://news.web.nhk/newsweb/na/nd-20261228de98928",
         "https://news.web.nhk/newsweb/na/nd-20261228de98912",
         "https://news.web.nhk/newsweb/na/nd-20261228de98907",
@@ -560,8 +561,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261219de94222",
         "https://news.web.nhk/newsweb/na/nd-20261225de97251",
         "https://news.web.nhk/newsweb/na/nd-20261225de97270",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97260",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97243"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97260"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-bitplay-gizmart-gadget-gear-cd1/",
