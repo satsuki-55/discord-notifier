@@ -163,6 +163,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo#0",
         "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o#1",
         "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo#0",
         "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo#1",
@@ -361,10 +362,10 @@
         "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
         "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#0",
         "https://www.bbc.co.uk/news/articles/c35yydj582kvo#1",
-        "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo#1",
-        "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo#2"
+        "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99246",
         "https://news.web.nhk/newsweb/na/nd-20261229de99231",
         "https://news.web.nhk/newsweb/na/nd-20261229de99230",
         "https://news.web.nhk/newsweb/na/nd-20261229de99225",
@@ -563,10 +564,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97683",
         "https://news.web.nhk/newsweb/na/nd-20261225de97687",
         "https://news.web.nhk/newsweb/na/nd-20261225de97637",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97517",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97648"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97517"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-what-happens-falling-into-black-hole-nasa/",
         "https://www.gizmodo.jp/article/moft-o-snap-phone-stand-2nd-gen/",
         "https://www.gizmodo.jp/article/iphone-duo-2-camera-rumor/",
         "https://www.gizmodo.jp/article/2612-yamasaki-jitsugyo-drain-net-holder/",
@@ -765,8 +766,7 @@
         "https://www.gizmodo.jp/article/an-openai-model-asked-to-be-punished-for-doing-a-bad-job/",
         "https://www.gizmodo.jp/article/2612-kodiak-ikea-driverless-truck/",
         "https://www.gizmodo.jp/article/2612-window-curtain-gap-solution/",
-        "https://www.gizmodo.jp/article/dire-wolf_revival_colossal/",
-        "https://www.gizmodo.jp/article/2612-iwo-jima-volcano-disappears/"
+        "https://www.gizmodo.jp/article/dire-wolf_revival_colossal/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
