@@ -163,6 +163,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo#0",
         "https://www.bbc.co.uk/news/articles/cqy889lv8vgro#0",
         "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o#1",
         "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo#0",
@@ -361,10 +362,10 @@
         "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po#1",
         "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#0",
         "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1",
-        "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#2",
-        "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0"
+        "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99267",
         "https://news.web.nhk/newsweb/na/nd-20261229de99265",
         "https://news.web.nhk/newsweb/na/nd-20261229de99256",
         "https://news.web.nhk/newsweb/na/nd-20261229de99248",
@@ -563,8 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97705",
         "https://news.web.nhk/newsweb/na/nd-20261214de91184",
         "https://news.web.nhk/newsweb/na/nd-20261225de97765",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97724",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97681"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97724"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-muse-mercari-listing/",
