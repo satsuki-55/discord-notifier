@@ -365,6 +365,7 @@
         "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99265",
         "https://news.web.nhk/newsweb/na/nd-20261229de99256",
         "https://news.web.nhk/newsweb/na/nd-20261229de99248",
         "https://news.web.nhk/newsweb/na/nd-20261229de99249",
@@ -563,8 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261214de91184",
         "https://news.web.nhk/newsweb/na/nd-20261225de97765",
         "https://news.web.nhk/newsweb/na/nd-20261225de97724",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97681",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97683"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97681"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-muse-mercari-listing/",
