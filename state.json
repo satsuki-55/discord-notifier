@@ -365,6 +365,8 @@
         "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99175",
+        "https://news.web.nhk/newsweb/na/nd-20261229de99168",
         "https://news.web.nhk/newsweb/na/nd-20261224de96889",
         "https://news.web.nhk/newsweb/na/nd-20261228de99111",
         "https://news.web.nhk/newsweb/na/nd-20261229de99145",
@@ -562,9 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97577",
         "https://news.web.nhk/newsweb/na/nd-20261225de97572",
         "https://news.web.nhk/newsweb/na/nd-20261225de97564",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97538",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97513",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97531"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97538"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-macintosh-classic-roof-2-years-durability/",
