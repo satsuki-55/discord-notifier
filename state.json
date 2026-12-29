@@ -163,6 +163,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o#1",
         "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o#1",
         "https://www.bbc.co.uk/news/articles/c9m223jg817po#1",
         "https://www.bbc.co.uk/news/articles/cqn00l7z008zo#1",
@@ -361,8 +362,7 @@
         "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o#2",
         "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo#0",
         "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo#1",
-        "https://www.bbc.co.uk/news/articles/cmgll2pn877eo#2",
-        "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o#2"
+        "https://www.bbc.co.uk/news/articles/cmgll2pn877eo#2"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261229de99228",
@@ -1006,6 +1006,13 @@
             "id": "PzSuGnNoGso",
             "title": "【メン限】魔神任務ラストバトルの感想を話します。",
             "link": "https://youtu.be/PzSuGnNoGso"
+        }
+    },
+    "youtube_pending:UCqfyBJL2SvZ_QqqrpCjcwSA": {
+        "4gADz0GNfaM": {
+            "id": "4gADz0GNfaM",
+            "title": "レイトン新作をQuizKnock2人が初見プレイ！【レイトン教授と蒸気の新世界】",
+            "link": "https://youtu.be/4gADz0GNfaM"
         }
     }
 }
