@@ -365,6 +365,7 @@
         "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99248",
         "https://news.web.nhk/newsweb/na/nd-20261229de99249",
         "https://news.web.nhk/newsweb/na/nd-20261229de99246",
         "https://news.web.nhk/newsweb/na/nd-20261229de99231",
@@ -563,8 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97724",
         "https://news.web.nhk/newsweb/na/nd-20261225de97681",
         "https://news.web.nhk/newsweb/na/nd-20261225de97683",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97687",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97637"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97687"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-what-happens-falling-into-black-hole-nasa/",
