@@ -568,6 +568,8 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97797"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-amazon-iphone-air-sale/",
+        "https://www.gizmodo.jp/article/2612-hp-omnibook-5-review/",
         "https://www.gizmodo.jp/article/tochou-ai-robot-guide/",
         "https://www.gizmodo.jp/article/2612-muse-mercari-listing/",
         "https://www.gizmodo.jp/article/2612-what-happens-falling-into-black-hole-nasa/",
@@ -765,9 +767,7 @@
         "https://www.gizmodo.jp/article/2612-meta-muse-network/",
         "https://www.gizmodo.jp/article/thinkpad-trackpoint-ted-selker-ai-learning-techgala2026/",
         "https://www.gizmodo.jp/article/2612-iphone-duo-face-unlock-review/",
-        "https://www.gizmodo.jp/article/2612-us-ai-data-center-tax/",
-        "https://www.gizmodo.jp/article/an-openai-model-asked-to-be-punished-for-doing-a-bad-job/",
-        "https://www.gizmodo.jp/article/2612-kodiak-ikea-driverless-truck/"
+        "https://www.gizmodo.jp/article/2612-us-ai-data-center-tax/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
@@ -954,6 +954,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "gAghFlcyQwQ",
         "5mRaY2UtsgU",
         "tHPDTI6_uBk",
         "7CvjMobrzOA",
