@@ -365,6 +365,7 @@
         "https://www.bbc.co.uk/news/articles/cqy778zkn448o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99210",
         "https://news.web.nhk/newsweb/na/nd-20261229de99202",
         "https://news.web.nhk/newsweb/na/nd-20261229de99183",
         "https://news.web.nhk/newsweb/na/nd-20261229de99179",
@@ -563,8 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97570",
         "https://news.web.nhk/newsweb/na/nd-20261225de97604",
         "https://news.web.nhk/newsweb/na/nd-20261225de97581",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97573",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97566"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97573"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/calo_app_review/",
