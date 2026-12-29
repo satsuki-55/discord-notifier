@@ -163,6 +163,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o#1",
         "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo#0",
         "https://www.bbc.co.uk/news/articles/cqy889lv8vgro#0",
         "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o#1",
@@ -361,10 +362,10 @@
         "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#1",
         "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po#1",
         "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#0",
-        "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1",
-        "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#2"
+        "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99277",
         "https://news.web.nhk/newsweb/na/nd-20261229de99267",
         "https://news.web.nhk/newsweb/na/nd-20261229de99265",
         "https://news.web.nhk/newsweb/na/nd-20261229de99256",
@@ -563,8 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97670",
         "https://news.web.nhk/newsweb/na/nd-20261225de97705",
         "https://news.web.nhk/newsweb/na/nd-20261214de91184",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97765",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97724"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97765"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-muse-mercari-listing/",
@@ -914,6 +914,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "nX4miDPks3s",
         "inOmgERm0B8",
         "cT_bOSv7hWc",
         "5POnovscw44",
@@ -952,6 +953,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "5mRaY2UtsgU",
         "tHPDTI6_uBk",
         "7CvjMobrzOA",
         "ZczCbVtSfpU",
@@ -1015,13 +1017,6 @@
             "id": "4gADz0GNfaM",
             "title": "レイトン新作をQuizKnock2人が初見プレイ！【レイトン教授と蒸気の新世界】",
             "link": "https://youtu.be/4gADz0GNfaM"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "nX4miDPks3s": {
-            "id": "nX4miDPks3s",
-            "title": "日本が舞台のジュマンジ",
-            "link": "https://youtu.be/nX4miDPks3s"
         }
     }
 }
