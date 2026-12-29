@@ -367,6 +367,7 @@
         "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99338",
         "https://news.web.nhk/newsweb/na/nd-20261229de99318",
         "https://news.web.nhk/newsweb/na/nd-20261229de99313",
         "https://news.web.nhk/newsweb/na/nd-20261229de99311",
@@ -565,8 +566,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97813",
         "https://news.web.nhk/newsweb/na/nd-20261225de97816",
         "https://news.web.nhk/newsweb/na/nd-20261225de97653",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97738",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97508"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97738"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-google-back-button-hijacking-penalty/",
