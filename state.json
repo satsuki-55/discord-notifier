@@ -165,6 +165,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo#0",
         "https://www.bbc.co.uk/news/articles/cm200p74pq3eo#0",
         "https://www.bbc.co.uk/news/articles/cvy00939y8ydo#0",
         "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo#0",
@@ -363,10 +364,10 @@
         "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o#1",
         "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o#1",
         "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#0",
-        "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo#0",
-        "https://www.bbc.co.uk/news/articles/cvy00939y8ydo#1"
+        "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99311",
         "https://news.web.nhk/newsweb/na/nd-20261229de99304",
         "https://news.web.nhk/newsweb/na/nd-20261229de99288",
         "https://news.web.nhk/newsweb/na/nd-20261229de99290",
@@ -565,8 +566,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97738",
         "https://news.web.nhk/newsweb/na/nd-20261225de97508",
         "https://news.web.nhk/newsweb/na/nd-20261225de97442",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97817",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97523"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97817"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ulanzi_f16r_mini-strobe_review/",
