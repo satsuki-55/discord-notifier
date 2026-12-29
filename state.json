@@ -365,6 +365,7 @@
         "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99268",
         "https://news.web.nhk/newsweb/na/nd-20261229de99277",
         "https://news.web.nhk/newsweb/na/nd-20261229de99267",
         "https://news.web.nhk/newsweb/na/nd-20261229de99265",
@@ -563,10 +564,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97668",
         "https://news.web.nhk/newsweb/na/nd-20261225de97670",
         "https://news.web.nhk/newsweb/na/nd-20261225de97705",
-        "https://news.web.nhk/newsweb/na/nd-20261214de91184",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97765"
+        "https://news.web.nhk/newsweb/na/nd-20261214de91184"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/tochou-ai-robot-guide/",
         "https://www.gizmodo.jp/article/2612-muse-mercari-listing/",
         "https://www.gizmodo.jp/article/2612-what-happens-falling-into-black-hole-nasa/",
         "https://www.gizmodo.jp/article/moft-o-snap-phone-stand-2nd-gen/",
@@ -765,8 +766,7 @@
         "https://www.gizmodo.jp/article/2612-iphone-duo-face-unlock-review/",
         "https://www.gizmodo.jp/article/2612-us-ai-data-center-tax/",
         "https://www.gizmodo.jp/article/an-openai-model-asked-to-be-punished-for-doing-a-bad-job/",
-        "https://www.gizmodo.jp/article/2612-kodiak-ikea-driverless-truck/",
-        "https://www.gizmodo.jp/article/2612-window-curtain-gap-solution/"
+        "https://www.gizmodo.jp/article/2612-kodiak-ikea-driverless-truck/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
