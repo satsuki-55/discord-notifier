@@ -365,6 +365,7 @@
         "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99174",
         "https://news.web.nhk/newsweb/na/nd-20261229de99175",
         "https://news.web.nhk/newsweb/na/nd-20261229de99168",
         "https://news.web.nhk/newsweb/na/nd-20261224de96889",
@@ -563,10 +564,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97588",
         "https://news.web.nhk/newsweb/na/nd-20261225de97577",
         "https://news.web.nhk/newsweb/na/nd-20261225de97572",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97564",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97538"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97564"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/3days-left-orca-echo-normal-profile/",
         "https://www.gizmodo.jp/article/2612-macintosh-classic-roof-2-years-durability/",
         "https://www.gizmodo.jp/article/2612-google-conversational-ads-ai-search/",
         "https://www.gizmodo.jp/article/2612-tsmc-kumamoto-kikuyo-fab-report/",
@@ -765,8 +766,7 @@
         "https://www.gizmodo.jp/article/2612-hanes-thermal-t-review/",
         "https://www.gizmodo.jp/article/nitori-soundbar-sbr-31/",
         "https://www.gizmodo.jp/article/2612-ai-water-heater-gpu/",
-        "https://www.gizmodo.jp/article/2612-meta-project-vellum-book-scanning-ai/",
-        "https://www.gizmodo.jp/article/2612-warren-buffett-son-peter-memories-vnb/"
+        "https://www.gizmodo.jp/article/2612-meta-project-vellum-book-scanning-ai/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
