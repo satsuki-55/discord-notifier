@@ -365,6 +365,7 @@
         "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99225",
         "https://news.web.nhk/newsweb/na/nd-20261229de99228",
         "https://news.web.nhk/newsweb/na/nd-20261229de99212",
         "https://news.web.nhk/newsweb/na/nd-20261225de97566",
@@ -563,8 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97517",
         "https://news.web.nhk/newsweb/na/nd-20261225de97648",
         "https://news.web.nhk/newsweb/na/nd-20261225de97628",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97630",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97570"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97630"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-apple-startup-office-3d-virtual-tour/",
