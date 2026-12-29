@@ -365,6 +365,7 @@
         "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99160",
         "https://news.web.nhk/newsweb/na/nd-20261229de99174",
         "https://news.web.nhk/newsweb/na/nd-20261229de99175",
         "https://news.web.nhk/newsweb/na/nd-20261229de99168",
@@ -563,8 +564,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97566",
         "https://news.web.nhk/newsweb/na/nd-20261225de97588",
         "https://news.web.nhk/newsweb/na/nd-20261225de97577",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97572",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97564"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97572"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/3days-left-orca-echo-normal-profile/",
