@@ -1,5 +1,6 @@
 {
     "youtube:UCQ_MqAw18jFTlBB-f8BP7dw": [
+        "OiIsYQSwoYs",
         "KXtrAoaNY2U",
         "bLyFpQMyCTQ",
         "gm9CZArreIo",
@@ -168,6 +169,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o#1",
         "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o#1",
         "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego#1",
         "https://www.bbc.co.uk/news/articles/cqkggzx1818ro#0",
@@ -366,10 +368,10 @@
         "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#0",
         "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo#0",
         "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo#1",
-        "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo#3",
-        "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#3"
+        "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo#3"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99487",
         "https://news.web.nhk/newsweb/na/nd-20261230de99523",
         "https://news.web.nhk/newsweb/na/nd-20261230de99401",
         "https://news.web.nhk/newsweb/na/nd-20261230de99495",
@@ -568,8 +570,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97903",
         "https://news.web.nhk/newsweb/na/nd-20261225de97911",
         "https://news.web.nhk/newsweb/na/nd-20261225de97894",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97922",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97912"
+        "https://news.web.nhk/newsweb/na/nd-20261226de97922"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-final-porta-review/",
@@ -961,6 +962,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "NnvQn6nWAK4",
         "FCMH0uavOB8",
         "gAghFlcyQwQ",
         "5mRaY2UtsgU",
@@ -1013,11 +1015,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        },
-        "NnvQn6nWAK4": {
-            "id": "NnvQn6nWAK4",
-            "title": "ネリケシ魔導店",
-            "link": "https://youtu.be/NnvQn6nWAK4"
         }
     },
     "youtube_pending:UCjJmYy279ehSYSwR1A3fXtA": {
@@ -1032,13 +1029,6 @@
             "id": "4gADz0GNfaM",
             "title": "レイトン新作をQuizKnock2人が初見プレイ！【レイトン教授と蒸気の新世界】",
             "link": "https://youtu.be/4gADz0GNfaM"
-        }
-    },
-    "youtube_pending:UCQ_MqAw18jFTlBB-f8BP7dw": {
-        "OiIsYQSwoYs": {
-            "id": "OiIsYQSwoYs",
-            "title": "何の計算過程？✒️ #Shorts",
-            "link": "https://youtu.be/OiIsYQSwoYs"
         }
     }
 }
