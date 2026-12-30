@@ -368,6 +368,7 @@
         "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99404",
         "https://news.web.nhk/newsweb/na/nd-20261230de99407",
         "https://news.web.nhk/newsweb/na/nd-20261230de99378",
         "https://news.web.nhk/newsweb/na/nd-20261230de99398",
@@ -566,8 +567,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97889",
         "https://news.web.nhk/newsweb/na/nd-20261225de97885",
         "https://news.web.nhk/newsweb/na/nd-20261225de97893",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97890",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97748"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97890"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-octa-fleece-wrist-gaiter-review/",
