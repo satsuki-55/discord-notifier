@@ -368,6 +368,7 @@
         "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99451",
         "https://news.web.nhk/newsweb/na/nd-20261230de99442",
         "https://news.web.nhk/newsweb/na/nd-20261230de99440",
         "https://news.web.nhk/newsweb/na/nd-20261230de99439",
@@ -566,10 +567,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de97932",
         "https://news.web.nhk/newsweb/na/nd-20261225de97913",
         "https://news.web.nhk/newsweb/na/nd-20261225de97916",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97917"
+        "https://news.web.nhk/newsweb/na/nd-20261226de97918"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/freee-accounting-muse-integration/",
         "https://www.gizmodo.jp/article/ps3-boomerang-controller-diy/",
         "https://www.gizmodo.jp/article/2612-us-cyber-command-network-breach/",
         "https://www.gizmodo.jp/article/2612-surface-laptop-ultra-review/",
@@ -768,8 +769,7 @@
         "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/",
         "https://www.gizmodo.jp/article/2612-texas-ai-data-centers-ercot-audit-ownership-customers-xsh/",
         "https://www.gizmodo.jp/article/2612-p-touch-cube-food-loss/",
-        "https://www.gizmodo.jp/article/2612-newmo-autonomous-driving-instructor-osaka-jobs/",
-        "https://www.gizmodo.jp/article/2612-gta6-ps2-emulator-mod/"
+        "https://www.gizmodo.jp/article/2612-newmo-autonomous-driving-instructor-osaka-jobs/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
