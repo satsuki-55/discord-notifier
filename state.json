@@ -371,6 +371,7 @@
         "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99549",
         "https://news.web.nhk/newsweb/na/nd-20261111de74091",
         "https://news.web.nhk/newsweb/na/nd-20261111de74090",
         "https://news.web.nhk/newsweb/na/nd-20261230de99543",
@@ -569,8 +570,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de98011",
         "https://news.web.nhk/newsweb/na/nd-20261226de97940",
         "https://news.web.nhk/newsweb/na/nd-20261225de97603",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97945",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97921"
+        "https://news.web.nhk/newsweb/na/nd-20261226de97945"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nothing-ear-open-review/",
