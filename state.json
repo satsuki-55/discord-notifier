@@ -369,6 +369,7 @@
         "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99401",
         "https://news.web.nhk/newsweb/na/nd-20261230de99495",
         "https://news.web.nhk/newsweb/na/nd-20261230de99409",
         "https://news.web.nhk/newsweb/na/nd-20261230de99457",
@@ -567,10 +568,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97894",
         "https://news.web.nhk/newsweb/na/nd-20261226de97922",
         "https://news.web.nhk/newsweb/na/nd-20261225de97912",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97936",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97937"
+        "https://news.web.nhk/newsweb/na/nd-20261226de97936"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-tsukuba-astronaut-trainer-jobs/",
         "https://www.gizmodo.jp/article/bose-wired-earphones-review/",
         "https://www.gizmodo.jp/article/2612-pixel-useful-features/",
         "https://www.gizmodo.jp/article/2612-keychron-b1-max-dial-keyboard/",
@@ -769,8 +770,7 @@
         "https://www.gizmodo.jp/article/boox-picco-review/",
         "https://www.gizmodo.jp/article/2612-ugreen-nexode-pro-160w-charger/",
         "https://www.gizmodo.jp/article/2612-diy-anemometer-blower-test/",
-        "https://www.gizmodo.jp/article/2612-daiso-hanger-stopper-review/",
-        "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/"
+        "https://www.gizmodo.jp/article/2612-daiso-hanger-stopper-review/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
