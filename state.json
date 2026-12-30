@@ -371,6 +371,8 @@
         "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74091",
+        "https://news.web.nhk/newsweb/na/nd-20261111de74090",
         "https://news.web.nhk/newsweb/na/nd-20261230de99543",
         "https://news.web.nhk/newsweb/na/nd-20261230de99514",
         "https://news.web.nhk/newsweb/na/nd-20261230de99487",
@@ -568,9 +570,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de97940",
         "https://news.web.nhk/newsweb/na/nd-20261225de97603",
         "https://news.web.nhk/newsweb/na/nd-20261226de97945",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97921",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97903",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97911"
+        "https://news.web.nhk/newsweb/na/nd-20261226de97921"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-nothing-ear-open-review/",
@@ -794,6 +794,7 @@
         "Ih1O3vIgcmA"
     ],
     "youtube:UCuG5vlhQYE5VE-pTTxINi3g": [
+        "EF8Yx8sIbeU",
         "_xWSD27ualM",
         "5uNx9O8QPTo",
         "7UyWl2Hqh7U",
