@@ -368,6 +368,7 @@
         "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99418",
         "https://news.web.nhk/newsweb/na/nd-20261230de99429",
         "https://news.web.nhk/newsweb/na/nd-20261230de99404",
         "https://news.web.nhk/newsweb/na/nd-20261230de99407",
@@ -566,8 +567,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97902",
         "https://news.web.nhk/newsweb/na/nd-20261225de97886",
         "https://news.web.nhk/newsweb/na/nd-20261225de97889",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97885",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97893"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97885"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-surface-laptop-ultra-review/",
