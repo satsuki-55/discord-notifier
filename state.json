@@ -166,6 +166,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#1",
         "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#1",
         "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#0",
         "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o#0",
@@ -364,8 +365,7 @@
         "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko#1",
         "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#1",
         "https://www.bbc.co.uk/programmes/p0pw863m#1",
-        "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o#0",
-        "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#1"
+        "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261230de99429",
@@ -570,6 +570,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97893"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-surface-laptop-ultra-review/",
         "https://www.gizmodo.jp/article/2612-octa-fleece-wrist-gaiter-review/",
         "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/",
         "https://www.gizmodo.jp/article/nike_vomero-plus_review/",
@@ -768,8 +769,7 @@
         "https://www.gizmodo.jp/article/2612-newmo-autonomous-driving-instructor-osaka-jobs/",
         "https://www.gizmodo.jp/article/2612-gta6-ps2-emulator-mod/",
         "https://www.gizmodo.jp/article/2612-nothing-7-models-release-2027/",
-        "https://www.gizmodo.jp/article/2612-samsung-smart-glasses-display-2027/",
-        "https://www.gizmodo.jp/article/2612-toto-portable-washlet-new-model/"
+        "https://www.gizmodo.jp/article/2612-samsung-smart-glasses-display-2027/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
