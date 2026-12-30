@@ -371,6 +371,7 @@
         "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99449",
         "https://news.web.nhk/newsweb/na/nd-20261230de99549",
         "https://news.web.nhk/newsweb/na/nd-20261111de74091",
         "https://news.web.nhk/newsweb/na/nd-20261111de74090",
@@ -569,8 +570,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de98022",
         "https://news.web.nhk/newsweb/na/nd-20261226de98011",
         "https://news.web.nhk/newsweb/na/nd-20261226de97940",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97603",
-        "https://news.web.nhk/newsweb/na/nd-20261226de97945"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97603"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/playstation-portal-gta6-cloud-gaming-review/",
