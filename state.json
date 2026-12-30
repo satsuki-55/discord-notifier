@@ -166,6 +166,9 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#1",
+        "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo#0",
+        "https://www.bbc.co.uk/news/articles/cvy00939y8ydo#1",
         "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo#1",
         "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0",
         "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#0",
@@ -362,12 +365,10 @@
         "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#1",
         "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o#1",
         "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo#0",
-        "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#0",
-        "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
-        "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#1",
-        "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo#0"
+        "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99407",
         "https://news.web.nhk/newsweb/na/nd-20261230de99378",
         "https://news.web.nhk/newsweb/na/nd-20261230de99398",
         "https://news.web.nhk/newsweb/na/nd-20261230de99370",
@@ -566,8 +567,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97885",
         "https://news.web.nhk/newsweb/na/nd-20261225de97893",
         "https://news.web.nhk/newsweb/na/nd-20261225de97890",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97748",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97897"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97748"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-octa-fleece-wrist-gaiter-review/",
