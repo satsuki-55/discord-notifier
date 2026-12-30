@@ -165,6 +165,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cme33450xl04o#0",
+        "https://www.bbc.co.uk/news/articles/cw300l7240gdo#0",
         "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo#1",
         "https://www.bbc.co.uk/news/articles/cm1dd4z990keo#1",
         "https://www.bbc.co.uk/news/articles/crx22gw8891wo#0",
@@ -362,11 +364,10 @@
         "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0",
         "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
         "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#1",
-        "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#1",
-        "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo#2",
-        "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo#2"
+        "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99398",
         "https://news.web.nhk/newsweb/na/nd-20261230de99370",
         "https://news.web.nhk/newsweb/na/nd-20261230de99381",
         "https://news.web.nhk/newsweb/na/nd-20261230de99386",
@@ -565,8 +566,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97890",
         "https://news.web.nhk/newsweb/na/nd-20261225de97748",
         "https://news.web.nhk/newsweb/na/nd-20261225de97897",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97878",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97879"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97878"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/nike_vomero-plus_review/",
