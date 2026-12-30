@@ -372,6 +372,7 @@
         "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99578",
         "https://news.web.nhk/newsweb/na/nd-20261231de99563",
         "https://news.web.nhk/newsweb/na/nd-20261231de99564",
         "https://news.web.nhk/newsweb/na/nd-20261231de99567",
@@ -570,8 +571,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de98196",
         "https://news.web.nhk/newsweb/na/nd-20261226de98176",
         "https://news.web.nhk/newsweb/na/nd-20261226de98140",
-        "https://news.web.nhk/newsweb/na/nd-20261226de98130",
-        "https://news.web.nhk/newsweb/na/nd-20261226de98062"
+        "https://news.web.nhk/newsweb/na/nd-20261226de98130"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-megalodon-roller-coaster-305m/",
