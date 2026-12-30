@@ -368,6 +368,7 @@
         "https://www.bbc.co.uk/programmes/p0pw863m#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99439",
         "https://news.web.nhk/newsweb/na/nd-20261225de97885",
         "https://news.web.nhk/newsweb/na/nd-20261230de99426",
         "https://news.web.nhk/newsweb/na/nd-20261230de99423",
@@ -566,10 +567,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de97918",
         "https://news.web.nhk/newsweb/na/nd-20261225de97917",
         "https://news.web.nhk/newsweb/na/nd-20261225de97901",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97895",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97902"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97895"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/ps3-boomerang-controller-diy/",
         "https://www.gizmodo.jp/article/2612-us-cyber-command-network-breach/",
         "https://www.gizmodo.jp/article/2612-surface-laptop-ultra-review/",
         "https://www.gizmodo.jp/article/2612-octa-fleece-wrist-gaiter-review/",
@@ -768,8 +769,7 @@
         "https://www.gizmodo.jp/article/2612-texas-ai-data-centers-ercot-audit-ownership-customers-xsh/",
         "https://www.gizmodo.jp/article/2612-p-touch-cube-food-loss/",
         "https://www.gizmodo.jp/article/2612-newmo-autonomous-driving-instructor-osaka-jobs/",
-        "https://www.gizmodo.jp/article/2612-gta6-ps2-emulator-mod/",
-        "https://www.gizmodo.jp/article/2612-nothing-7-models-release-2027/"
+        "https://www.gizmodo.jp/article/2612-gta6-ps2-emulator-mod/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "QZ0VzhSmIPs",
