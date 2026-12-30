@@ -367,6 +367,7 @@
         "https://www.bbc.co.uk/news/articles/ckgjj77x61neo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99378",
         "https://news.web.nhk/newsweb/na/nd-20261230de99398",
         "https://news.web.nhk/newsweb/na/nd-20261230de99370",
         "https://news.web.nhk/newsweb/na/nd-20261230de99381",
@@ -565,8 +566,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97893",
         "https://news.web.nhk/newsweb/na/nd-20261225de97890",
         "https://news.web.nhk/newsweb/na/nd-20261225de97748",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97897",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97878"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97897"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/",
