@@ -368,6 +368,7 @@
         "https://www.bbc.co.uk/programmes/p0pw863m#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99440",
         "https://news.web.nhk/newsweb/na/nd-20261230de99439",
         "https://news.web.nhk/newsweb/na/nd-20261225de97885",
         "https://news.web.nhk/newsweb/na/nd-20261230de99426",
@@ -566,8 +567,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97916",
         "https://news.web.nhk/newsweb/na/nd-20261226de97918",
         "https://news.web.nhk/newsweb/na/nd-20261225de97917",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97901",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97895"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97901"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ps3-boomerang-controller-diy/",
