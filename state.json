@@ -166,6 +166,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cw300l7240gdo#1",
         "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#1",
         "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#1",
         "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#0",
@@ -364,10 +365,11 @@
         "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o#2",
         "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko#1",
         "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#1",
-        "https://www.bbc.co.uk/programmes/p0pw863m#1",
-        "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o#0"
+        "https://www.bbc.co.uk/programmes/p0pw863m#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97885",
+        "https://news.web.nhk/newsweb/na/nd-20261230de99426",
         "https://news.web.nhk/newsweb/na/nd-20261230de99423",
         "https://news.web.nhk/newsweb/na/nd-20261230de99418",
         "https://news.web.nhk/newsweb/na/nd-20261230de99429",
@@ -565,9 +567,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261225de97917",
         "https://news.web.nhk/newsweb/na/nd-20261225de97901",
         "https://news.web.nhk/newsweb/na/nd-20261225de97895",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97902",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97886",
-        "https://news.web.nhk/newsweb/na/nd-20261225de97889"
+        "https://news.web.nhk/newsweb/na/nd-20261225de97902"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-us-cyber-command-network-breach/",
