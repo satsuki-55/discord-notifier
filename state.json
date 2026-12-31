@@ -172,6 +172,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cm8e00xw37lno#0",
+        "https://www.bbc.co.uk/news/articles/c39ww88kpjpro#1",
         "https://www.bbc.co.uk/news/articles/c39ww88kpjpro#0",
         "https://www.bbc.co.uk/news/articles/crpddzjznj4yo#1",
         "https://www.bbc.co.uk/news/articles/crpddzjznj4yo#0",
@@ -369,11 +371,10 @@
         "https://www.bbc.co.uk/news/articles/cw0740mk59ydo#0",
         "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo#2",
         "https://www.bbc.co.uk/news/articles/cqy778zkn448o#1",
-        "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo#0",
-        "https://www.bbc.co.uk/news/articles/cqn00l7z008zo#2",
-        "https://www.bbc.co.uk/news/articles/cm8e00xw37lno#0"
+        "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99779",
         "https://news.web.nhk/newsweb/na/nd-20261231de99756",
         "https://news.web.nhk/newsweb/na/nd-20261231de99620",
         "https://news.web.nhk/newsweb/na/nd-20261231de99716",
@@ -572,8 +573,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261227de98430",
         "https://news.web.nhk/newsweb/na/nd-20261226de98304",
         "https://news.web.nhk/newsweb/na/nd-20261227de98371",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98367",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98377"
+        "https://news.web.nhk/newsweb/na/nd-20261227de98367"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/claude-max-best-buy-2026/",
