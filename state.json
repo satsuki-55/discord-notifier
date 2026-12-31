@@ -372,6 +372,7 @@
         "https://www.bbc.co.uk/news/articles/cm755z9y31plo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99628",
         "https://news.web.nhk/newsweb/na/nd-20261231de99638",
         "https://news.web.nhk/newsweb/na/nd-20261231de99622",
         "https://news.web.nhk/newsweb/na/nd-20261231de99619",
@@ -570,8 +571,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261227de98352",
         "https://news.web.nhk/newsweb/na/nd-20261227de98357",
         "https://news.web.nhk/newsweb/na/nd-20261227de98348",
-        "https://news.web.nhk/newsweb/na/nd-20261226de98299",
-        "https://news.web.nhk/newsweb/na/nd-20261226de98310"
+        "https://news.web.nhk/newsweb/na/nd-20261226de98299"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/hydroflask-microhydro-bestbuy-review/",
