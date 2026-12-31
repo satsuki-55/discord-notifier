@@ -374,6 +374,7 @@
         "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99695",
         "https://news.web.nhk/newsweb/na/nd-20261231de99661",
         "https://news.web.nhk/newsweb/na/nd-20261231de99683",
         "https://news.web.nhk/newsweb/na/nd-20261231de99618",
@@ -572,8 +573,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de98270",
         "https://news.web.nhk/newsweb/na/nd-20261227de98389",
         "https://news.web.nhk/newsweb/na/nd-20261227de98365",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98336",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98338"
+        "https://news.web.nhk/newsweb/na/nd-20261227de98336"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/tesla-fsd-railroad-crossing-incident/",
