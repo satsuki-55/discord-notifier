@@ -172,6 +172,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/crpddzjznj4yo#0",
         "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#1",
         "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
         "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo#1",
@@ -370,8 +371,7 @@
         "https://www.bbc.co.uk/news/articles/cqn00l7z008zo#2",
         "https://www.bbc.co.uk/news/articles/cm8e00xw37lno#0",
         "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
-        "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o#2",
-        "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o#1"
+        "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o#2"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261231de99620",
@@ -576,6 +576,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de98270"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/jumping-jacks-gadget-74/",
         "https://www.gizmodo.jp/article/2612-mizuno-moon-shoulder-bag-review/",
         "https://www.gizmodo.jp/article/2612-casio-a1000dn-7jr-review/",
         "https://www.gizmodo.jp/article/2612-ai-defeats-enigma/",
@@ -774,8 +775,7 @@
         "https://www.gizmodo.jp/article/2612-nvidia-leaves-sbti-after-meeting-emissions-goals-early/",
         "https://www.gizmodo.jp/article/2612-aladdin-x-home-hub-poppy/",
         "https://www.gizmodo.jp/article/2612-mit-meridian-gps-free-navigation/",
-        "https://www.gizmodo.jp/article/ps5-reliability-testing/",
-        "https://www.gizmodo.jp/article/2612-brabus-big-boy-1200/"
+        "https://www.gizmodo.jp/article/ps5-reliability-testing/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "USX9bOrhVuY",
@@ -930,6 +930,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "9ZfC8-V-1HM",
         "M7hu0DLMxJ0",
         "nX4miDPks3s",
         "inOmgERm0B8",
@@ -970,6 +971,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "jL2tgJHwXxE",
         "NnvQn6nWAK4",
         "FCMH0uavOB8",
         "gAghFlcyQwQ",
@@ -1037,13 +1039,6 @@
             "id": "4gADz0GNfaM",
             "title": "レイトン新作をQuizKnock2人が初見プレイ！【レイトン教授と蒸気の新世界】",
             "link": "https://youtu.be/4gADz0GNfaM"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "9ZfC8-V-1HM": {
-            "id": "9ZfC8-V-1HM",
-            "title": "なるはやで着きたい人",
-            "link": "https://youtu.be/9ZfC8-V-1HM"
         }
     }
 }
