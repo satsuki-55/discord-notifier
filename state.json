@@ -376,6 +376,7 @@
         "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99806",
         "https://news.web.nhk/newsweb/na/nd-20270101de99825",
         "https://news.web.nhk/newsweb/na/nd-20270101de99829",
         "https://news.web.nhk/newsweb/na/nd-20261231de99720",
@@ -574,8 +575,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261226de98000",
         "https://news.web.nhk/newsweb/na/nd-20261227de98586",
         "https://news.web.nhk/newsweb/na/nd-20261227de98575",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98490",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98483"
+        "https://news.web.nhk/newsweb/na/nd-20261227de98490"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/",
