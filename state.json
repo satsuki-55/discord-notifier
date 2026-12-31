@@ -172,6 +172,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#1",
         "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
         "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo#1",
         "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo#0",
@@ -370,10 +371,10 @@
         "https://www.bbc.co.uk/news/articles/cm8e00xw37lno#0",
         "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
         "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o#2",
-        "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o#1",
-        "https://www.bbc.co.uk/news/articles/c9m223jg817po#2"
+        "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99620",
         "https://news.web.nhk/newsweb/na/nd-20261231de99716",
         "https://news.web.nhk/newsweb/na/nd-20261231de99699",
         "https://news.web.nhk/newsweb/na/nd-20261231de99695",
@@ -572,8 +573,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261227de98371",
         "https://news.web.nhk/newsweb/na/nd-20261227de98367",
         "https://news.web.nhk/newsweb/na/nd-20261227de98377",
-        "https://news.web.nhk/newsweb/na/nd-20261226de98270",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98389"
+        "https://news.web.nhk/newsweb/na/nd-20261226de98270"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-mizuno-moon-shoulder-bag-review/",
