@@ -172,6 +172,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cvj66889373do#0",
         "https://www.bbc.co.uk/news/articles/cw622g3z2mggo#0",
         "https://www.bbc.co.uk/news/articles/cxg55q0zp831o#0",
         "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o#1",
@@ -370,10 +371,10 @@
         "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo#1",
         "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo#1",
         "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o#1",
-        "https://www.bbc.co.uk/news/articles/cm8e00xw37lno#2",
-        "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#2"
+        "https://www.bbc.co.uk/news/articles/cm8e00xw37lno#2"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99797",
         "https://news.web.nhk/newsweb/na/nd-20261231de99781",
         "https://news.web.nhk/newsweb/na/nd-20261231de99779",
         "https://news.web.nhk/newsweb/na/nd-20261231de99756",
@@ -572,10 +573,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261227de98542",
         "https://news.web.nhk/newsweb/na/nd-20261227de98440",
         "https://news.web.nhk/newsweb/na/nd-20261227de98430",
-        "https://news.web.nhk/newsweb/na/nd-20261226de98304",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98371"
+        "https://news.web.nhk/newsweb/na/nd-20261226de98304"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/",
         "https://www.gizmodo.jp/article/2612-pebble-index-review/",
         "https://www.gizmodo.jp/article/claude-max-best-buy-2026/",
         "https://www.gizmodo.jp/article/2612-airpods-pro-3-firmware-bug-storage/",
@@ -774,8 +775,7 @@
         "https://www.gizmodo.jp/article/orico_magnetic-ssd-dock_iphone/",
         "https://www.gizmodo.jp/article/2612-lht-cmf-phone-2-pro-review-adq/",
         "https://www.gizmodo.jp/article/2612-meta-ray-ban-display-hologram/",
-        "https://www.gizmodo.jp/article/2612-muse-mercari-support/",
-        "https://www.gizmodo.jp/article/2612-nvidia-leaves-sbti-after-meeting-emissions-goals-early/"
+        "https://www.gizmodo.jp/article/2612-muse-mercari-support/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "USX9bOrhVuY",
