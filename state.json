@@ -377,6 +377,7 @@
         "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de00192",
         "https://news.web.nhk/newsweb/na/nd-20261125de81129",
         "https://news.web.nhk/newsweb/na/nd-20261228de98850",
         "https://news.web.nhk/newsweb/na/nd-20270102de00205",
@@ -575,8 +576,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de98907",
         "https://news.web.nhk/newsweb/na/nd-20261228de98910",
         "https://news.web.nhk/newsweb/na/nd-20261228de98884",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74089",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98860"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74089"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-new-uncharted-island-discovered-in-antarctica/",
