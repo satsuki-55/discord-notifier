@@ -376,6 +376,7 @@
         "https://www.bbc.co.uk/news/articles/cq7778nxlre4o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99863",
         "https://news.web.nhk/newsweb/na/nd-20270101de99947",
         "https://news.web.nhk/newsweb/na/nd-20270101de99945",
         "https://news.web.nhk/newsweb/na/nd-20270101de99920",
@@ -574,8 +575,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261227de98594",
         "https://news.web.nhk/newsweb/na/nd-20261227de98682",
         "https://news.web.nhk/newsweb/na/nd-20261228de98722",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98690",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98660"
+        "https://news.web.nhk/newsweb/na/nd-20261227de98690"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/elecom-nestout-series-b-outdoor-power-bank/",
@@ -1036,6 +1036,11 @@
             "id": "PzSuGnNoGso",
             "title": "【メン限】魔神任務ラストバトルの感想を話します。",
             "link": "https://youtu.be/PzSuGnNoGso"
+        },
+        "WdT8Q2J8v5I": {
+            "id": "WdT8Q2J8v5I",
+            "title": "【メン限】2026年、マグロchを象徴する動画TOP10",
+            "link": "https://youtu.be/WdT8Q2J8v5I"
         }
     },
     "youtube_pending:UCqfyBJL2SvZ_QqqrpCjcwSA": {
