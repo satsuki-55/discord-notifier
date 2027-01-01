@@ -578,6 +578,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de98730"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/2612-vibe-coding-html-browser-start/",
         "https://www.gizmodo.jp/article/mobilepilot/",
         "https://www.gizmodo.jp/article/2612-ai-agent-deletes-database/",
         "https://www.gizmodo.jp/article/elecom-nestout-series-b-outdoor-power-bank/",
@@ -776,8 +777,7 @@
         "https://www.gizmodo.jp/article/us-government-santa-reindeer-nose-spaceweather/",
         "https://www.gizmodo.jp/article/movie_y2k_kyle_mooney_interview/",
         "https://www.gizmodo.jp/article/2612-ai-agent-college-degree/",
-        "https://www.gizmodo.jp/article/2612-colo-avva-exhibition/",
-        "https://www.gizmodo.jp/article/2612-zelda-movie-trailer/"
+        "https://www.gizmodo.jp/article/2612-colo-avva-exhibition/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "rkO1KmrtQvk",
@@ -933,6 +933,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "ruIQ3zwqS38",
         "9ZfC8-V-1HM",
         "M7hu0DLMxJ0",
         "nX4miDPks3s",
@@ -1055,13 +1056,6 @@
             "id": "QxnNgAzl0oY",
             "title": "NON STYLEチャンネル がライブ配信中！",
             "link": "https://youtu.be/QxnNgAzl0oY"
-        }
-    },
-    "youtube_pending:UCoUExOZwk3jfwCx2RJO0qzw": {
-        "ruIQ3zwqS38": {
-            "id": "ruIQ3zwqS38",
-            "title": "そのままいただく人",
-            "link": "https://youtu.be/ruIQ3zwqS38"
         }
     }
 }
