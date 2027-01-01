@@ -376,6 +376,7 @@
         "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99714",
         "https://news.web.nhk/newsweb/na/nd-20270101de00078",
         "https://news.web.nhk/newsweb/na/nd-20270101de00095",
         "https://news.web.nhk/newsweb/na/nd-20270101de00048",
@@ -574,8 +575,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de98745",
         "https://news.web.nhk/newsweb/na/nd-20261228de98767",
         "https://news.web.nhk/newsweb/na/nd-20261228de98746",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98735",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98730"
+        "https://news.web.nhk/newsweb/na/nd-20261228de98735"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-vibe-coding-html-browser-start/",
@@ -975,6 +975,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "wbx2v9O398Y",
         "_NymS3RfVFA",
         "jL2tgJHwXxE",
         "NnvQn6nWAK4",
