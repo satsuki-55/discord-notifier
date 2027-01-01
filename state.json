@@ -174,6 +174,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#1",
         "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
         "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo#0",
         "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#0",
@@ -372,8 +373,7 @@
         "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo#1",
         "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo#0",
         "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#1",
-        "https://www.bbc.co.uk/news/articles/cxg55y535y61o#0",
-        "https://www.bbc.co.uk/news/articles/cq7778nxlre4o#1"
+        "https://www.bbc.co.uk/news/articles/cxg55y535y61o#0"
     ],
     "rss:nhk": [
         "https://news.web.nhk/newsweb/na/nd-20261231de99714",
@@ -975,6 +975,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "dcCJZ6ptoH4",
         "wbx2v9O398Y",
         "_NymS3RfVFA",
         "jL2tgJHwXxE",
@@ -1031,11 +1032,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        },
-        "dcCJZ6ptoH4": {
-            "id": "dcCJZ6ptoH4",
-            "title": "2027上げOK",
-            "link": "https://youtu.be/dcCJZ6ptoH4"
         }
     },
     "youtube_pending:UCjJmYy279ehSYSwR1A3fXtA": {
