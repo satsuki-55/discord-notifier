@@ -376,6 +376,7 @@
         "https://www.bbc.co.uk/news/articles/cq7778nxlre4o#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99969",
         "https://news.web.nhk/newsweb/na/nd-20270101de99930",
         "https://news.web.nhk/newsweb/na/nd-20270101de99863",
         "https://news.web.nhk/newsweb/na/nd-20270101de99947",
@@ -574,8 +575,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de98729",
         "https://news.web.nhk/newsweb/na/nd-20261227de98664",
         "https://news.web.nhk/newsweb/na/nd-20261227de98594",
-        "https://news.web.nhk/newsweb/na/nd-20261227de98682",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98722"
+        "https://news.web.nhk/newsweb/na/nd-20261227de98682"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/elecom-nestout-series-b-outdoor-power-bank/",
