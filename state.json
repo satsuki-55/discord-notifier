@@ -377,6 +377,7 @@
         "https://www.bbc.co.uk/news/articles/cvy00939y8ydo#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00262",
         "https://news.web.nhk/newsweb/na/nd-20270102de00263",
         "https://news.web.nhk/newsweb/na/nd-20270101de00147",
         "https://news.web.nhk/newsweb/na/nd-20270102de00222",
@@ -575,8 +576,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de98980",
         "https://news.web.nhk/newsweb/na/nd-20261228de98879",
         "https://news.web.nhk/newsweb/na/nd-20261228de98953",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98928",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98912"
+        "https://news.web.nhk/newsweb/na/nd-20261228de98928"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/smart-charging-cable/",
