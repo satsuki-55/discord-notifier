@@ -174,6 +174,8 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo#0",
+        "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo#1",
         "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o#0",
         "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o#1",
         "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
@@ -371,11 +373,10 @@
         "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo#0",
         "https://www.bbc.co.uk/news/articles/cm200p74pq3eo#0",
         "https://www.bbc.co.uk/news/articles/cvy00939y8ydo#0",
-        "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo#0",
-        "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo#1",
-        "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo#1"
+        "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de00048",
         "https://news.web.nhk/newsweb/na/nd-20270101de00055",
         "https://news.web.nhk/newsweb/na/nd-20270101de00045",
         "https://news.web.nhk/newsweb/na/nd-20270101de00041",
@@ -574,8 +575,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de98735",
         "https://news.web.nhk/newsweb/na/nd-20261228de98730",
         "https://news.web.nhk/newsweb/na/nd-20261210de89519",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98720",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98712"
+        "https://news.web.nhk/newsweb/na/nd-20261228de98720"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/elecom-nestout-series-b-outdoor-power-bank/",
