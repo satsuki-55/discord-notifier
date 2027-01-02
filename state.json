@@ -377,6 +377,7 @@
         "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00359",
         "https://news.web.nhk/newsweb/na/nd-20261228de98990",
         "https://news.web.nhk/newsweb/na/nd-20270102de00259",
         "https://news.web.nhk/newsweb/na/nd-20270102de00258",
@@ -575,10 +576,10 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de99060",
         "https://news.web.nhk/newsweb/na/nd-20261111de74088",
         "https://news.web.nhk/newsweb/na/nd-20261111de74087",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98995",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98999"
+        "https://news.web.nhk/newsweb/na/nd-20261228de98995"
     ],
     "rss:gizmodo": [
+        "https://www.gizmodo.jp/article/cmf-buds-neo-review/",
         "https://www.gizmodo.jp/article/arc-pulse-iphone-duo-aluminum-bumper/",
         "https://www.gizmodo.jp/article/standard-products-cross-body-bag/",
         "https://www.gizmodo.jp/article/smart-charging-cable/",
@@ -777,8 +778,7 @@
         "https://www.gizmodo.jp/article/2612-hp-chromebook-overheating-issue/",
         "https://www.gizmodo.jp/article/us-cyber-insurance-claims-surge-due-to-ai/",
         "https://www.gizmodo.jp/article/8bitdo-gamecube-retro-68he-keyboard/",
-        "https://www.gizmodo.jp/article/2612-suno-studio-2-1-update/",
-        "https://www.gizmodo.jp/article/2612-anthropic-ceo-ai-cybersecurity-future/"
+        "https://www.gizmodo.jp/article/2612-suno-studio-2-1-update/"
     ],
     "youtube:UCJcyQ-N0sbvwjYpDNXP9tsw": [
         "rkO1KmrtQvk",
