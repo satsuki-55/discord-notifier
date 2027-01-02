@@ -55,6 +55,30 @@
       "webhook": "youtube"
     },
     {
+      "type": "youtube",
+      "name": "崩壊：スターレイル",
+      "channel_id": "UCrzCIt5o0X88G9bCdrdbv6g",
+      "webhook": "youtube"
+    },
+    {
+      "type": "youtube",
+      "name": "アークナイツ：エンドフィールド",
+      "channel_id": "UCGVCAOZvDH7_fmuRVxkusFQ",
+      "webhook": "youtube"
+    },
+    {
+      "type": "youtube",
+      "name": "ゼンレスゾーンゼロ-ZZZ-公式",
+      "channel_id": "UCt09C9DPSuOGpHoitbcyCIQ",
+      "webhook": "youtube"
+    },
+    {
+      "type": "youtube",
+      "name": "無限大Ananta",
+      "channel_id": "UCKhpzSQtTl57DBAIRd-5bTQ",
+      "webhook": "youtube"
+    },
+    {
       "type": "rss",
       "name": "BBC Top Stories",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",

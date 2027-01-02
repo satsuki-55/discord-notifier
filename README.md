@@ -51,7 +51,7 @@ DISCORD_WEBHOOK_GIZMODO=...
 
 ## 共通YouTube通知先
 
-全9チャンネル（QuizKnock、GameKnack、QuizKnockと学ぼう、マグロヘッド、NON STYLEチャンネル、草の人、ゆっくり短足猫、転転飯店、ぼくわたチャンネル）を `DISCORD_WEBHOOK_YOUTUBE` に送信します。旧チャンネル別のWebhook変数は不要です。
+全13チャンネル（QuizKnock、GameKnack、QuizKnockと学ぼう、マグロヘッド、NON STYLEチャンネル、草の人、ゆっくり短足猫、転転飯店、ぼくわたチャンネル、崩壊：スターレイル、アークナイツ：エンドフィールド、ゼンレスゾーンゼロ、無限大Ananta）を `DISCORD_WEBHOOK_YOUTUBE` に送信します。旧チャンネル別のWebhook変数は不要です。
 
 投稿名は設定の各チャンネル名、アイコンは各公式チャンネルページの `og:image` から取得し、Discordの `username` / `avatar_url` に指定します。QuizKnock系も3チャンネルそれぞれの名前・アイコンで表示します。新着がある時だけアイコンを取得し、取得に失敗した場合は通知済みにせず次回再試行します。既存の動画ID履歴を維持するため、通知先変更だけで再送されることはありません。
 手動のNON STYLE選択動画送信も共通Webhookを使い、実際の投稿元（NON STYLEまたは吉本興業）の名前・アイコンで送ります。
@@ -70,6 +70,11 @@ DISCORD_WEBHOOK_GIZMODO=...
 - [ゆっくり短足猫](https://www.youtube.com/channel/UCeDSyYlIqtR81YHVwGZ7tww)（[@tansoku_neko](https://www.youtube.com/@tansoku_neko)）
 - [転転飯店](https://www.youtube.com/channel/UCoUExOZwk3jfwCx2RJO0qzw)
 - [ぼくわたチャンネル](https://www.youtube.com/channel/UCC05bq9aihDQQFcw7VpRylA)
+
+- [崩壊：スターレイル](https://www.youtube.com/channel/UCrzCIt5o0X88G9bCdrdbv6g)
+- [アークナイツ：エンドフィールド](https://www.youtube.com/channel/UCGVCAOZvDH7_fmuRVxkusFQ)
+- [ゼンレスゾーンゼロ-ZZZ-公式](https://www.youtube.com/channel/UCt09C9DPSuOGpHoitbcyCIQ)
+- [無限大Ananta](https://www.youtube.com/channel/UCKhpzSQtTl57DBAIRd-5bTQ)
 
 ## 設定例
 
@@ -117,7 +122,7 @@ python notify.py
 
 ## 全YouTubeチャンネルの送信テスト
 
-Actions → **Test all YouTube notifications** → **Run workflow** で、登録済み全9チャンネルの最新動画を各1件、名前・アイコン付きで共通Webhookへ実送信します。投稿には「通知テスト」と表示します。通知済みの動画もテストとして送信しますが、`state.json` は読み書きしません。ニュースRSSは送信しません。
+Actions → **Test all YouTube notifications** → **Run workflow** で、登録済み全13チャンネルの最新動画を各1件、名前・アイコン付きで共通Webhookへ実送信します。投稿には「通知テスト」と表示します。通知済みの動画もテストとして送信しますが、`state.json` は読み書きしません。ニュースRSSは送信しません。
 Discordの保存確認を待ち、全チャンネルを試行したうえで件数を報告します。1件でも失敗した場合はワークフローが失敗します。アイコンや動画の取得失敗も対象です。ローカルでは `.env` にWebhookを設定して `python3 test_youtube_notifications.py` で実行できます。
 
 ## 公開前の動画の保留
