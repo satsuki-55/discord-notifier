@@ -1,9 +1,6 @@
 name: Test all YouTube notifications
 
 on:
-  push:
-    branches: [main]
-    paths: [.github/workflows/test-youtube-notifications.yml]
   workflow_dispatch:
 
 permissions:
