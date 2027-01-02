@@ -176,6 +176,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/cr8661pglw9go#1",
         "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo#0",
         "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o#0",
         "https://www.bbc.co.uk/news/articles/c6d011gn00njo#0",
@@ -374,10 +375,10 @@
         "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o#1",
         "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego#1",
         "https://www.bbc.co.uk/news/articles/cqkggzx1818ro#0",
-        "https://www.bbc.co.uk/news/articles/cky887z36686o#1",
-        "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo#0"
+        "https://www.bbc.co.uk/news/articles/cky887z36686o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00478",
         "https://news.web.nhk/newsweb/na/nd-20270102de00458",
         "https://news.web.nhk/newsweb/na/nd-20270102de00421",
         "https://news.web.nhk/newsweb/na/nd-20270102de00442",
@@ -576,8 +577,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de99130",
         "https://news.web.nhk/newsweb/na/nd-20261228de99129",
         "https://news.web.nhk/newsweb/na/nd-20261228de99114",
-        "https://news.web.nhk/newsweb/na/nd-20261228de99110",
-        "https://news.web.nhk/newsweb/na/nd-20261228de99118"
+        "https://news.web.nhk/newsweb/na/nd-20261228de99110"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ado-ai-electric-bicycle-safety/",
@@ -902,6 +902,7 @@
         "ZGl4ASCLHpM"
     ],
     "youtube:UC9WMsQHOevJPa7tAIRAri7g": [
+        "9NOPUvaaDmE",
         "UpdKcWuBGu4",
         "E81UzZmQBB0",
         "L505VB30uek",
@@ -936,6 +937,7 @@
         "2GSQt2WX1Lc"
     ],
     "youtube:UCoUExOZwk3jfwCx2RJO0qzw": [
+        "w_wv0SlgLSU",
         "fJ5YDbgg10A",
         "ruIQ3zwqS38",
         "9ZfC8-V-1HM",
@@ -979,6 +981,7 @@
         "AHfRZr7My5I"
     ],
     "youtube:UCC05bq9aihDQQFcw7VpRylA": [
+        "pRkY0LGjPDE",
         "dcCJZ6ptoH4",
         "wbx2v9O398Y",
         "_NymS3RfVFA",
@@ -1036,11 +1039,6 @@
             "id": "Rih7LdnNA2o",
             "title": "【限定動画】ぼくわたRadio 最終回",
             "link": "https://youtu.be/Rih7LdnNA2o"
-        },
-        "pRkY0LGjPDE": {
-            "id": "pRkY0LGjPDE",
-            "title": "【検証】サウナで整った後に謎かけをすれば整うのか【2027】",
-            "link": "https://youtu.be/pRkY0LGjPDE"
         }
     },
     "youtube_pending:UCjJmYy279ehSYSwR1A3fXtA": {
@@ -1115,13 +1113,6 @@
             "id": "nV_akOVtHyc",
             "title": "『無限大ANANTA』リリース発表会 1月9日（土）21:00（日本時間）より配信！",
             "link": "https://youtu.be/nV_akOVtHyc"
-        }
-    },
-    "youtube_pending:UC9WMsQHOevJPa7tAIRAri7g": {
-        "9NOPUvaaDmE": {
-            "id": "9NOPUvaaDmE",
-            "title": "【EFT】アプデで美味くなった新マップの脱出を見つけてきたwwwwww【ゆっくり実況プレイ/Escape from Tarkov】",
-            "link": "https://youtu.be/9NOPUvaaDmE"
         }
     }
 }
