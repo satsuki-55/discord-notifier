@@ -378,6 +378,7 @@
         "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00458",
         "https://news.web.nhk/newsweb/na/nd-20270102de00421",
         "https://news.web.nhk/newsweb/na/nd-20270102de00442",
         "https://news.web.nhk/newsweb/na/nd-20270102de00440",
@@ -576,8 +577,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de99129",
         "https://news.web.nhk/newsweb/na/nd-20261228de99114",
         "https://news.web.nhk/newsweb/na/nd-20261228de99110",
-        "https://news.web.nhk/newsweb/na/nd-20261228de99118",
-        "https://news.web.nhk/newsweb/na/nd-20261228de99109"
+        "https://news.web.nhk/newsweb/na/nd-20261228de99118"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/ado-ai-electric-bicycle-safety/",
