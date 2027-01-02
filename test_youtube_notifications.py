@@ -1,4 +1,5 @@
 """Send one latest video per configured YouTube channel without changing history."""
+import os
 import time
 import urllib.parse
 
@@ -20,6 +21,12 @@ def main():
     webhook = urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(query)))
     sources = [s for s in load_json(CONFIG_FILE, {"sources": []})["sources"]
                if s.get("type") == "youtube"]
+    selected_ids = set(os.environ.get("YOUTUBE_TEST_CHANNEL_IDS", "").split())
+    if selected_ids:
+        known_ids = {source["channel_id"] for source in sources}
+        if selected_ids - known_ids:
+            raise RuntimeError("Unknown YouTube channel ID in test selection")
+        sources = [source for source in sources if source["channel_id"] in selected_ids]
     if not sources:
         raise RuntimeError("No YouTube channels configured")
     failures = []
