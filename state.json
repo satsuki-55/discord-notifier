@@ -1063,6 +1063,7 @@
         }
     },
     "youtube:UCrzCIt5o0X88G9bCdrdbv6g": [
+        "xsLPuN4g7mU",
         "fr4Uy7-nRJc",
         "p_bKptuCrek",
         "B1_RIpQfvd8",
@@ -1093,17 +1094,19 @@
         "MSToiwE10ro"
     ],
     "youtube:UCKhpzSQtTl57DBAIRd-5bTQ": [
+        "uk4mxZ9RoC8",
+        "AQvVZ5B4InY",
         "hfhZ5XqOK_A",
         "QMyhhKJq_l4",
         "DYyF1mx9LJo",
         "WIdyuR3wdWk",
         "BCLKQCylA30"
     ],
-    "youtube_pending:UCrzCIt5o0X88G9bCdrdbv6g": {
-        "xsLPuN4g7mU": {
-            "id": "xsLPuN4g7mU",
-            "title": "🌟驚きの美味しさ！絶対に食べるべきアベンチュリンのおすすめグルメ！",
-            "link": "https://youtu.be/xsLPuN4g7mU"
+    "youtube_pending:UCKhpzSQtTl57DBAIRd-5bTQ": {
+        "nV_akOVtHyc": {
+            "id": "nV_akOVtHyc",
+            "title": "『無限大ANANTA』リリース発表会 1月9日（土）21:00（日本時間）より配信！",
+            "link": "https://youtu.be/nV_akOVtHyc"
         }
     }
 }
