@@ -377,6 +377,7 @@
         "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99826",
         "https://news.web.nhk/newsweb/na/nd-20270102de00308",
         "https://news.web.nhk/newsweb/na/nd-20270102de00309",
         "https://news.web.nhk/newsweb/na/nd-20270102de00262",
@@ -575,8 +576,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de98967",
         "https://news.web.nhk/newsweb/na/nd-20261228de98990",
         "https://news.web.nhk/newsweb/na/nd-20261228de98992",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98980",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98879"
+        "https://news.web.nhk/newsweb/na/nd-20261228de98980"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/arc-pulse-iphone-duo-aluminum-bumper/",
