@@ -1,9 +1,6 @@
 name: Test all YouTube notifications
 
 on:
-  push:
-    branches: [main]
-    paths: [.github/workflows/test-youtube-notifications.yml]
   workflow_dispatch:
     inputs:
       channel_ids:
@@ -30,5 +27,5 @@ jobs:
       - name: Send latest video from every YouTube channel
         run: python3 test_youtube_notifications.py
         env:
-          YOUTUBE_TEST_CHANNEL_IDS: ${{ github.event_name == 'push' && 'UCKhpzSQtTl57DBAIRd-5bTQ' || inputs.channel_ids }}
+          YOUTUBE_TEST_CHANNEL_IDS: ${{ inputs.channel_ids }}
           DISCORD_WEBHOOK_YOUTUBE: ${{ secrets.DISCORD_WEBHOOK_YOUTUBE }}

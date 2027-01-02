@@ -122,7 +122,7 @@ python notify.py
 
 ## 全YouTubeチャンネルの送信テスト
 
-Actions → **Test all YouTube notifications** → **Run workflow** で、登録済み全13チャンネルの最新動画を各1件、名前・アイコン付きで共通Webhookへ実送信します。投稿には「通知テスト」と表示します。通知済みの動画もテストとして送信しますが、`state.json` は読み書きしません。ニュースRSSは送信しません。
+Actions → **Test all YouTube notifications** → **Run workflow** で、登録済み全13チャンネルの最新動画を各1件、名前・アイコン付きで共通Webhookへ実送信します。投稿には「通知テスト」と表示します。通知済みの動画もテストとして送信しますが、`state.json` は読み書きしません。ニュースRSSは送信しません。`channel_ids` にチャンネルIDを空白区切りで指定すると、そのチャンネルだけをテストします。空欄の場合は全チャンネルが対象です。
 Discordの保存確認を待ち、全チャンネルを試行したうえで件数を報告します。1件でも失敗した場合はワークフローが失敗します。アイコンや動画の取得失敗も対象です。ローカルでは `.env` にWebhookを設定して `python3 test_youtube_notifications.py` で実行できます。
 
 ## 公開前の動画の保留
