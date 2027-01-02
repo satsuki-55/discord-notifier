@@ -379,6 +379,7 @@
         "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00557",
         "https://news.web.nhk/newsweb/na/nd-20270102de00531",
         "https://news.web.nhk/newsweb/na/nd-20270102de00538",
         "https://news.web.nhk/newsweb/na/nd-20270102de00522",
@@ -577,8 +578,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261229de99144",
         "https://news.web.nhk/newsweb/na/nd-20261229de99152",
         "https://news.web.nhk/newsweb/na/nd-20261229de99142",
-        "https://news.web.nhk/newsweb/na/nd-20261228de99121",
-        "https://news.web.nhk/newsweb/na/nd-20261229de99143"
+        "https://news.web.nhk/newsweb/na/nd-20261228de99121"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/2612-invisible-qr-code-2tb-a4/",
