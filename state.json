@@ -377,6 +377,7 @@
         "https://www.bbc.co.uk/news/articles/cxg55y535y61o#1"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00391",
         "https://news.web.nhk/newsweb/na/nd-20270102de00392",
         "https://news.web.nhk/newsweb/na/nd-20270102de00356",
         "https://news.web.nhk/newsweb/na/nd-20270102de00368",
@@ -575,8 +576,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de99079",
         "https://news.web.nhk/newsweb/na/nd-20261228de99086",
         "https://news.web.nhk/newsweb/na/nd-20261225de97273",
-        "https://news.web.nhk/newsweb/na/nd-20261228de99071",
-        "https://news.web.nhk/newsweb/na/nd-20261228de98877"
+        "https://news.web.nhk/newsweb/na/nd-20261228de99071"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/cmf-buds-neo-review/",
