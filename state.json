@@ -175,6 +175,7 @@
         "MxZzeOJmwNI"
     ],
     "rss:bbc": [
+        "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#1",
         "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo#1",
         "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo#0",
         "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo#1",
@@ -373,10 +374,10 @@
         "https://www.bbc.co.uk/news/articles/cw300l7240gdo#1",
         "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#1",
         "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#1",
-        "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#0",
-        "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o#0"
+        "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#0"
     ],
     "rss:nhk": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00368",
         "https://news.web.nhk/newsweb/na/nd-20270102de00225",
         "https://news.web.nhk/newsweb/na/nd-20270102de00359",
         "https://news.web.nhk/newsweb/na/nd-20261228de98990",
@@ -575,8 +576,7 @@
         "https://news.web.nhk/newsweb/na/nd-20261228de99071",
         "https://news.web.nhk/newsweb/na/nd-20261228de98877",
         "https://news.web.nhk/newsweb/na/nd-20261228de99060",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74088",
-        "https://news.web.nhk/newsweb/na/nd-20261111de74087"
+        "https://news.web.nhk/newsweb/na/nd-20261111de74088"
     ],
     "rss:gizmodo": [
         "https://www.gizmodo.jp/article/cmf-buds-neo-review/",
@@ -1063,6 +1063,10 @@
         }
     },
     "youtube:UCrzCIt5o0X88G9bCdrdbv6g": [
+        "fr4Uy7-nRJc",
+        "p_bKptuCrek",
+        "B1_RIpQfvd8",
+        "YMgs4Lhgc6E",
         "nXit7k-Qv2E",
         "P5O9cn2eUqk",
         "9i6UxLoAbDE",
@@ -1094,5 +1098,12 @@
         "DYyF1mx9LJo",
         "WIdyuR3wdWk",
         "BCLKQCylA30"
-    ]
+    ],
+    "youtube_pending:UCrzCIt5o0X88G9bCdrdbv6g": {
+        "xsLPuN4g7mU": {
+            "id": "xsLPuN4g7mU",
+            "title": "🌟驚きの美味しさ！絶対に食べるべきアベンチュリンのおすすめグルメ！",
+            "link": "https://youtu.be/xsLPuN4g7mU"
+        }
+    }
 }
